@@ -1,6 +1,6 @@
 # Ready to use test environment
 
-1. Download package 
+1. Download package [TestEnvironment](https://github.com/devonfw/devonfw-testing/releases/download/1.0.0/testing-selenium-java-applications.7z)
 2. Unzip with [7z](http://www.7-zip.org/download.html)
 3. In unzipped folder run _start-eclipse.bat_
 
@@ -35,4 +35,4 @@
       > mvn --version
 
 3. Eclipse IDE
-    + download and unzip eclipse <https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-win32-x86_64.zip>
+    + download and unzip [Eclipse](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-win32-x86_64.zip)
