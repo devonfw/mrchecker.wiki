@@ -29,7 +29,7 @@
     + Windows Local Environment
         - *Variable name*: M2_HOME    *Variable value*: c:\maven
         - *Variable name*: PATH    *Variable value*: %M2_HOME%\bin
-    ![Maven.PNG](4126112216-Maven.png)
+    ![Maven.PNG](images/4126112216-Maven.png)
 
     + verify in commmand line:  
       > mvn --version
