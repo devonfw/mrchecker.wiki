@@ -1,5 +1,3 @@
-Accessing local storage
-=======
 Local storage:
 -----
 The local storage of a website can be used to store global information, the front-end of the website needs.
