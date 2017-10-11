@@ -1,5 +1,3 @@
-CSS Selectors
-===========
 The css selector is used to select elements from the HTML page.
 
 Selection by element, class or id are the most common selectors.
