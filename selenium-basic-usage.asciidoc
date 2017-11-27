@@ -1,17 +1,15 @@
 :toc: macro
 toc::[]
 
-= Selenium Setup Guide
+= Selenium Basic Usage
 
-== Basic Usage
-
-=== Maven Integration
+== Maven Integration
 
 Maven is required because the tests will be started using Maven Goals. Even if your webapplication is not built upon a Maven project, you should create a _pom.xml_ just for the Selenium testing purposes.
 
 After creating the _pom.xml_ file, the WebDriver extensions have to be declared as a dependency.
 
-=== Locating UI Elements
+== Locating UI Elements
 
 UI elements can be located by using the following attributes:
 
@@ -52,9 +50,9 @@ Element element = driver.findElement(By.cssSelector("#css .cssclass"));
 Element element;
 ----
 
-=== UI Element Interaction
+== UI Element Interaction
 
-==== Fetching values
+=== Fetching values
 
 Getter methods can be used to access element values.
 
@@ -64,7 +62,7 @@ Element element = driver.findElement(By.id("someElementId"))
 String value = element.getText();
 ----
 
-==== Setting values
+=== Setting values
 
 [source, java]
 ----
@@ -72,5 +70,3 @@ String value = element.getText();
 driver.findElement(By.id("someId")).sendKeys("Selenium will enter this text");
 
 ----
-
-== Selenium Setup Sample
