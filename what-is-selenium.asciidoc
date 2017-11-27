@@ -16,7 +16,7 @@ The Selenium Integrated Development Environment is a prototyping tool for buildi
 
 * *Selenium 1*
 +
-Selenium 1, also known as Selenium RC, commands a Selenium Server to launch and kill browsers, interpreting the Selenese commands passed from the test program. The Server acts as an HTTP proxy.
+Selenium 1, also known as Selenium RC, commands a Selenium Server to launch and kill browsers, interpreting the Selenese commands passed from the test program. The Server acts as an HTTP proxy. *This tool is deprecated*.
 
 * *Selenium 2*
 +
@@ -25,3 +25,11 @@ Selenium 2, also known as Selenium WebDriver, is designed to supply a well-desig
 * *Selenium Grid*
 +
 Selenium Grid allows the scaling of Selenium RC test cases, that must be run in multiple and eventually variable environments. The tests can be run in parallel on different remote machines.
+
+== Selenium on the Production Line
+
+More information on Selenium on the Production Line can be found https://km3.capgemini.com/book/1051672[here].
+
+*tl;dr*
+
+The Production Line has containers running a Chrome and a Firefox Selenium Node. The communication with these nodes is accomplished using Selenium Grid.
