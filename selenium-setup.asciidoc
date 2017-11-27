@@ -1,0 +1,6 @@
+:toc: macro
+toc::[]
+
+= Selenium Setup
+
+This wiki demonstrates the basic usage of Selenium and a setup example.
