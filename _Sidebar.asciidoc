@@ -1,6 +1,6 @@
 ==== Selenium
 * link:what-is-selenium[What is Selenium?]
-* link:selenium-basic-usage[Selenium Setup]
+* link:selenium-setup[Selenium Setup]
 ** link:selenium-basic-usage[Selenium Basic Usage]
 ** link:selenium-setup-sample[Selenium Setup Sample]
 * link:selenium-best-practices[Best Practices]
