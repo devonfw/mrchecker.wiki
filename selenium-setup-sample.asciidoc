@@ -1,4 +1,6 @@
 :toc: macro
 toc::[]
+:idprefix:
+:idseparator: -
 
 = Selenium Setup Sample
