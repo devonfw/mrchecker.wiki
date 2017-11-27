@@ -1,0 +1,13 @@
+:toc: macro
+toc::[]
+
+= Selenium Best Practices
+
+The following table displays a few best practices that should be taken into concideration when developing Selenium test cases.
+
+[options="header"]
+|====
+| Best Practices | Description
+| KISS - "Keep It Simple, Stupid" | Don't insist on using every single feature that Selenium provides. Evaluate every new feature that you plan to include
+| Testing on multiple browsers | Use Production Line's rich feature set to test on multiple browser instances
+|====
