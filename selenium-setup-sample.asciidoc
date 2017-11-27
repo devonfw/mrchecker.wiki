@@ -4,3 +4,5 @@ toc::[]
 :idseparator: -
 
 = Selenium Setup Sample
+
+This chapter will thoroughly explain how to create a fully functioning Selenium project from development to deployment.
