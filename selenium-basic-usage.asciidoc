@@ -11,6 +11,16 @@ Maven is required because the tests will be started using Maven Goals. Even if y
 
 After creating the _pom.xml_ file, the WebDriver extensions have to be declared as a dependency.
 
+[source, xml]
+----
+<dependency>
+	<groupId>com.github.webdriverextensions</groupId>
+	<artifactId>webdriverextensions</artifactId>
+	<version>3.5.0</version>
+	<scope>test</scope>
+</dependency>
+----
+
 == Locating UI Elements
 
 UI elements can be located by using the following attributes:
@@ -35,11 +45,17 @@ driver.get("somewebpage.com");
 
 // Finding elements using findElement() method with multiple attributes
 Element element = driver.findElement(By.id("someComboBoxId"));
+
 Element element = driver.findElement(By.className("someComboBoxClassName"));
+
 Element element = driver.findElement(By.tagName("someComboBoxTagName"));
+
 Element element = driver.findElement(By.name("someComboBoxName"));
+
 Element element = driver.findElement(By.linkText("someLinkText"));
+
 Element element = driver.findElement(By.partialLinkText("LinkText"));
+
 Element element = driver.findElement(By.cssSelector("#css .cssclass"));
 
 ----
