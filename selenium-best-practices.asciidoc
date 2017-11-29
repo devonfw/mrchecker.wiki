@@ -4,7 +4,6 @@ toc::[]
 :idseparator: -
 
 = Selenium Best Practices
-= Method naming convention
 
 The following table displays a few best practices that should be taken into concideration when developing Selenium test cases.
 
