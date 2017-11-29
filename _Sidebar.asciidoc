@@ -7,3 +7,4 @@
 * link:selenium-testing-framework[Selenium E2E Testing Framework]
 * link:selenium-best-practices[Best Practices]
 ** link:CSS-Selectors[CSS Selectors]
+** link:Method-naming-convention[Method naming convention]
