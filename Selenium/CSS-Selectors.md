@@ -1,5 +1,5 @@
 
-PLEASE HAVE A LOOK on this doc. Maybe it would be worth to reedit it to wiki format: 
+**PLEASE HAVE A LOOK on this doc. Maybe it would be worth to reedit it to wiki format: **
 [cssSelector.docx](documentation/cssSelector.docx)
 
 
