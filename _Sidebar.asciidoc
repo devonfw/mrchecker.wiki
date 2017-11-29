@@ -1,6 +1,7 @@
 ==== Selenium
 * link:what-is-selenium[What is Selenium?]
 * link:selenium-setup[Selenium Setup]
+** link:How-to-install[How to install]
 ** link:selenium-basic-usage[Selenium Basic Usage]
 ** link:selenium-setup-sample[Selenium Setup Sample]
 * link:selenium-testing-framework[Selenium E2E Testing Framework]
