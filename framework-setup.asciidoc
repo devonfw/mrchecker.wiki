@@ -40,6 +40,6 @@ As soon as all requirements are met, the framework can be installed.
 +
 The framework can be downloaded https://bitbucket.org/capntc/selenium_workshop/downloads/testing-selenium-java-applications.7z[here].
 
-. *Unzipping *
+. *Unzipping*
 +
 Use 7-Zip to extract the contents from the downloaded file.
