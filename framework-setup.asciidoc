@@ -59,3 +59,10 @@ image::images/7zip.png["Unzipping the framework with 7-Zip", width="450", link="
 . Click on File -> Import -> "Existing Maven Projects"
 +
 image::images/import_maven.png["Importing Maven Project", width="450", link="images/import_maven.png"]
+. When being prompted for the Project "Root Folder", select "selenium_workshop". It's located at:
++
+_your_extracted_framework/workspace/selenium_workshop_
++
+Finally, select check the _pom.xml_ and click on finish to import the project.
++
+image::images/import_finish.png["Finishing the import", width="450", link="images/import_finish.png"]
