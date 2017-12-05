@@ -48,6 +48,6 @@ The framework can be downloaded https://bitbucket.org/capntc/selenium_workshop/d
 
 . *Unzipping*
 +
-Use 7-Zip to extract the contents from the downloaded file.
+Use 7-Zip to extract the contents from the downloaded file to your desired location.
 +
 image::images/7zip.png["Unzipping the framework with 7-Zip", width="450", link="images/7zip.png"]
