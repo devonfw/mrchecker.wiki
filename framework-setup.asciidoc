@@ -51,3 +51,11 @@ The framework can be downloaded https://bitbucket.org/capntc/selenium_workshop/d
 Use 7-Zip to extract the contents from the downloaded file to your desired location.
 +
 image::images/7zip.png["Unzipping the framework with 7-Zip", width="450", link="images/7zip.png"]
+
+== Starting the IDE
+
+. Use the script "start-eclipse.bat" to run the Eclipse IDE.
+. When running the IDE for the first time, a project called "selenium_workshop" should already be imported as default. If not however, it can be re-imported manually.
+. Click on File -> Import -> "Existing Maven Projects"
++
+image::images/import_maven.png["Importing Maven Project", width="450", link="images/import_maven.png"]
