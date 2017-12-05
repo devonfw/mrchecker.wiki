@@ -2,3 +2,44 @@
 toc::[]
 :idprefix:
 :idseparator: -
+
+= Selenium Testing Framework Setup
+
+This page will deal with the installation and setup process of the Selenium Testing Framework.
+
+== Requirements
+
+. *JDK 1.8*
++
+An instance of the Java Development Kit (JDK) is required to use the Framework. Download and execute the JDK 1.8 installer from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[here].
++
+After the installation process, two environment variables have to be added:
++
+[options="header"]
+|====
+|Variable Name| Variable Value
+|JAVA_HOME|C:\Path\To\JDK
+|PATH|C:\Path\To\JDK\bin
+|====
++
+The installation can be verified by executing the following command in the command line:
++
+[source, batch]
+----
+java --version
+----
+. *7-Zip*
++
+7-Zip is a tool being used to unzip the downloaded framework. It can be downloaded http://www.7-zip.org/[here].
+
+== Installation
+
+As soon as all requirements are met, the framework can be installed.
+
+. *Downloading the Framework*
++
+The framework can be downloaded https://bitbucket.org/capntc/selenium_workshop/downloads/testing-selenium-java-applications.7z[here].
+
+. *Unzipping *
++
+Use 7-Zip to extract the contents from the downloaded file.
