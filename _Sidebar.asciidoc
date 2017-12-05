@@ -5,6 +5,8 @@
 ** link:selenium-basic-usage[Selenium Basic Usage]
 ** link:selenium-setup-sample[Selenium Setup Sample]
 * link:selenium-testing-framework[Selenium E2E Testing Framework]
+** link:framework-setup[Testing Framework Setup]
+** link:framework-developing-test-cases[Developing Test Cases]
 * link:selenium-best-practices[Best Practices]
 ** link:CSS-Selectors[CSS Selectors]
 ** link:Method-naming-convention[Method naming convention]
