@@ -4,7 +4,6 @@
 ** link:selenium-basic-usage[Selenium Basic Usage]
 ** link:selenium-setup-sample[Selenium Setup Sample]
 * link:selenium-testing-framework[Selenium E2E Testing Framework]
-** link:framework-preparation[Preparing Installation]
 ** link:framework-setup[Testing Framework Setup]
 ** link:framework-developing-test-cases[Developing Test Cases]
 * link:selenium-best-practices[Best Practices]
