@@ -24,6 +24,8 @@ After the installation process, two environment variables have to be added:
 |PATH|C:\Path\To\JDK\bin
 |====
 +
+The following image shows exemplary values for the Environment Variables.
++
 image::images/427137171-Java.png["Adding Environment Variables", width="450", link="images/427137171-Java.png"]
 +
 The installation can be verified by executing the following command in the command line:
