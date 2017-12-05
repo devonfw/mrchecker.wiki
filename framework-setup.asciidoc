@@ -13,6 +13,8 @@ This page will deal with the installation and setup process of the Selenium Test
 +
 An instance of the Java Development Kit (JDK) is required to use the Framework. Download and execute the JDK 1.8 installer from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[here].
 +
+image::images/3137412086-JAva_install.png["Installing JDK 1.8", width="450", link="images/3137412086-JAva_install.png"]
++
 After the installation process, two environment variables have to be added:
 +
 [options="header"]
@@ -21,6 +23,8 @@ After the installation process, two environment variables have to be added:
 |JAVA_HOME|C:\Path\To\JDK
 |PATH|C:\Path\To\JDK\bin
 |====
++
+image::images/427137171-Java.png["Adding Environment Variables", width="450", link="images/427137171-Java.png"]
 +
 The installation can be verified by executing the following command in the command line:
 +
