@@ -69,25 +69,79 @@ public void load() {
 The _pageTitle()_ method returns a String containing the page title.
 
 
+== Creating a selector variable
 
+To initialize web elements, a large variety of selectors can be used. A detailed selector guide can be found over https://github.com/devonfw/devonfw-testing/wiki/documentation/cssSelector.docx[here].
 
-To initialize some web elements, selectors can be used:
-
-[source, java]
-----
-By selector = By.cssSelector("#some-id");
-WebElement someSearchinput = getDriver().findDynamicElement(selector);
-----
-
-The example above links a web element with the id _#some-id_ to the WebElement object called _someSearchInput_. As soon as the object was initiated, it can be used to perform actions, for example entering text into the search input.
+We recommend to create a private and constant field for every web element you'd like to represent in Java. Use the guide above to find the preferred selector and place it in the code below at "WEB_ELEMENT_SELECTOR".
 
 [source, java]
 ----
-someSearchInput.sendKeys("Enter this text");
-someSearchInput.submit();
+private static final By someWebElementSelector = By.CSS("WEB_ELEMENT_SELECTOR");
 ----
 
-These two lines first enter the string "Enter this text" into the search input element and afterwards sends the form by executing _submit()_.
+As soon as you created the selector above, you can make use of it to initialize a WebElement object.
 
-Summarized, page object models contain information about the webpage that is being tested. Elements can be referenced by a https://github.com/devonfw/devonfw-testing/wiki/selenium-basic-usage#locating-ui-elements[variety of selectors].
+[source, java]
+----
+WebElement someWebElement = getDriver().findDynamicElement(someWebElementSelector);
+----
+
+*Note*: The examples displayed in the _cssSelector.docx_ file use the Selenium method _driver.findElement()_ to find elements. However, using this framework we recommend using _findDynamicElement()_ or _findElementQuietly()_. _findDynamicElement()_ allows waiting for dynamic elements, for example buttons that pop up.
+
+
+== Creating a page method
+
+To interact with the page object, we recommend creating methods for each action.
+
+[source, java]
+----
+public void enterGoogleSearchInput(String query) {
+	...
+}
+----
+
+Creating a method like above allows the test case to run something like _googleSearchPage.enterGoogleSearchInput("Hello")_ to interact with the page object.
+
+
+For code uniformity and readability we provide a few method naming conventions.
+
+[cols="3", options="header"]
+|====
+|Element|Action|Name (example)
+|Form: Input text| enter | enterUsernameInput()
+|| is (label | isUsernameInputPresent()
+|| is (value) | isUsernameEmpty
+|| get | getUsernameValue
+|Form: Label| get | getCashValue()
+|| is (value) | isCashValueEmpty()
+|| is (label) | isCashLabelPresent()
+|Form: Submit Button| submit | submitLoginForm()
+|| is | isLoginFormPresent()
+|Page: Button| click | clickInfoButton()
+|| is | isInfoButtonpresent()
+|Checkbox| set | setRememberMeCheckbox()
+|| unset | unsetRememberMeCheckbox()
+|| is (present) | isRememberMeCheckboxPresent()
+|| is (value) | isRememberMeCheckboxSet()
+|Radio| set | setMaleRadioValue("Woman")
+|| is (present) | isMaleRadioPresent()
+|| is (visible) | isMaleRadioVisible()
+|| get | getSelectedMaleValue()
+|Elements (Tabs, Cards, Account, etc.) | click | clickPositionTab() / clickMyBilanceCard()
+|| is | isMyBilanceCardPresent()
+|Dropdown List| select | selectAccountTypeValue(typeName)
+|| unselect | unselectAccountTypeValue(typeName)
+|| multiple select | selectAccountTypesValues(List typeNames)
+|| is (list) | isAccountTypeDropdownListPresent()
+|| is (element present) | isAccountTypeElementPresent(typeName)
+|| is (element selected) | isAccountTypeSelected(typeName)
+|Link| click | clickMoreLink()
+|| is | isMoreLinkPresent()
+|Combobox| select | selectSortCombobox()
+|| is (present) | isSortComboboxPresent(name)
+|| is (contain) | selectSortComboboxContain(name)
+|Element Attribute| get | getPositionTabCss()
+|| get | getMoreLinkHref() / getRememberMeCheckboxName()
+|====
 
