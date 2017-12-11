@@ -103,6 +103,7 @@ public void enterGoogleSearchInput(String query) {
 
 Creating a method like above allows the test case to run something like _googleSearchPage.enterGoogleSearchInput("Hello")_ to interact with the page object.
 
+== Naming Conventions
 
 For code uniformity and readability we provide a few method naming conventions.
 
