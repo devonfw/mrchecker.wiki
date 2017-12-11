@@ -6,7 +6,7 @@
 * link:selenium-testing-framework[Selenium E2E Testing Framework]
 ** link:framework-setup[Testing Framework Setup]
 ** link:framework-basics[Testing Framework Basics]
-** link:framework-page-object-model[Page Object Model]
+** link:framework-page-class[Page Class]
 ** link:framework-test-class[Test Class]
 ** link:framework-sample-walkthrough[Test case sample walkthrough]
 * link:selenium-best-practices[Best Practices]
