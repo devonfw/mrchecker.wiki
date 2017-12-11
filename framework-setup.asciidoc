@@ -68,5 +68,3 @@ Finally, select check the _pom.xml_ and click on finish to import the project.
 image::images/import_finish.png["Finishing the import", width="450", link="images/import_finish.png"]
 
 After the project was successfully imported, you should be greeted with the familiar Eclipse interface.
-
-== Project Structure Overview
