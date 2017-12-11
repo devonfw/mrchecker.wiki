@@ -3,7 +3,9 @@ toc::[]
 :idprefix:
 :idseparator: -
 
-= Test Classes
+= Test Class
+
+== Initialization
 
 The actual tests that will be executed are loacted in so called _Test Classes_. Starting a new project, a new package should be created.
 
@@ -29,4 +31,32 @@ public class DemoTest extends BaseTest {
 }
 ----
 
-To write a new test case method, use the annotation _@Test_.
+=== BasePage method: setUp
+
+This method will be executed before the test. It allows objects to be instantiated, e.g. Page objects.
+
+[source, java]
+----
+@Override
+public void setUp() {
+	someTestPage = new SomeTestPage();
+}
+----
+
+=== BasePage method: tearDown
+
+The tearDown methods executes after the test. It allows the clean up of the testing environment.
+
+=== Writing a test method
+
+Initialize a new test method by using the _@Test_ annotation.
+
+[source, java]
+----
+@Test
+public void willResultBeShown() {
+
+}
+----
+
+This method will interact with a page object in order to test it.
