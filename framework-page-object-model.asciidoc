@@ -1,0 +1,87 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Page Object Models
+
+Page Object Models allow the representation of a webpage as a Java Class. It contains all required web elements like buttons, textfields, labels, etc. When initializing a new project, create a new package to store the Page Object Models in.
+
+*Source folder*: selenium_workshop/src/main/java
+
+*Name*: com.example.selenium.pages.YOUR_PROJECT
+
+
+Classes being created inside of this newly created package have to extend the *BasePage* class. As a result, a few abstract methods from *BasePage* have to be implemented.
+
+[source, java]
+----
+public class DemoPage extends BasePage {
+
+	@Override
+	public boolean isLoaded() {
+
+	}
+
+	@Override
+	public void load() {
+
+	}
+
+	@Override
+	public String pageTitle() {
+
+	}
+}
+----
+
+The example above demonstrates a minimum valid Page Object class with all required methods included.
+
+To initialize some web elements, selectors can be used:
+
+[source, java]
+----
+By selector = By.cssSelector("#some-id");
+WebElement someSearchinput = getDriver().findDynamicElement(selector);
+----
+
+The example above links a web element with the id _#some-id_ to the WebElement object called _someSearchInput_. As soon as the object was initiated, it can be used to perform actions, for example entering text into the search input.
+
+[source, java]
+----
+someSearchInput.sendKeys("Enter this text");
+someSearchInput.submit();
+----
+
+These two lines first enter the string "Enter this text" into the search input element and afterwards sends the form by executing _submit()_.
+
+Summarized, page object models contain information about the webpage that is being tested. Elements can be referenced by a https://github.com/devonfw/devonfw-testing/wiki/selenium-basic-usage#locating-ui-elements[variety of selectors].
+
+==== BasePage method: isLoaded
+
+The inherited method _isLoaded()_ can be used to check if the current Page Object Model has been loaded correctly. There are multiple ways to verify a correctly loaded page. One example would be to check the actual page title with the expected page title.
+
+[source, java]
+----
+public boolean isLoaded() {
+	if(getDriver().getTitle().equals("EXPECTED_TITLE")) {
+		return true;
+	}
+	return false;
+}
+----
+
+==== BasePage method: load
+
+The method _load()_ can be used to tell the webdriver to load a specific page.
+
+[source, java]
+----
+public void load() {
+	getDriver().get("http://SOME_PAGE");
+}
+----
+
+==== BasePage method: pageTitle
+
+The _pageTitle()_ method returns a String containing the page title.
