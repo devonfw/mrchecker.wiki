@@ -7,7 +7,7 @@
 ** link:framework-setup[Testing Framework Setup]
 ** link:framework-page-class[Page Class]
 ** link:framework-test-class[Test Class]
-** link:framework-sample-walkthrough[Test case sample walkthrough]
+** link:framework-sample-walkthrough[Sample Walkthrough]
 * link:selenium-best-practices[Best Practices]
 ** link:CSS-Selectors[CSS Selectors]
 ** link:Method-naming-convention[Method naming convention]
