@@ -4,7 +4,7 @@
 ** link:selenium-basic-usage[Selenium Basic Usage]
 ** link:selenium-setup-sample[Selenium Setup Sample]
 * link:selenium-testing-framework[Selenium E2E Testing Framework]
-** link:framework-setup[Testing Framework Setup]
+** link:framework-setup[Framework Setup]
 ** link:framework-page-class[Page Class]
 ** link:framework-test-class[Test Class]
 ** link:framework-sample-walkthrough[Sample Walkthrough]
