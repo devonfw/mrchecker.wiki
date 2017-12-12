@@ -57,7 +57,7 @@ _@BeforeClass_ will execute the following method once at the beginning, before r
 
 _@AfterClass_ will execute after the last test method. Just like _@BeforeClass_ this method will only run once, in contrary to the _tearDown()_ method.
 
-=== Writing a test method
+=== Writing a Test Method
 
 Initialize a new test method by using the _@Test_ annotation.
 
