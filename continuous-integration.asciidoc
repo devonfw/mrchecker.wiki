@@ -2,3 +2,17 @@
 toc::[]
 :idprefix:
 :idseparator: -
+
+= Continuous Integration
+
+image::images/ci-cd.png["Continuous Integration and Continuous Delivery", width="450", link="images/ci-cd.png"]
+
+== Overview
+
+== Jenkins Job Configuration
+
+=== Jenkins Plugin List
+
+=== Allure Reports
+
+== Extended Jenkins Docker Image
