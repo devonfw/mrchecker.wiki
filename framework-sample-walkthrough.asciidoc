@@ -76,7 +76,7 @@ public void setUp() {
 }
 ----
 
-== Creating the page class
+== Creating the GoogleSearchPage class
 
 We created a new field for the GoogleSearchPage class and instantiated an object in the _setUp()_ method. As this class doesn't exist yet, we'll have to create it inside of the googleSearch page class package.
 
@@ -105,3 +105,159 @@ public class GoogleSearchPage extends BasePage {
 
 }
 ----
+
+As this page class represents the Google homepage, we have to set up selectors for web elements required in our test case.
+In our example we have to create a selector for the search bar which we'll interact with. The selector will be implemented as a field.
+
+[source, java]
+----
+public static final By selectorGoogleSearchInput = By.css(#lst-ib);
+----
+
+The input field's id _#lst-ib_ was found by using the developer console in Google Chrome.
+
+This selector can be used to create a WebElement object of said search bar. Therefore, we'll create a new method and call it "enterGoogleSearchInput".
+
+[source, java]
+----
+public GoogleResultPage enterGoogleSearchInput(String searchText) {
+	WebElement googleSearchInput = getDriver().findDynamicElement(selectorGoogleSearchInput);
+	googleSearchInput.sendKeys(searchText);
+	googleSearchInput.submit();
+
+	return new GoogleResultPage();
+}
+----
+
+As you can see, we return another page object that wasn't yet created. This step is required, as the results that we would like to check are on another Google Page. This means we'll have to create another page class, which will be shown later.
+
+Finally, the empty methods inherited from the BasePage class have to be filled:
+
+[source, java]
+----
+@Override
+public boolean isLoaded() {
+	if(getDriver().getTitle().equals(pageTitle())) {
+		return true;
+	}
+	return false;
+}
+
+@Override
+public void load() {
+	getDriver().get("http://google.com");
+}
+
+@Override
+public String pageTitle() {
+	return "Google";
+}
+----
+
+The method _isLoaded()_ checks if the page was loaded by comparing the actual title with the expected title provided by the method _pageTitle()_. The _load()_ method simply loads a given URL, in this case _http://google.com_.
+
+The completion of these methods finalizes our _GoogleSearchPage_ class. Now we still have to create the _GoogleResultPage_ class mentioned before. This page will deal with the elements on the Google search result page.
+
+== Creating the GoogleResultPage class
+
+By right-clicking on the "pages" package, we'll navigate to "new" -> "Class" to create a new class.
+
+image::images/new-result-page-class.png["Creating the GoogleResultPage class", width="450", link="images/new-result-page-class.png"]
+
+The _GoogleResultPage_ class also has to extend _BasePage_ and include all required methods. Next, a new selector for the result list will be created. By using the result list, we can finally check if the result count is bigger than zero and the search request therefore was successful.
+
+[source, java]
+----
+public static final By selectorResultList = By.cssSelector("#res");
+----
+
+We'll use this selector inside a new _getter_-method, which will return all ListElements.
+
+[source, java]
+----
+public ListElements getResultList() {
+	return getDriver().elementList(selectorResultList);
+}
+----
+
+This method will allow the testcase to simply get the result list and afterwards check if the list is empty or not.
+
+Finally, we have to complete all inherited methods.
+
+[source, java]
+----
+@Override
+public boolean isLoaded() {
+	getDriver().waitForPageLoaded();
+	if(getDriver().getCurrentUrl().contains("search")) {
+		return true;
+	}
+	return false;
+}
+
+@Override
+public void load() {
+	BFLogger.logError("Google result page was not loaded.");
+}
+
+@Override
+public String getTitle() {
+	return "";
+}
+----
+
+The method _isLoaded()_ differs from the same method in _GoogleSearchPage_, because this site is being loaded as a result from a previous action. That's why we'll have to use the method _getDriver().waitForPageLoaded()_ to be certain, that the page was loaded completely. Afterwards we check if the current URL contains the term "search", as it only occurs on the result page. This way we can check if we're on the right page.
+
+Another result of this page being loaded by another object, we don't have to load any specific URL. We just add a BFLogger instance to print an error message if the page was not successfully loaded.
+
+As we don't use the _getTitle()_ method we simply return an empty String.
+
+Finally, all required page classes are complete and we can finalize the test class.
+
+== Finalizing the test class
+
+At this point, our GoogleSearchTest class looks like this:
+
+[source, java]
+----
+public class GoogleSearchTest {
+
+	private GoogleSearchPage googleSearchPage;
+
+
+	@Override
+	public void setUp() {
+		googleSearchPage = new GoogleSearchPage();
+	}
+
+	@Override
+	public void tearDown() {
+
+	}
+}
+----
+
+Next up, we'll create the test method, let's call it _shouldResultReturn()_.
+
+[source, java]
+----
+@Test
+public void shouldResultReturn() {
+	GoogleResultPage googleResultPage = googleSearchPage.enterGoogleSearchInput("Test");
+	ListElements results = googleResultPage.getResultList();
+	assertTrue("Number of results equals 0", results.getSize() > 0);
+}
+----
+
+Code explanation: At first, we will run the _enterGoogleSearchInput()_ method on the GoogleSearchPage with the parameter "Test" to search for this exact string on Google. As this method returns a GoogleResultPage object, we will store this in the local variable _googleResultPage_.
+Afterwards, we get the result list by utilizing the getter method that we created before. Finally, we create an assertion: We expect the list size to be bigger than zero, meaning that the google search query was successful as we received results. If this assertion is wrong, a message will be printed out, stating that the number of results equals zero.
+
+We can run the test by right clicking on the test method -> Run as -> JUnit test.
+
+image::images/run-test.png["Running the test method", width="450", link="images/run-test.png"]
+
+After starting the test, you'll notice a browser window opening, resizing to given dimensions, opening Google, entering the query "Test" and submitting the form. After completing the test, you'll see the test results on the right side of Eclipse. A green color indicator means that the test was successful, red means the test failed.
+
+image::images/test-output.png["Test output", width="450", link="images/test-output.png"]
+
+This walkthrough should've provided you with the basic understanding on how the framework can be used to create test cases.
