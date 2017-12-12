@@ -9,7 +9,9 @@ image::images/ci-cd.png["Continuous Integration and Continuous Delivery", width=
 
 == Overview
 
-== Jenkins Job Configuration
+== Jenkins Overview
+
+=== Jenkins Configuration
 
 === Jenkins Plugin List
 
