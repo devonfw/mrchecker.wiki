@@ -1,3 +1,11 @@
+
+**PLEASE HAVE A LOOK on this doc. Maybe it would be worth to reedit it to wiki format:**
+[cssSelector.docx](documentation/cssSelector.docx)
+
+***
+
+
+
 The css selector is used to select elements from the HTML page.
 
 Selection by element, class or id are the most common selectors.

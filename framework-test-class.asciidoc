@@ -1,0 +1,62 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Test Class
+
+== Initialization
+
+The actual tests that will be executed are loacted in so called _Test Classes_. Starting a new project, a new package should be created.
+
+*Source folder*: selenium_workshop/src/test/java
+
+*Name*: com.example.selenium.tests.tests.YOUR_PROJECT
+
+Test classes have to extend the *BaseTest* class.
+
+[source, java]
+----
+public class DemoTest extends BaseTest {
+
+	@Override
+	public void setUp() {
+
+	}
+
+	@Override
+	public void tearDown() {
+
+	}
+}
+----
+
+=== BasePage method: setUp
+
+This method will be executed before the test. It allows objects to be instantiated, e.g. Page objects.
+
+[source, java]
+----
+@Override
+public void setUp() {
+	someTestPage = new SomeTestPage();
+}
+----
+
+=== BasePage method: tearDown
+
+The tearDown methods executes after the test. It allows the clean up of the testing environment.
+
+=== Writing a test method
+
+Initialize a new test method by using the _@Test_ annotation.
+
+[source, java]
+----
+@Test
+public void willResultBeShown() {
+
+}
+----
+
+This method will interact with a page object in order to test it.
