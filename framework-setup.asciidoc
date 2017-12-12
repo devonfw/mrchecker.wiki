@@ -3,7 +3,7 @@ toc::[]
 :idprefix:
 :idseparator: -
 
-= Selenium Testing Framework Setup
+= Framework Setup
 
 This page will deal with the installation and setup process of the Selenium Testing Framework.
 
