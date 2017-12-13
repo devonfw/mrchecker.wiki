@@ -1,0 +1,9 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Building first Test - Google Search
+
+This chapter will deal with the basics on how to develop a test case. At first, _Test Classes_ and _Page Classes_ will be explained. Afterwards, we will create a new sample test from scratch. This test will open Google, enter a specific String, submit the search query and afterwards wait for the results. 
+The test will expect the result list to be *not empty*, meaning that the search event was successful.
