@@ -15,24 +15,64 @@ Now let’s go to Build Path and add the dependencies that we are going to need.
 Once our IDE is finally prepared, we are going to create a class for a simple functionality example.
 
 ## Preparing the browser 
-+
-+public void webLauncher(){
-		try{
-			//chrome driver, 1st name 2nd path
-			System.setProperty("webdriver.chrome.driver", ".\\lib\\chromedriver.exe");
-			//instantiate the Webdriver
-			chromeDriver = new ChromeDriver();
-			//is good to maximize the size of the window and reset the cookies at the beginning 
-			chromeDriver.manage().window().maximize();
-			chromeDriver.manage().deleteAllCookies();
-			//implicitlyWait is to tell WebDriver to poll the DOM for a certain amount of time when trying to find an element
-			chromeDriver.manage().timeouts().implicitlyWait(15, TimeUnit.SECONDS);
-			//pageLoadTimeout limits the time that the script waits for a web page to be displayed
-			chromeDriver.manage().timeouts().pageLoadTimeout(30, TimeUnit.SECONDS);
-			//lets go to the Url
-			chromeDriver.get("http://www.capgemini.com");
-			useChrome();
-		}catch (Exception e){
-			e.printStackTrace();
-		}
+----
+public void webLauncher(){
+	try{
+	    //chrome driver, 1st name 2nd path
+	    System.setProperty("webdriver.chrome.driver", ".\\lib\\chromedriver.exe");
+	    //instantiate the Webdriver
+	    chromeDriver = new ChromeDriver();
+	    //is good to maximize the size of the window and reset the cookies at the beginning 
+	    chromeDriver.manage().window().maximize();
+	    chromeDriver.manage().deleteAllCookies();
+	    //implicitlyWait tells WebDriver to poll the DOM for a certain amount of time when trying to find an element
+	    chromeDriver.manage().timeouts().implicitlyWait(15, TimeUnit.SECONDS);
+	    //pageLoadTimeout limits the time that the script waits for a web page to be displayed
+	    chromeDriver.manage().timeouts().pageLoadTimeout(30, TimeUnit.SECONDS);
+	    //lets go to the Url
+	    chromeDriver.get("http://www.capgemini.com");
+            useChrome();
+	}catch (Exception e){
+	    e.printStackTrace();
 	}
+}
+----
+The useChrome() function  will be shown below. Now we need to instantiate the code above in the App class. 
+----
+public class App {
+
+	public static void main( String[] args ) {
+	   new App().callChrome();
+	}
+
+	public void callChrome(){
+	   ChromeClass chrome = new ChromeClass();
+           chrome.webLauncher();
+	
+	}
+}
+----
+This will open the browser.
+
+## First automatic navigation
+
+This part will show us how Selenium do the clicks and write.
+----
+ 
+    public void useChrome(){
+	try{
+	    //the first element that we are going to get is a button, click it
+	    chromeDriver.findElement(By.className("header__search-button")).click();
+	    //once clicked, type something in the mainsearch input
+	    chromeDriver.findElement(By.id("mainsearch")).sendKeys("Christmas");
+	    //click one of the checkboxes
+	    chromeDriver.findElement(By.id("mainsearch_post")).click();
+	    //submit the search
+	   chromeDriver.findElement(By.className("single-input__submit")).click();	
+	}catch(NullPointerException NPE){
+            System.out.println("Using Chrome");
+	}
+    }
+----
+
+This page is not fulfilled yet.
