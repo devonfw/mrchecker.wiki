@@ -128,3 +128,5 @@ Allure solves with functionalities
 * An overview report for multiple test suites
 * Detailed report for a test suite
 * Graphical reports 
+
+https://github.com/devonfw/devonfw-testing/wiki/continuous-integration[Continue to CI]
