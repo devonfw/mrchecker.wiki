@@ -37,15 +37,19 @@ The useChrome() function will be shown below. Now we need to instantiate the cod
 ----
 public class App {
 
-	public static void main( String[] args ) {
-	   new App().callChrome();
-	}
+    public static void main( String[] args ) {
+        new App().callChrome();
+    }
 
-	public void callChrome(){
-	   ChromeClass chrome = new ChromeClass();
-           chrome.webLauncher();
-	
+    public void callChrome(){
+        ChromeClass chrome = new ChromeClass();
+        chrome.webLauncher();
+	try {
+	    chrome.generateList();
+        } catch (Exception e) {
+ 	    e.printStackTrace();
 	}
+    }
 }
 ----
 This will open the browser.
@@ -61,10 +65,24 @@ public void useChrome(){
 	chromeDriver.findElement(By.id("mainsearch_post")).click();
 	chromeDriver.findElement(By.className("single-input__submit")).click();	
     }catch(NullPointerException npe){
-	System.out.println("Using Chrome");
 	npe.printStackTrace();
     }
 }
 ----
+Another utility is that we can get attributes. In the code below we can see a little example about how to make a list file.
+----
+public void generateList() throws Exception{
+		
+    List<WebElement> links=chromeDriver.findElements(By.tagName("a"));
+    PrintWriter writer = new PrintWriter("CapLinks.txt");
 
-This page is not fulfilled yet.
+    for(WebElement ele:links){
+        System.out.println(ele.getAttribute("href"));
+        numElement++;
+        writer.println(numElement + " - " + ele.getAttribute("href"));
+    } 
+		
+    writer.close();
+    chromeDriver.close();
+}
+----
