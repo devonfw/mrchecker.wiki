@@ -88,4 +88,6 @@ public void generateList() throws Exception{
 ----
 Now we can see the links with the href attribute, and store them into a file.
 
-In the next sections you will have further and detailed information about Selenium and how powerful it can be, used wisely .
+In next sections you will have further and detailed information about Selenium and how powerful it can be, used wisely .
+
+https://github.com/devonfw/devonfw-testing/wiki/framework-setup[Continue to Framework setup]
