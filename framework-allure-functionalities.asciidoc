@@ -30,7 +30,7 @@ The can:
 
 ## Attachments
 
-You can specify exac MIME type for each attached using parameter of @Attachment annotation. However there's no need to explicitly specify attachment type for all attached files as Allure by default analyses attachment contents and can determine attachment type automatically. 
+You can specify exact MIME type for each attached using parameter of @Attachment annotation. However there's no need to explicitly specify attachment type for all attached files as Allure by default analyses attachment contents and can determine attachment type automatically. 
 You usually need to specify attachment type when woeking with plain text files.
 	
 ## Features and Stories
@@ -49,7 +49,8 @@ Allure allows you to add test environment values such as report name, browser or
 Usage
 There are several ways to add the environment to your report:
 * Save the file *environment.xml* in the following format to the Allure results directory:
-		
+
+----		
 <qa:environment xmlns:qa="urn:model.commons.qatools.yandex.ru">
   <id>2a54c4d7-7d79-4615-b80d-ffc1107016a1</id>
    <name>Allure sample test pack</name>
@@ -64,6 +65,7 @@ There are several ways to add the environment to your report:
         <value>http://yandex.ru</value>
     </parameter>
 </qa:environment>  
+----
 
 * Add the properties file environment.properties to the Allure results directory:
 
@@ -76,14 +78,14 @@ a test should be created to prevent it from appearing in the future.
 	
 # Annotations
 To link a test case or a test suite to such issues, you can use @Issue annotation. Simply specify the issue key like this
-
+----
 	@Issue("MYISSUE-1")
 	public void testSomething() {
      	...
 	}
-	
+----
 	To add multiple, use @Issues annotation
-
+----
 	@Issues({
    	    @Issue("MYISSUE-1"),
     	    @Issue("MYISSUE-2")
@@ -91,14 +93,15 @@ To link a test case or a test suite to such issues, you can use @Issue annotatio
 	public void testSomething() {
      	    ...
 	}
-
+----
 # Test suite issues
-You can also use the syntax shown above to annotate test suites instead of separate test cases. In this case, each test case 
-in this test suite will be linked to the issue specified
+You can also use the syntax shown above to annotate test suites instead of separate test cases. In this case, each test case in this test suite will be linked to the issue specified
 
 ## Test Case ID
 Test Case ID is reference to test case in so-called Test Management System (TMS). It is not allowed to have more than one reference per test case by definition.
+
 # Annotations
+
 To link a test case to Test Management System, you can use @TestCaseId annotation, Simply specify the test case ID as shown below:
 
 	@TestCaseId("TMS-1")
@@ -108,13 +111,13 @@ To link a test case to Test Management System, you can use @TestCaseId annotatio
 
 ## Allure + Selenium
 
-# Allure framework can help with generating HTML reports for Selenium projects. The reporting framework is very flexible and it works with many programming
+Allure framework can help with generating HTML reports for Selenium projects. The reporting framework is very flexible and it works with many programming
 languages and unit testing frameworks
 
 Using Junit for running tests automation scripts, everything that you get is a visual report of the test result. For each test script, the execution status
 (pass/fail) is displayed, together with the execution time and details of the error.
 
-# Problems with visual reports are that
+# Problems with visual reports are that:
 
 * it cannot be saved
 * the amount of information that it includes is very limited
