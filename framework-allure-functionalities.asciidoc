@@ -5,7 +5,7 @@ toc::[]
 
 # How it works?
 
-Allure is based on standard xUnit results output but adds some supplementary data. Any report is generates in two steps.
+Allure is based on standard xUnit results output but adds some supplementary data. Any report is generated in two steps.
 
 . During test execution, a small library called adapter attached to the testing framework saves information about executed tests to XML files.
 . During report generation, the XML files are transformed to a HTML report. This can be done with a command line tool, a plugin for CI or a build tool.
@@ -20,8 +20,8 @@ Allure is based on standard xUnit results output but adds some supplementary dat
 . Test Case ID
 
 ## Steps
-Steps are any actions that constitute a testing scenario. Steps can be used in different testing scenarios. 
-The can: 
+Steps are actions that constitute a testing scenario. Steps can be used in different testing scenarios. 
+They can: 
 
 . Be parametrized
 . Make checks
@@ -31,17 +31,17 @@ The can:
 ## Attachments
 
 You can specify exact MIME type for each attached using parameter of @Attachment annotation. However there's no need to explicitly specify attachment type for all attached files as Allure by default analyses attachment contents and can determine attachment type automatically. 
-You usually need to specify attachment type when woeking with plain text files.
+You usually need to specify attachment type when working with plain text files.
 	
 ## Features and Stories
-In order to group your tests by features and stories in Java, simply annotate the test suit or test case with @Features or @Stories annotations
+In order to group your tests by features and stories in Java, simply annotate the test suit or test case with @Features or @Stories annotation
 Each of these annotations can take either a single string or a string array, because one test case can relate to several features and stories
 	
 ## Parameters
 Parameter is any value describing your test environment or current test case. A parameter can store something that doesn't change during all test, or something that changes from test case to test case.
 Any value assigned to such a field will be shown in the report.
 	
-*NOTE*: Constant fields (static final) with a String or a primitive value type don't work with @Parameter annotation	Some tests frameworks support parametrised tests. Test parameter names and values can be made visible in Allure report.
+*NOTE*: Constant fields (static final) with a String or a primitive value type don't work with @Parameter annotation.	Some tests frameworks support parametrised tests. Test parameter names and values can be made visible in Allure report.
 
 ## Environment
 Allure allows you to add test environment values such as report name, browser or test server address:
@@ -74,7 +74,7 @@ my.properties.url=http://yandex.ru
 ----
 	
 ## Issues
-Issues are any software problemsthat are stored in so-called issue trackers. When any of these problems are fixed, 
+Issues are any software problems that are stored in so-called issue trackers. When any of these problems are fixed, 
 a test should be created to prevent it from appearing in the future.
 	
 ### Annotations
@@ -113,20 +113,18 @@ To link a test case to Test Management System, you can use @TestCaseId annotatio
 
 # Allure + Selenium
 
-Allure framework can help with generating HTML reports for Selenium projects. The reporting framework is very flexible and it works with many programming
-languages and unit testing frameworks
+Allure framework can help with generating HTML reports for Selenium projects. The reporting framework is very flexible and it works with many programming languages and unit testing frameworks.
 
-Using Junit for running tests automation scripts, everything that you get is a visual report of the test result. For each test script, the execution status
-(pass/fail) is displayed, together with the execution time and details of the error.
+Using Junit for running automation testing scripts, everything that you get is a visual report of the test result. For each test script, the execution status (pass/fail) is displayed, together with the execution time and details of the error.
 
 Problems with visual reports are that:
 
-* it cannot be saved
-* the amount of information that it includes is very limited
-* it's not possible to see over time how the test scripts run
+* It cannot be saved
+* The amount of information that it includes is very limited
+* It's not possible to see over time how the test scripts run
 
 Allure solves with functionalities
 
 * An overview report for multiple test suites
 * Detailed report for a test suite
-* graphical reports 
+* Graphical reports 
