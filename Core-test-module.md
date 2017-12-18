@@ -4,14 +4,16 @@
 
 # Features
 
-* My first Test class
+* [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#my-first-test-class)
     * Every Test class must extend BaseTests
     * What for is BeforeClass,  Setup, Teardown, AfterClass
-* Generate lavish report
-* Run one created test case on different environments:  DEV, QA, SIT, PROD
-* For one test case, inject set of test data – Data Driven approach 
-* How to build Test Suites based on Tagged test cases
+* [Generate lavish report](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#generate-lavish-report)
+* [Run one created test case on different environments:  DEV, QA, SIT, PROD](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#different-environments)
+* [For one test case, inject set of test data – Data Driven approach](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#data-driven-approach) 
+* [How to build Test Suites based on Tagged test cases](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#tags-and-test-suites)
 
+
+***
 
 ### My first Test class
 **INPUT DATA**
