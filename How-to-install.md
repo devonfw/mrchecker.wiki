@@ -1,11 +1,14 @@
 # Ready to use test environment
 
 1. Download package [Ready To Use AllureTestEnvironment](https://github.com/devonfw/devonfw-testing/releases/download/2.0.0/Allure_Test_Framework.7z)
-2. To **folder c:\**  unzip with [7z](http://www.7-zip.org/download.html) downloaded Allure Test Framework 
+
+2. To **folder c:\**  unzip with [7z](http://www.7-zip.org/download.html) downloaded Allure Test Framework     
+
 NOTE: Please double check,  place where you have unzipped Allure_Test_Framework 
 ![Installation folder](images/Installation_folder_AllureTestFramework.PNG)   
 
 3. In unzipped folder (_C:\Allure_Test_Framework\_) run _start-eclipse.bat_
+
 4. Update project structure (_ALT + F5_)  
 ![Update project structure](images/UpdateProjects_in_AllureTestFramework.PNG)
 
@@ -41,3 +44,16 @@ NOTE: Please double check,  place where you have unzipped Allure_Test_Framework
 
 3. Eclipse IDE
     + download and unzip [Eclipse](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-win32-x86_64.zip)
+
+4. Download Allure Test Framework [source code](https://github.com/devonfw/devonfw-testing/archive/2.0.0.zip)
+
+5. Import projects in Eclipse 
++ ![Import](images/Install_ImportProject.PNG)   
+
++ ![Projects from folders](images/Install_ImportAlreadyCreated.PNG)    
+
++ ![Open already created projects](images/Install_OpenAlreadyCreatedProjects.PNG)   
+
++ ![Update project structure - _ALT + F5_](images/UpdateProjects_in_AllureTestFramework.PNG)
+
+
