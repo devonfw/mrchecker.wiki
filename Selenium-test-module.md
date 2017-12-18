@@ -29,10 +29,10 @@ https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities
 
 # DevOps
 
-* Continuous Integration – how to smart validate written test case on independent infrastructure:
+* [Continuous Integration – how to smart validate written test case on independent infrastructure:](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration)
     * Setup Jenkins job 
     * Setup Selenium Grid
-* Continuous Delivery -  how to build regression test suite with  Jenkins and Selenium Grid  
+* [Continuous Delivery -  how to build regression test suite with  Jenkins and Selenium Grid](https://github.com/devonfw/devonfw-testing/wiki/continuous-delivery)  
 
 
 ***
