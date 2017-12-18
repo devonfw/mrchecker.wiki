@@ -1,10 +1,10 @@
-# What it is Allure E2E Selenium test module 
+# What it's Allure E2E Selenium test module 
 ![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14.PNG)
 
 # Selenium structure
-* [What it is Selenium](https://github.com/devonfw/devonfw-testing/wiki/what-is-selenium) 
+* [What it's Selenium](https://github.com/devonfw/devonfw-testing/wiki/what-is-selenium) 
 * WebDriver
-* What it is page object model 
+* What it's page object model 
 * [List of web elements ( Button,  Dropdown,  checkbox, Alert popup, and so on…. )](https://github.com/devonfw/devonfw-testing/wiki/web-elements-list)
 
 
@@ -15,7 +15,7 @@
     * What for is isLoaded(), load(), pageTitle()
     * How to create selector variable - `private static final By  ButtonOkSelector = By.Css(….)`
     * How to prepare ever lasting selector [documentation](https://github.com/devonfw/devonfw-testing/wiki/documentation/cssSelector.docx) 
-    * Method/action naming convention  - https://github.com/devonfw/devonfw-testing/wiki/Method-naming-convention   
+    * Method/action naming convention  - [documentation](https://github.com/devonfw/devonfw-testing/wiki/Method-naming-convention)   
     * Why we should use  findDynamicElement() and findElementQuetly()  instead of classic selenium findElement()
     * List of well-rounded groups of user friendly actions.  (ElementButton,  ElementCheckbox, ElementInput,  and so on)
     * Verification points of well-defined Page classes and Test classes  [documentation](https://github.com/devonfw/devonfw-testing/blob/master/allure-app-under-test/CONTRIBUTING.md)
