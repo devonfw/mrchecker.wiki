@@ -5,7 +5,7 @@
 * [What it is Selenium](https://github.com/devonfw/devonfw-testing/wiki/what-is-selenium) 
 * WebDriver
 * What it is page object model 
-* List of web elements ( Button,  Dropdown,  checkbox, Alert popup, and so on…. )
+* [List of web elements ( Button,  Dropdown,  checkbox, Alert popup, and so on…. )](https://github.com/devonfw/devonfw-testing/wiki/web-elements-list)
 
 
 # Framework features
