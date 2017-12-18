@@ -11,7 +11,7 @@
 ** link:framework-test-class[What is a Test Class?]
 ** link:framework-page-class[What is a Page Class?]
 ** link:framework-sample-walkthrough[Building the Test]
-* link:framework-allure-functionalities[List of Allure Test Framework Functionalities]
+* link:Allure-functionalities[List of Allure Test Framework Functionalities]
 * link:continuous-integration[Continuous Integration - Running Test Cases on independent Infrastructure]
 * link:continuous-delivery[Continuous Delivery - Building regression Test Suites with Jenkins and Selenium Grid]
 * link:selenium-best-practices[Best Practices]
