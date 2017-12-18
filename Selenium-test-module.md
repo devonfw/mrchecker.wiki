@@ -19,9 +19,13 @@
     * Why we should use  findDynamicElement() and findElementQuetly()  instead of classic selenium findElement()
     * List of well-rounded groups of user friendly actions.  (ElementButton,  ElementCheckbox, ElementInput,  and so on)
     * Verification points of well-defined Page classes and Test classes - [documentation](https://github.com/devonfw/devonfw-testing/blob/master/allure-app-under-test/CONTRIBUTING.md)
-* [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-sample-walkthrough)
-* Run one created test case on different browsers:   Chrome, Firefox, IE, Safari, Edge 
-* Run one created test case with full range of resolution (mobile and desktop): testing Response Design Webpage 
+
+
+* [Run one created test case on different browsers:   Chrome, Firefox, IE, Safari, Edge](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module#run-for-different-browsers)
+
+* [Run one created test case with full range of resolution (mobile and desktop): testing Response Design Webpage](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module#run-for-different-resolutions)
+
+https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities
 
 # DevOps
 
@@ -29,3 +33,17 @@
     * Setup Jenkins job 
     * Setup Selenium Grid
 * Continuous Delivery -  how to build regression test suite with  Jenkins and Selenium Grid  
+
+
+***
+
+### My first Test class
+[My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-sample-walkthrough)
+
+
+### Run for different browsers
+**INPUT DATA**     
+
+
+### Run for different resolutions
+**INPUT DATA**   
