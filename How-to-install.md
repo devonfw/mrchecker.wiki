@@ -48,12 +48,12 @@ NOTE: Please double check,  place where you have unzipped Allure_Test_Framework
 4. Download Allure Test Framework [source code](https://github.com/devonfw/devonfw-testing/archive/2.0.0.zip)
 
 5. Import projects in Eclipse 
-+ ![Import](images/install/Install_ImportProject.PNG)   
++ Import ![](images/install/Install_ImportProject.PNG)   
 
-+ ![Projects from folders](images/install/Install_ImportAlreadyCreated.PNG)    
++ Projects from folders ![](images/install/Install_ImportAlreadyCreated.PNG)    
 
-+ ![Open already created projects](images/install/Install_OpenAlreadyCreatedProjects.PNG)   
++ Open already created projects ![](images/install/Install_OpenAlreadyCreatedProjects.PNG)   
 
-+ Update project structure - _ALT + F5_ !(images/install/UpdateProjects_in_AllureTestFramework.PNG)
++ Update project structure - _ALT + F5_ ![](images/install/UpdateProjects_in_AllureTestFramework.PNG)
 
 
