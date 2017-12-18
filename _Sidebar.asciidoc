@@ -1,9 +1,8 @@
 === link:Home[What is E2E Allure Test Framework?]
 
-=== Allure Test Framework Ingredients
-* link:How-to-install[How to install?]
-** link:How-to-install#ready-to-use-test-environment[Easy out of the box install]
-** link:How-to-install#manual-step-by-step-install[Advanced install]
+=== link:How-to-install[How to install?]
+* link:How-to-install#ready-to-use-test-environment[Easy out of the box install]
+* link:How-to-install#manual-step-by-step-install[Advanced install]
 
 === My first test
 * link:[My first test]  
@@ -11,29 +10,21 @@
 === Allure Test Framework modules:   
 * link:[Core test module]
 * link:[Selenium test module]
+** link:what-is-selenium[What is Selenium?]
+** link:web-elements-list[List of Web Elements]
+** link:framework-first-test[Building first Test - Google Search]
+*** link:framework-test-class[What is a Test Class?]
+*** link:framework-page-class[What is a Page Class?]
+*** link:framework-sample-walkthrough[Building the Test]
+** link:Allure-functionalities[List of Allure Test Framework Functionalities]
+** link:continuous-integration[Continuous Integration - Running Test Cases on independent Infrastructure]
+** link:continuous-delivery[Continuous Delivery - Building regression Test Suites with Jenkins and Selenium Grid]
+** link:selenium-best-practices[Best Practices]
+*** link:CSS-Selectors[CSS Selectors]
+*** link:Method-naming-convention[Method naming convention]
 * link:[WebAPI test module] 
 * link:[Security test module]  
 * link:[DataBase test module]
 * link:[Mobile test module]
 * link:[Standalone test module]
 * link:[DevOps module]
-
-==== Selenium
-* link:what-is-selenium[What is Selenium?]
-* link:selenium-setup[Selenium Setup]
-** link:selenium-basic-usage[Selenium Basic Usage]
-** link:selenium-setup-sample[Selenium Setup Sample]
-
-==== Selenium E2E Testing Framework
-* link:framework-setup[Framework Setup]
-* link:web-elements-list[List of Web Elements]
-* link:framework-first-test[Building first Test - Google Search]
-** link:framework-test-class[What is a Test Class?]
-** link:framework-page-class[What is a Page Class?]
-** link:framework-sample-walkthrough[Building the Test]
-* link:Allure-functionalities[List of Allure Test Framework Functionalities]
-* link:continuous-integration[Continuous Integration - Running Test Cases on independent Infrastructure]
-* link:continuous-delivery[Continuous Delivery - Building regression Test Suites with Jenkins and Selenium Grid]
-* link:selenium-best-practices[Best Practices]
-** link:CSS-Selectors[CSS Selectors]
-** link:Method-naming-convention[Method naming convention]
