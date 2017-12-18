@@ -5,12 +5,12 @@
 2. To **folder c:\**  unzip with [7z](http://www.7-zip.org/download.html) downloaded Allure Test Framework     
 
 NOTE: Please double check,  place where you have unzipped Allure_Test_Framework 
-![Installation folder](images/Installation_folder_AllureTestFramework.PNG)   
+![Installation folder](images/install/Installation_folder_AllureTestFramework.PNG)   
 
 3. In unzipped folder (_C:\Allure_Test_Framework\_) run _start-eclipse.bat_
 
 4. Update project structure (_ALT + F5_)  
-![Update project structure](images/UpdateProjects_in_AllureTestFramework.PNG)
+![Update project structure](images/install/UpdateProjects_in_AllureTestFramework.PNG)
 
 
 
@@ -20,13 +20,13 @@ NOTE: Please double check,  place where you have unzipped Allure_Test_Framework
 
 1. Java 1.8 JDK 64bit
     + download and install <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
-      ![Oracle JAva download](images/3137412086-JAva_install.png)      
+      ![Oracle JAva download](images/install/3137412086-JAva_install.png)      
 
     + Windows Local Environment: 
         - *Variable name*: JAVA_HOME    *Variable value*: c:\Where_You've_Installed_Java
         - *Variable name*: PATH    *Variable value*: %JAVA_HOME%\bin; %JAVA_HOME%\lib
     
-    ![Java.PNG](images/427137171-Java.png)      
+    ![Java.PNG](images/install/427137171-Java.png)      
 
     + verify in command line:  
        > java --version
@@ -37,7 +37,7 @@ NOTE: Please double check,  place where you have unzipped Allure_Test_Framework
     + Windows Local Environment
         - *Variable name*: M2_HOME    *Variable value*: c:\maven
         - *Variable name*: PATH    *Variable value*: %M2_HOME%\bin
-    ![Maven.PNG](images/4126112216-Maven.png)
+    ![Maven.PNG](images/install/4126112216-Maven.png)
 
     + verify in commmand line:  
       > mvn --version
@@ -48,12 +48,12 @@ NOTE: Please double check,  place where you have unzipped Allure_Test_Framework
 4. Download Allure Test Framework [source code](https://github.com/devonfw/devonfw-testing/archive/2.0.0.zip)
 
 5. Import projects in Eclipse 
-+ ![Import](images/Install_ImportProject.PNG)   
++ ![Import](images/install/Install_ImportProject.PNG)   
 
-+ ![Projects from folders](images/Install_ImportAlreadyCreated.PNG)    
++ ![Projects from folders](images/install/Install_ImportAlreadyCreated.PNG)    
 
-+ ![Open already created projects](images/Install_OpenAlreadyCreatedProjects.PNG)   
++ ![Open already created projects](images/install/Install_OpenAlreadyCreatedProjects.PNG)   
 
-+ ![Update project structure - _ALT + F5_](images/UpdateProjects_in_AllureTestFramework.PNG)
++ ![Update project structure - _ALT + F5_](images/install/UpdateProjects_in_AllureTestFramework.PNG)
 
 
