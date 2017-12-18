@@ -54,6 +54,6 @@ NOTE: Please double check,  place where you have unzipped Allure_Test_Framework
 
 + ![Open already created projects](images/install/Install_OpenAlreadyCreatedProjects.PNG)   
 
-+ ![Update project structure - _ALT + F5_](images/install/UpdateProjects_in_AllureTestFramework.PNG)
++ Update project structure - _ALT + F5_ !(images/install/UpdateProjects_in_AllureTestFramework.PNG)
 
 
