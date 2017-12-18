@@ -22,3 +22,5 @@ c.	Run one created test case with full range of resolution (mobile and desktop):
 5.	Continuous Integration – how to smart validate written test case on independent infrastructure:
 a.	Setup Jenkins job 
 b.	Setup Selenium Grid
+
+6.	Continuous Delivery -  how to build regression test suite with  Jenkins and Selenium Grid  
