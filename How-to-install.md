@@ -1,8 +1,13 @@
 # Ready to use test environment
 
-1. Download package [TestEnvironment](https://github.com/devonfw/devonfw-testing/releases/download/1.0.0/testing-selenium-java-applications.7z)
-2. Unzip with [7z](http://www.7-zip.org/download.html)
-3. In unzipped folder run _start-eclipse.bat_
+1. Download package [Ready To Use AllureTestEnvironment](https://github.com/devonfw/devonfw-testing/releases/download/2.0.0/Allure_Test_Framework.7z)
+2. To **folder c:\**  unzip with [7z](http://www.7-zip.org/download.html) downloaded Allure Test Framework 
+NOTE: Please double check,  place where you have unzipped Allure_Test_Framework 
+![Installation folder](images/Installation_folder_AllureTestFramework.PNG)   
+
+3. In unzipped folder (_C:\Allure_Test_Framework\_) run _start-eclipse.bat_
+4. Update project structure (_ALT + F5_)  
+![Update project structure](images/UpdateProjects_in_AllureTestFramework.PNG)
 
 
 
