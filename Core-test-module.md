@@ -1,5 +1,5 @@
 # What is Core test module 
-!()[/documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide13.PNG]
+!()[documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide13.PNG]
 
 
 
