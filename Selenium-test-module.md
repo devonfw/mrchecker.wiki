@@ -14,7 +14,7 @@
     * Every Page class must extends BasePage
     * What for is isLoaded(), load(), pageTitle()
     * How to create selector variable - `private static final By  ButtonOkSelector = By.Css(….)`
-    * How to prepare ever lasting selector - [documentation](https://github.com/devonfw/devonfw-testing/wiki/documentation/cssSelector.docx) 
+    * How to prepare everlasting selector - [documentation](https://github.com/devonfw/devonfw-testing/wiki/documentation/cssSelector.docx) 
     * Method/action naming convention  - [documentation](https://github.com/devonfw/devonfw-testing/wiki/Method-naming-convention)   
     * Why we should use  findDynamicElement() and findElementQuetly()  instead of classic selenium findElement()
     * List of well-rounded groups of user friendly actions.  (ElementButton,  ElementCheckbox, ElementInput,  and so on)
