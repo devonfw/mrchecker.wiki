@@ -8,8 +8,8 @@
 * link:[My first test]  
 
 === Allure Test Framework modules:   
-* link:[Core test module]
-* link:[Selenium test module]
+* link:Core-test-module[Core test module]
+* link:Selenium-test-module[Selenium test module]
 ** link:what-is-selenium[What is Selenium?]
 ** link:web-elements-list[List of Web Elements]
 ** link:framework-first-test[Building first Test - Google Search]
