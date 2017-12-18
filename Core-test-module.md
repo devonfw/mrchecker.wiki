@@ -16,7 +16,7 @@
 ***
 
 ### My first Test class
-
+[My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-first-test)
 
 
 ### Generate lavish report
