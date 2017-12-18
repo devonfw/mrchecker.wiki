@@ -44,3 +44,16 @@ NOTE: Please double check,  place where you have unzipped Allure_Test_Framework
 
 3. Eclipse IDE
     + download and unzip [Eclipse](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-win32-x86_64.zip)
+
+4. Download Allure Test Framework [source code](https://github.com/devonfw/devonfw-testing/archive/2.0.0.zip)
+
+5. Import projects in Eclipse 
++ [import](images/Install_ImportProject.PNG)   
+
++ [projects from folders](images/Install_ImportAlreadyCreated.PNG)    
+
++ [open already created projects](images/Install_OpenAlreadyCreatedProjects.PNG)   
+
++ [Update project structure - _ALT + F5_](images/UpdateProjects_in_AllureTestFramework.PNG)
+
+
