@@ -1,6 +1,30 @@
-= Welcome to the devonfw-testing wiki!
+= Welcome to the E2E Allure Test Framework wiki!
 
-we are very happy for contributions to this wiki. Before you get started please read our rapid https://github.com/oasp/oasp-docgen/wiki#guidelines[wiki-guidelines].
+### What is _E2E Allure Test Framework_
+![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4)  
+![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6)  
+
+
+### Benefits to the project
+![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide7)  
+
+### Road map plan
+![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide9)   
+
+
+### Wiki structure: 
+* How to install _Allure Test Framework_
+* My first test
+* _Allure Test Framework_ modules: 
+** Core test module
+** Selenium test module
+** WebAPI test module
+** Security test module
+** DataBase test module
+** Mobile test module
+** Standalone test module
+** DevOps module
+
 
 
 Overall list of topic, which would be nice to cover in wiki: 
