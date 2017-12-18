@@ -6,11 +6,11 @@
 
 === Allure Test Framework modules:   
 * link:Core-test-module[Core test module]
-** link:framework-test-class[Building basic Test]
-** link:Core-test-module#features[Core test module functionalities]
+** link:Core-test-module#features[Core test module functions]
+** link:framework-test-class[Building basic test]
 * link:Selenium-test-module[Selenium test module]
-** link:Allure-functionalities[Selenium module functionalities]
-** link:framework-sample-walkthrough[Building basic Selenium Test]
+** link:Allure-functionalities[Selenium module functions]
+** link:framework-sample-walkthrough[Building basic Selenium test]
 * link:WebAPI-test-module[WebAPI test module] 
 * link:Security-test-module[Security test module]  
 * link:DataBase-test-module[DataBase test module]
