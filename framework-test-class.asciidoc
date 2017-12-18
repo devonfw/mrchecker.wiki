@@ -5,7 +5,15 @@ toc::[]
 
 = Test Class
 
-== Initialization
+== Overview
+
+The following image gives a general overview of the test class "lifecycle".
+
+image::images/test-class-structure.png["Structure of the Test Class", width="450", link="images/test-class-structure.png"]
+
+More information on the methods and annotations used in this image can be found in the following chapter.
+
+== Methods and annotations
 
 The actual tests that will be executed are loacted in so called _Test Classes_. Starting a new project, a new package should be created.
 
@@ -57,7 +65,6 @@ _@BeforeClass_ will execute the following method once at the beginning, before r
 
 _@AfterClass_ will execute after the last test method. Just like _@BeforeClass_ this method will only run once, in contrary to the _tearDown()_ method.
 
-=== Writing a Test Method
 
 Initialize a new test method by using the _@Test_ annotation.
 
