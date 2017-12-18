@@ -10,7 +10,7 @@
 
 # Framework features
 
-* [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#my-first-test-class)
+* [Construction of Page class](https://github.com/devonfw/devonfw-testing/wiki/framework-page-class)
     * Every Page class must extends BasePage
     * What for is isLoaded(), load(), pageTitle()
     * How to create selector variable - `private static final By  ButtonOkSelector = By.Css(….)`
@@ -19,6 +19,7 @@
     * Why we should use  findDynamicElement() and findElementQuetly()  instead of classic selenium findElement()
     * List of well-rounded groups of user friendly actions.  (ElementButton,  ElementCheckbox, ElementInput,  and so on)
     * Verification points of well-defined Page classes and Test classes - [documentation](https://github.com/devonfw/devonfw-testing/blob/master/allure-app-under-test/CONTRIBUTING.md)
+* [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-sample-walkthrough)
 * Run one created test case on different browsers:   Chrome, Firefox, IE, Safari, Edge 
 * Run one created test case with full range of resolution (mobile and desktop): testing Response Design Webpage 
 
