@@ -1,5 +1,4 @@
-=== What is E2E Allure Test Framework
-* link:Home[What is E2E Allure Test Framework?]
+=== link:Home[What is E2E Allure Test Framework?]
 
 === Allure Test Framework Ingredients
 * link:How-to-install[How to install?]
