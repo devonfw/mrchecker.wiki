@@ -10,12 +10,12 @@
 
 1. Download package [Ready To Use AllureTestEnvironment](https://github.com/devonfw/devonfw-testing/releases/download/2.0.0/Allure_Test_Framework.7z)
 
-2. To folder **c:\**  unzip with [7z](http://www.7-zip.org/download.html) downloaded Allure Test Framework     
+2. To folder **C:\\**  unzip with [7z](http://www.7-zip.org/download.html) downloaded Allure Test Framework     
 
 NOTE: Please double check,  place where you have unzipped Allure_Test_Framework 
 ![Installation folder](images/install/Installation_folder_AllureTestFramework.PNG)   
 
-3. In unzipped folder (_C:\Allure_Test_Framework\_) run _start-eclipse.bat_
+3. In unzipped folder (_C:\\Allure_Test_Framework\\_) run _start-eclipse.bat_
 
 4. Update project structure (_ALT + F5_)  
 ![Update project structure](images/install/UpdateProjects_in_AllureTestFramework.PNG)
