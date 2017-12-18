@@ -3,6 +3,8 @@ toc::[]
 :idprefix:
 :idseparator: -
 
+Disclaimer : THIS PAGE IS UNDER CONSTRUCTION LINES BELOW MAY CHANGE IN THE FUTURE
+
 # How it works?
 
 http://allure.qatools.ru/[Allure] is based on standard https://en.wikipedia.org/wiki/XUnit[xUnit] results output but adds some supplementary data. Any report is generated in two steps.
@@ -131,5 +133,86 @@ Allure solves with functionalities
 * An overview report for multiple test suites
 * Detailed report for a test suite
 * Graphical reports 
+
+## User Interface Test Case Requirements 
+* Resolution
+* Browsers
+* Test Environment
+* Data driven
+* Smart data discover
+
+/Slide 30 image
+
+One Test Case fits all requirements
+1 Test Case = 144 Test Cases
+30 mins = 72 hours
+
+One Test Case fits all browsers
+
+Slide 31 image
+
+* Firefox
+* Chrome
+* IE
+* Edge
+* Safari
+* PhantomJS
+
+Slide 32 image
+
+Command line
+----
+>mvn test surefile:test site -Dtest=registryPageTest -Dbrowser=firefox
+----
+
+One Test case for responsive Web Design and mobile
+
+Slide 34 image and 35
+ 
+System under test environments / Slide 36 image
+
+Slide 37 image
+
+Command line
+----
+Command Line >mvn test surefire:test site -Dtest=RegistryPageTest -Denv=DEV
+----
+
+
+Test Case Data driven approach /Screenshot 56
+Test Case Data driven approach - External Data Driven
+External Data Driven - data as external file injected in test case 
+/Screenshot 57
+
+Test Case - Categorize functionality and severity
+
+Regression Suite: 
+  * Smoke
+  * Business vital functionalities
+  * Full scope of test cases
+
+Functional Suite: 
+* Smoke
+* Business function A
+* Business function B
+
+Single Responsibility Unit: 
+* Single page
+* Specific test case
+
+Annotation in Test Case @Category
+Annotation in Test Suite @IncludeCategories, @ExcludeCategories 
+
+/Screenshot 58
+
+Eclipse
+or
+Command line
+----
+ >mvn test surefire:test site -Dtest=TS_TestsIENotTag1NotTestsSmoke
+----
+Well defined Test Case Develop Process 
+
+/ScreenShot 60
 
 https://github.com/devonfw/devonfw-testing/wiki/continuous-integration[Continue to CI]
