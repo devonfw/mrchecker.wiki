@@ -2,16 +2,28 @@
 ![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide13.PNG)
 
 
+# Features
 
-3.	Building first test – Google search : 
-a.	My first Test class
-i.	Every Test class must extend BaseTests
-ii.	What for is BeforeClass,  Setup, Teardown, AfterClass
- 
+* My first Test class
+    * Every Test class must extend BaseTests
+    * What for is BeforeClass,  Setup, Teardown, AfterClass
+* Generate lavish report
+* Run one created test case on different environments:  DEV, QA, SIT, PROD
+* For one test case, inject set of test data – Data Driven approach 
+* How to build Test Suites based on Tagged test cases
 
-4.	List of Allure Test Framework functionalities (for Selenium)
-a.	Extremely practice report overview
-d.	Run one created test case on different environments:  DEV, QA, SIT, PROD
-e.	For one test case, inject set of test data – Data Driven approach 
-f.	How to build Test Suites based on Tagged test cases
 
+### My first Test class
+**INPUT DATA**
+
+### Generate lavish report
+**INPUT DATA**
+
+### Different environments
+**INPUT DATA**
+
+### Data Driven approach
+**INPUT DATA**
+
+### Tags and Test Suites
+**INPUT DATA**
