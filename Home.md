@@ -11,16 +11,15 @@
 
 
 ### Wiki structure: 
-* (How to install _Allure Test Framework_)[https://github.com/devonfw/devonfw-testing/wiki/How-to-install]  
-* My first test  
+* [How to install _Allure Test Framework_](https://github.com/devonfw/devonfw-testing/wiki/How-to-install)  
 * _Allure Test Framework_ modules:   
-    * (Core test module)[https://github.com/devonfw/devonfw-testing/wiki/Core-test-module]
-    * (Selenium test module)[https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module]    
-    * (WebAPI test module)[https://github.com/devonfw/devonfw-testing/wiki/WebAPI-test-module]   
-    * (Security test module)[https://github.com/devonfw/devonfw-testing/wiki/Security-test-module]  
-    * (DataBase test module)[https://github.com/devonfw/devonfw-testing/wiki/DataBase-test-module]  
-    * (Mobile test module)[https://github.com/devonfw/devonfw-testing/wiki/Mobile-test-module]   
-    * (Standalone test module)[https://github.com/devonfw/devonfw-testing/wiki/Standalone-test-module]   
-    * (DevOps module)[https://github.com/devonfw/devonfw-testing/wiki/DevOps-module]   
+    * [Core test module](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module)
+    * [Selenium test module](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module)
+    * [WebAPI test module](https://github.com/devonfw/devonfw-testing/wiki/WebAPI-test-module)
+    * [Security test module](https://github.com/devonfw/devonfw-testing/wiki/Security-test-module)  
+    * [DataBase test module](https://github.com/devonfw/devonfw-testing/wiki/DataBase-test-module)
+    * [Mobile test module](https://github.com/devonfw/devonfw-testing/wiki/Mobile-test-module)
+    * [Standalone test module](https://github.com/devonfw/devonfw-testing/wiki/Standalone-test-module)
+    * [DevOps module](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module)
 
 
