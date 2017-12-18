@@ -22,7 +22,7 @@ NOTE: Please double check,  place where you have unzipped Allure_Test_Framework
 
 
 
-**
+***
 
 ## Manual step by step install 
 
