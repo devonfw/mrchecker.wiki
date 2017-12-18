@@ -1,6 +1,6 @@
 # Install can be done in two scenarios: 
-* easy level - out of the box - **Ready to use test environment**
-* advanced level - how to install all ingredients  - **Manual step by step install**
+* easy level - out of the box - **[Ready to use test environment](https://github.com/devonfw/devonfw-testing/wiki/How-to-install#ready-to-use-test-environment)**
+* advanced level - how to install all ingredients  - **[Manual step by step install](https://github.com/devonfw/devonfw-testing/wiki/How-to-install/_edit#manual-step-by-step-install)**
 
 
 
