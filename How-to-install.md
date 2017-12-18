@@ -1,4 +1,4 @@
-# Install can be done by two scenario: 
+# Install can be done in two scenarios: 
 * easy level - out of the box - **Ready to use test environment**
 * advanced level - how to install all ingredients  - **Manual step by step install**
 
