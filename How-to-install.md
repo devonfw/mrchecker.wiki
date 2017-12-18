@@ -6,11 +6,11 @@
 
 ***
 
-# Ready to use test environment
+## Ready to use test environment
 
 1. Download package [Ready To Use AllureTestEnvironment](https://github.com/devonfw/devonfw-testing/releases/download/2.0.0/Allure_Test_Framework.7z)
 
-2. To **folder c:\**  unzip with [7z](http://www.7-zip.org/download.html) downloaded Allure Test Framework     
+2. To folder **c:\**  unzip with [7z](http://www.7-zip.org/download.html) downloaded Allure Test Framework     
 
 NOTE: Please double check,  place where you have unzipped Allure_Test_Framework 
 ![Installation folder](images/install/Installation_folder_AllureTestFramework.PNG)   
@@ -22,9 +22,9 @@ NOTE: Please double check,  place where you have unzipped Allure_Test_Framework
 
 
 
-***
+**
 
-# Manual step by step install 
+## Manual step by step install 
 
 1. Java 1.8 JDK 64bit
     + download and install <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
