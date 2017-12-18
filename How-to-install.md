@@ -1,3 +1,9 @@
+Install can be done by two scenario: 
+* easy level - out of the box - **Ready to use test environment**
+* advanced level - how to install all ingredients  - **Manual step by step install**
+
+
+
 # Ready to use test environment
 
 1. Download package [Ready To Use AllureTestEnvironment](https://github.com/devonfw/devonfw-testing/releases/download/2.0.0/Allure_Test_Framework.7z)
