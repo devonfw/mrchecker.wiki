@@ -1,15 +1,15 @@
 = Welcome to the E2E Allure Test Framework wiki!
 
 ### What is _E2E Allure Test Framework_
-![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4)  
-![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6)  
+![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4.PNG)  
+![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG)  
 
 
 ### Benefits to the project
-![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide7)  
+![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide7.PNG)  
 
 ### Road map plan
-![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide9)   
+![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide9.PNG)   
 
 
 ### Wiki structure: 
