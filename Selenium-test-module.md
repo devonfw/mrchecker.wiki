@@ -1,7 +1,8 @@
-# What is Selenium test module 
+# What it is Allure E2E Selenium test module 
 ![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14.PNG)
 
 # Selenium structure
+* [What it is Selenium](https://github.com/devonfw/devonfw-testing/wiki/what-is-selenium) 
 * WebDriver
 * What it is page object model 
 * List of web elements ( Button,  Dropdown,  checkbox, Alert popup, and so on…. )
