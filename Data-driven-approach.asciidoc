@@ -1,0 +1,68 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: - 
+
+
+== Data driven approach 
+
+image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/49.png[approach]
+
+*Data* *driven* *approach* - External *data* *driven*
+
+*External* *data* *driven* - Data as external file injected in *test* *case*
+ 
+*Test* *case* - Categorize *functionality* and *severity*
+
+= Categorize functionality and severity
+
+image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/50.png[550, 550 suites]
+
+== Regression Suite
+
+  * Smoke
+  * Business vital functionalities
+  * Full scope of test cases
+
+== Functional Suite: 
+
+  * Smoke
+  * Business function A
+  * Business function B
+
+== Single Responsibility Unit: 
+
+  * Single page
+  * Specific test case
+
+= Different cases of annotation 
+
+== Annotation in *Test* *Case*
+
+[source, java]
+----
+ @Category
+----
+
+== Annotation in *Test* *Suite* 
+
+[source, java]
+
+----
+@IncludeCategories
+@ExcludeCategories 
+----
+
+Eclipse
+
+image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/42.PNG[400, 400 severity1]
+
+image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/43.PNG[475, 475 severity2]
+[%hardbreaks]
+
+Or using command line
+
+[source, sh]
+----
+ >mvn test surefire:test site -Dtest=TS_TestsIENotTag1NotTestsSmoke
+----
