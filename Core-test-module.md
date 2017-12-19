@@ -25,8 +25,7 @@
 
 
 ### Different environments
-**INPUT DATA**    
-
+[Different environments](https://github.com/devonfw/devonfw-testing/wiki/Different-environments)  
 
 ### Data Driven approach
 [Data driven approach](https://github.com/devonfw/devonfw-testing/wiki/Data-driven-approach)
