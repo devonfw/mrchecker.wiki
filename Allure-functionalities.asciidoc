@@ -11,13 +11,13 @@ http://allure.qatools.ru/[Allure] is based on standard https://en.wikipedia.org/
 . *During report generation*, the XML files are transformed to a HTML report. This can be done with a command line tool, a plugin for https://en.wikipedia.org/wiki/Continuous_integration[CI] or a build tool.
 
 = List of features
-. https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities/_edit#steps[Steps]
-. Attachments
-. Features & Stories
-. Parameters
-. Environment
-. Issues
-. Test Case ID
+. https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities#steps[Steps]
+. https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities#attachments[Attachments]
+. https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities#features-and-stories[Features & Stories]
+. https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities#parameters[Parameters]
+. https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities#environment[Environment]
+. https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities#issues[Issues]
+. https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities#test_case_ID[Test Case ID]
 
 == Steps
 *Steps* are actions that constitute a testing scenario. *Steps* can be used in different testing scenarios. 
@@ -115,10 +115,13 @@ You can also use the syntax shown above to annotate *test* *suites* instead of s
 
 To link a *test* *case* to *Test* *Management* *System*, you can use _@TestCaseId_ annotation, simply specify the *test* *case* *ID* as shown below:
 
+[source, java]
+----
 	@TestCaseId("TMS-1")
 	public void testSomething() {
      		...
 	}
+----
 
 = Allure + Selenium
 
@@ -142,18 +145,18 @@ Allure solves with functionalities
 
 == One Test Case fits all requirements
 
-1 Test Case = 144 Test Cases
-30 mins = 72 hours
+*1* Test Case = *144* Test Cases
+*30* mins = *72* hours
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/38.png[325,325 Test case]
 
 == One Test Case fits all browsers
 
-* Firefox
-* Chrome
-* Internet Explorer
-* Edge
-* Safari
+* *Firefox*
+* *Chrome*
+* *Internet* *Explorer*
+* *Edge*
+* *Safari*
 
 == Process using Eclipse
 
@@ -173,15 +176,21 @@ image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/all
 == System under test environments
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/36.png[500,475 testcase]
-[]
+
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/51.png[500,475 system under test]
 
 *Command* *line*
+
+[source, sh]
+
 ----
 Command Line >mvn test surefire:test site -Dtest=RegistryPageTest -Denv=DEV
 ----
 
-Test Case Data driven approach /Screenshot 56
+== Test Case Data driven approach 
+
+/Screenshot 56
+
 Test Case Data driven approach - External Data Driven
 External Data Driven - data as external file injected in test case 
 /Screenshot 57
