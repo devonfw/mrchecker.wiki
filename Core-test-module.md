@@ -2,7 +2,7 @@
 ![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide13.PNG)
 
 
-# Features
+# Core test module functions
 
 * [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#my-first-test-class)
     * Every Test class must extend BaseTests
