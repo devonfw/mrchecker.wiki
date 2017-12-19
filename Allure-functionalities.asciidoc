@@ -191,11 +191,12 @@ Command Line >mvn test surefire:test site -Dtest=RegistryPageTest -Denv=DEV
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/49.png[525, 450 approach]
 
 Test Case Data driven approach - External Data Driven
+
 External Data Driven - data as external file injected in test case
  
-/Screenshot 57
-
 Test Case - Categorize functionality and severity
+
+image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/50.png[400, 400suites]
 
 Regression Suite: 
 
@@ -217,13 +218,11 @@ Single Responsibility Unit:
 Annotation in Test Case @Category
 Annotation in Test Suite @IncludeCategories, @ExcludeCategories 
 
-image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/50.png[suites]
-
 Eclipse
 
-image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/42.png[severity1]
+image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/42.png[400, 400 severity1]
 
-image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/43.png[severity2]
+image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/43.png[400, 400 severity2]
 
 
 or
