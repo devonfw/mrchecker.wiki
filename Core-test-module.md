@@ -29,7 +29,7 @@
 
 
 ### Data Driven approach
-**INPUT DATA**   
+[Data driven approach](https://github.com/devonfw/devonfw-testing/wiki/Data-driven-approach)
 
 
 ### Tags and Test Suites
