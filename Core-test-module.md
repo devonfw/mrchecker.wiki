@@ -8,8 +8,8 @@
     * Every Test class must extend BaseTests
     * **TO FINISH** What for is BeforeClass,  Setup, Teardown, AfterClass
 * **TO DO** [Generate lavish report](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#generate-lavish-report)
-* **TO DO** [Run on different environments:  DEV, QA, SIT, PROD](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#different-environments)
-* **TO DO** [Inject set of test data – Data Driven approach](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#data-driven-approach) 
+* [Run on different environments:  DEV, QA, SIT, PROD](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#different-environments)
+* [Inject set of test data – Data Driven approach](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#data-driven-approach) 
 * **TO DO** [How to build Test Suites based on Tagged test cases](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#tags-and-test-suites)
 
 
