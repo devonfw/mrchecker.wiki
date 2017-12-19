@@ -14,6 +14,15 @@ image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/all
  
 *Test* *case* - Categorize *functionality* and *severity*
 
+= Internal Data driven approach
+
+*Data as part of test case*
+
+image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/53.png[data driven]
+
+= External Data Driven
+*Data as external file injected in test case*
+
 = Categorize functionality and severity
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/50.png[550, 550 suites]
