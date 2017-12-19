@@ -41,8 +41,10 @@ image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/all
 
 [source, java]
 ----
- @Category
+ @Category no longer exist; use @Tag instead. 
 ----
+For further information check Junit oficial http://junit.org/junit5/docs/current/user-guide/#migrating-from-junit4-tips[user-guide]
+
 
 == Annotation in *Test* *Suite* 
 
