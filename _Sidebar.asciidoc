@@ -9,7 +9,7 @@
 ** link:Core-test-module#features[Core test module functions]
 ** link:framework-test-class[Building basic test]
 * link:Selenium-test-module[Selenium test module]
-** link:Allure-functionalities[Selenium module functions]
+** link:Selenium-test-module#framework-features[Selenium module functions]
 ** link:framework-sample-walkthrough[Building basic Selenium test]
 * link:WebAPI-test-module[WebAPI test module] 
 * link:Security-test-module[Security test module]  
