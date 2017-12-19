@@ -2,15 +2,15 @@
 ![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14.PNG)
 
 # Selenium structure
-* [What it's Selenium](https://github.com/devonfw/devonfw-testing/wiki/what-is-selenium) 
-* WebDriver
-* What it's page object model 
-* [List of web elements ( Button,  Dropdown,  checkbox, Alert popup, and so on…. )](https://github.com/devonfw/devonfw-testing/wiki/web-elements-list)
+* **TO FINISH** [What it's Selenium](https://github.com/devonfw/devonfw-testing/wiki/what-is-selenium) 
+* **TO DO** WebDriver 
+* **TO DO** What it's page object model
+* **TO FINISH** [List of web elements ( Button,  Dropdown,  checkbox, Alert popup, and so on…. )](https://github.com/devonfw/devonfw-testing/wiki/web-elements-list) 
 
 
 # Framework features
 
-* [Construction of Page class](https://github.com/devonfw/devonfw-testing/wiki/framework-page-class)
+* **DONE** [Construction of Page class](https://github.com/devonfw/devonfw-testing/wiki/framework-page-class) 
     * Every Page class must extends BasePage
     * What for is isLoaded(), load(), pageTitle()
     * How to create selector variable - `private static final By  ButtonOkSelector = By.Css(….)`
@@ -21,18 +21,18 @@
     * Verification points of well-defined Page classes and Test classes - [documentation](https://github.com/devonfw/devonfw-testing/blob/master/allure-app-under-test/CONTRIBUTING.md)
 
 
-* [Run on different browsers:   Chrome, Firefox, IE, Safari, Edge](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module#run-for-different-browsers)
+* **TO DO** [Run on different browsers:   Chrome, Firefox, IE, Safari, Edge](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module#run-for-different-browsers)
 
-* [Run with full range of resolution (mobile and desktop): testing Response Design Webpage](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module#run-for-different-resolutions)
+* **TO DO** [Run with full range of resolution (mobile and desktop): testing Response Design Webpage](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module#run-for-different-resolutions) 
 
 https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities
 
 # DevOps
 
-* [Continuous Integration – how to smart validate written test case on independent infrastructure:](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration)
+* **TO FINISH** [Continuous Integration – how to smart validate written test case on independent infrastructure:](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration)
     * Setup Jenkins job 
     * Setup Selenium Grid
-* [Continuous Delivery -  how to build regression test suite with  Jenkins and Selenium Grid](https://github.com/devonfw/devonfw-testing/wiki/continuous-delivery)  
+* **TO OD** [Continuous Delivery -  how to build regression test suite with  Jenkins and Selenium Grid](https://github.com/devonfw/devonfw-testing/wiki/continuous-delivery)  
 
 
 ***
