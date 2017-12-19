@@ -18,10 +18,14 @@ image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/all
 
 *Data as part of test case*
 
-image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/53.png[data driven]
+image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/54.png[data driven]
+
 
 = External Data Driven
 *Data as external file injected in test case*
+
+image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/53.png[data driven]
+
 
 = Categorize functionality and severity
 
