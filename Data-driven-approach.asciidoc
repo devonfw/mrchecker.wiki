@@ -75,7 +75,7 @@ image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/all
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/43.PNG[475, 475 severity2]
 [%hardbreaks]
 
-Or using command line
+*Command line*
 
 [source, sh]
 ----
