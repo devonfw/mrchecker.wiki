@@ -111,7 +111,7 @@ In our example we have to create a selector for the search bar which we'll inter
 
 [source, java]
 ----
-public static final By selectorGoogleSearchInput = By.css(#lst-ib);
+private static final By selectorGoogleSearchInput = By.css(#lst-ib);
 ----
 
 The input field's id _#lst-ib_ was found by using the developer console in Google Chrome.
