@@ -1,5 +1,5 @@
 # Install can be done in two scenarios: 
-* out of the box install - fast and easy - **[Ready to use test environment](https://github.com/devonfw/devonfw-testing/wiki/How-to-install#easy-out-of-the-box-install)**
+* out of the box install - fast and easy - **[Easy out of the box install](https://github.com/devonfw/devonfw-testing/wiki/How-to-install#easy-out-of-the-box-install)**
 * advanced installation - how to install all ingredients  - **[Manual step by step install](https://github.com/devonfw/devonfw-testing/wiki/How-to-install#manual-step-by-step-install)**
 
 
