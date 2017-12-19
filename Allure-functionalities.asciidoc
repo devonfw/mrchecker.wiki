@@ -169,7 +169,7 @@ image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/all
 
 = One Test case for responsive Web Design and mobile
 
-=== In this image we can see how the test process ramifies like a waterfall. 
+== In this image we can see how the test process ramifies like a waterfall. 
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/37.PNG[500,450 responsive]
 
@@ -196,7 +196,7 @@ External Data Driven - data as external file injected in test case
  
 Test Case - Categorize functionality and severity
 
-image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/50.png[400, 400suites]
+image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/50.png[450, 450 suites]
 
 Regression Suite: 
 
