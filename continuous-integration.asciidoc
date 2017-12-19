@@ -29,16 +29,40 @@ Tests created by using the testing framework can be easily implemented on a Jenk
 . *Initial Configuration*
 +
 The test job is configured as a so-called _parametrized_ job. This means, after starting the job, parameters can be specified, which will then be used in the build process. In this case, _branch_ and _testname_ will be expected when starting the job. These parameters specify which branch in the code repository should be checked out (possibly feature branch) and the name of the test, that should be executed.
++
+image::images/jenkins-parameterized.png["Parameterized Jenkins Job", width="450", link="images/jenkins-parameterized.png"]
+
 . *Build Process Configuration*
 +
 * The first step inside the build process configuration is to get the author of the commit that was made. The mail will be extracted and gets stored in a file called _build.properties_. This way, the author can be notified if the build fails.
++
+image::images/jenkins-build-1.png["Extracting author information", width="450", link="images/jenkins-build-1.png"]
+
 * Next up, Maven will be used to check if the code can be compiled, without running any tests.
++
+image::images/jenkins-build-2.png["Testing if code can be compiled", width="450", link="images/jenkins-build-2.png"]
+
 * After making sure that the code can be compiled, the actual tests will be executed.
++
+image::images/jenkins-build-3.png["Starting the actual tests", width="450", link="images/jenkins-build-3.png"]
+
 * Finally, reports will be generated.
++
+image::images/jenkins-build-4.png["Generating reports", width="450", link="images/jenkins-build-4.png"]
+
 . *Post Build Configuration*
 * At first, the results will be imported to the Allure System.
++
+image::images/jenkins-post-1.png["Reporting test results to Allure", width="450", link="images/jenkins-post-1.png"]
+
 * JUnit test results will be reported as well. Using this step, the test result trend graph will be displayed on the Jenkins job overview.
++
+image::images/jenkins-post-2.png["Reporting JUnit test reports", width="450", link="images/jenkins-post-2.png"]
+
 * Finally, an E-Mail will be sent to the previously extracted author of the commit.
++
+image::images/jenkins-post-3.png["Sending mail on failure", width="450", link="images/jenkins-post-3.png"]
+
 === Allure Reports
 
 Allure is a tool designed for test reports. In our case, we'll use the Allure Jenkins plugin. When integrating Allure in the Jenkins job configuration, we'll have direct access to the build's test report.
