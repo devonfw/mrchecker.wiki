@@ -3,7 +3,7 @@ toc::[]
 :idprefix:
 :idseparator: - 
 
-= One Test case for responsive Web Design and mobile
+== One Test case for responsive Web Design and mobile
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/37.PNG[500,450 responsive]
 
@@ -27,7 +27,8 @@ image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/all
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/51.png[725,675 system under test]
 
+*Command Line*
 [source, sh]
 ----
-Command Line >mvn test surefire:test site -Dtest=RegistryPageTest -Denv=DEV
+ >mvn test surefire:test site -Dtest=RegistryPageTest -Denv=DEV
 ----
