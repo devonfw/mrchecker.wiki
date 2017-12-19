@@ -20,7 +20,8 @@
 
 
 ### Generate lavish report
-**INPUT DATA**     
+** PROBABLY THERE IS NEED TO SPLIT THIS PAGE https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#jenkins-configuration **
+
 
 
 ### Different environments
