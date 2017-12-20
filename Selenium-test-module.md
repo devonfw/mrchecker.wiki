@@ -46,4 +46,4 @@ https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities
 
 
 ### Run for different resolutions
-**INPUT DATA**   
+[Run for different resolutions](https://github.com/devonfw/devonfw-testing/wiki/Running-tests-in-Different-Resolutions)
