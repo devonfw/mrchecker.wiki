@@ -11,7 +11,7 @@ In this image we can see how the *test process* ramifies. Because of this evolut
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/35.PNG[500,475 test case eclipse]
  
-*In this code we can see how the program will check the resolutions for testing*
+In this code we can see how the program will check the *resolutions* for testing depending on target device.
 
 == System under test environments
 
