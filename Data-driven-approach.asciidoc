@@ -16,34 +16,34 @@ image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/all
 
 = Internal Data driven approach
 
-*Data as part of test case*
+Data as *part* of *test case*
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/54.png[data driven]
 
-
 = External Data Driven
-*Data as external file injected in test case*
+Data as *external file injected* in *test case*
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/53.png[data driven]
-
 
 = Categorize functionality and severity
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/50.png[550, 550 suites]
 
-== Regression Suite
+== https://en.wikipedia.org/w/index.php?title=Regression_suite&redirect=no[Regression Suite]:
 
-  * Smoke
+Regression testing is a type of https://en.wikipedia.org/wiki/Software_testing[software testing] which verifies that software which was previously developed and tested still performs the same way after it was changed or interfaced with other software.
+
+  * https://en.wikipedia.org/wiki/Smoke_testing_(software)[Smoke]
   * Business vital functionalities
   * Full scope of test cases
 
-== Functional Suite: 
+== https://www.rainforestqa.com/blog/2016-06-27-what-is-functional-testing/[Functional Suite]: 
 
   * Smoke
   * Business function A
   * Business function B
 
-== Single Responsibility Unit: 
+== https://en.wikipedia.org/wiki/Single_responsibility_principle[Single Responsibility Unit]: 
 
   * Single page
   * Specific test case
