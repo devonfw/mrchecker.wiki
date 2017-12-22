@@ -38,5 +38,5 @@ https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities
 ***
 ### How to start?
 
-### My first Test class
+Read: 
 [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/Building-basic-Selenium-Test)
