@@ -10,7 +10,7 @@
 ** link:framework-test-class[Building basic test]
 * link:Selenium-test-module[Selenium test module]
 ** link:Selenium-test-module#framework-features[Selenium module functions]
-** link:framework-sample-walkthrough[Building basic Selenium test]
+** link:Building-basic-Selenium-test[Building basic Selenium test]
 * link:WebAPI-test-module[WebAPI test module] 
 * link:Security-test-module[Security test module]  
 * link:DataBase-test-module[DataBase test module]
