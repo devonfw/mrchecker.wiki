@@ -2,7 +2,7 @@ On the one hand, it is a very convenient API for the programmer that allows to i
 
 ![Installation folder](images/SeleniumWebDriver.png)
 
-**How it works?**
+**How does this work?**
 
 ![Selenium WebDriver Practical Guide - Satya Avasarala ](images/SeleniumWebDriverHowItWorks.png)
 
