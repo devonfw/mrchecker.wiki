@@ -2,7 +2,7 @@
 
 === link:How-to-install[How to install?]
 * link:How-to-install#ready-to-use-test-environment[Easy out of the box install]
-* link:How-to-install#manual-step-by-step-install[Advanced install]
+* link:How-to-install#manual-step-by-step-install[Manual step by step install]
 
 === Allure Test Framework modules:   
 * link:Core-test-module[Core test module]
