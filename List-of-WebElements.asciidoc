@@ -10,10 +10,11 @@ This page will provide an overview of basic web elements.
 image::images/ListOfElements_1.png[Installation Folder]
 image::images/ListOfElements_2.png[Installation Folder]
 
+
 [options="header", cols="2"]
 |====
-|Name|HTML
-|Form: Input Text|
+|Name| Method to use element|
+|Form: Input Text| x|
 |Form: Label|
 |Form: Submit Button|
 |Page: Button|
