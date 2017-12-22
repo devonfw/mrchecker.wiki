@@ -36,14 +36,7 @@ https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities
 
 
 ***
+### How to start?
 
 ### My first Test class
-[My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-sample-walkthrough)
-
-
-### Run for different browsers
-**INPUT DATA**     
-
-
-### Run for different resolutions
-[Run for different resolutions](https://github.com/devonfw/devonfw-testing/wiki/Running-tests-in-Different-Resolutions)
+[My first Test class](https://github.com/devonfw/devonfw-testing/wiki/Building-basic-Selenium-Test)
