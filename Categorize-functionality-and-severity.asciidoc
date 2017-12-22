@@ -1,3 +1,8 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: - 
+
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/50.png[550, 550 suites]
 
