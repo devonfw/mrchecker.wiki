@@ -3,7 +3,7 @@
 
 # Selenium structure
 * [What it's Selenium](https://github.com/devonfw/devonfw-testing/wiki/what-is-selenium) 
-* **TO DO** WebDriver 
+* **TO FINISH** WebDriver 
 * **TO DO** What it's page object model
 * **TO FINISH** [List of web elements ( Button,  Dropdown,  checkbox, Alert popup, and so on…. )](https://github.com/devonfw/devonfw-testing/wiki/web-elements-list) 
 
