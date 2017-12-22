@@ -27,6 +27,10 @@ Selenium 1, also known as Selenium RC, commands a Selenium Server to launch and 
 +
 Selenium 2, also known as Selenium WebDriver, is designed to supply a well-designed object-oriented API that provides improved support for modern advanced web-app testing problems.
 
+* *Selenium 3.0*
++
+The major change in Selenium 3.0 is removing the original Selenium Core implementation and replacing it with one backed by WebDriver. There is now a W3C specification for browser automation, based on the Open Source WebDriver.
+
 * *Selenium Grid*
 +
 Selenium Grid allows the scaling of Selenium RC test cases, that must be run in multiple and eventually variable environments. The tests can be run in parallel on different remote machines.
