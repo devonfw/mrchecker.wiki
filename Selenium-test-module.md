@@ -2,10 +2,10 @@
 ![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14.PNG)
 
 # Selenium structure
-* **TO FINISH** [What it's Selenium](https://github.com/devonfw/devonfw-testing/wiki/what-is-selenium) 
-* **TO DO** WebDriver 
-* **TO DO** What it's page object model
-* **TO FINISH** [List of web elements ( Button,  Dropdown,  checkbox, Alert popup, and so on…. )](https://github.com/devonfw/devonfw-testing/wiki/web-elements-list) 
+* [What it's Selenium](https://github.com/devonfw/devonfw-testing/wiki/what-is-selenium) 
+* [What it's WebDriver](https://github.com/devonfw/devonfw-testing/wiki/What-it's-WebDriver) 
+* [What it's Page Object Model/Pattern](https://github.com/devonfw/devonfw-testing/wiki/What-it's-Page-Object-Model)
+* [List of web elements ( Button,  Dropdown,  checkbox, Alert popup, and so on…. )](https://github.com/devonfw/devonfw-testing/wiki/web-elements-list) 
 
 
 # Framework features
@@ -36,14 +36,7 @@ https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities
 
 
 ***
+### How to start?
 
-### My first Test class
-[My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-sample-walkthrough)
-
-
-### Run for different browsers
-**INPUT DATA**     
-
-
-### Run for different resolutions
-**INPUT DATA**   
+Read: 
+[My first Test class](https://github.com/devonfw/devonfw-testing/wiki/Building-basic-Selenium-Test)

@@ -2,7 +2,7 @@
 
 === link:How-to-install[How to install?]
 * link:How-to-install#ready-to-use-test-environment[Easy out of the box install]
-* link:How-to-install#manual-step-by-step-install[Advanced install]
+* link:How-to-install#manual-step-by-step-install[Manual step by step install]
 
 === Allure Test Framework modules:   
 * link:Core-test-module[Core test module]
@@ -10,7 +10,7 @@
 ** link:framework-test-class[Building basic test]
 * link:Selenium-test-module[Selenium test module]
 ** link:Selenium-test-module#framework-features[Selenium module functions]
-** link:framework-sample-walkthrough[Building basic Selenium test]
+** link:Building-basic-Selenium-test[Building basic Selenium test]
 * link:WebAPI-test-module[WebAPI test module] 
 * link:Security-test-module[Security test module]  
 * link:DataBase-test-module[DataBase test module]
