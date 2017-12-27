@@ -8,7 +8,7 @@
 
 ## Easy out of the box install
 
-1. Download package [Ready To Use AllureTestEnvironment](https://github.com/devonfw/devonfw-testing/releases/download/2.0.0/Allure_Test_Framework.7z)
+1. Download package [Ready To Use AllureTestEnvironment]https://github.com/devonfw/devonfw-testing/releases/download/2.1.0/Allure_Test_Framework.7z)
 
 2. To folder **C:\\**  unzip with [7z](http://www.7-zip.org/download.html) downloaded Allure Test Framework     
 
