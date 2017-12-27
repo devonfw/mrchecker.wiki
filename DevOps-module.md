@@ -1,1 +1,1 @@
-under construction
+![](images/devops/DevOps_infrastructure.png) 

@@ -19,3 +19,4 @@
 * link:DevOps-module[DevOps module]
 ** link:continuous-integration[Continuous Integration - Running Test Cases on independent Infrastructure]
 ** link:continuous-delivery[Continuous Delivery - Building regression Test Suites with Jenkins and Selenium Grid]
+** link:Selenium-Grid[Selenium Grid]
