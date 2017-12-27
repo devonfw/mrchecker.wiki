@@ -168,7 +168,7 @@ The _GoogleResultPage_ class also has to extend _BasePage_ and include all requi
 
 [source, java]
 ----
-public static final By selectorResultList = By.cssSelector("#res");
+private static final By selectorResultList = By.cssSelector("#res");
 ----
 
 We'll use this selector inside a new _getter_-method, which will return all ListElements.
