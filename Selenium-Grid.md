@@ -6,6 +6,7 @@ Allows to run web/mobile browsers test cases to full fill bedrock factors, such 
 * scalable infrastructure (~50 simultaneous sessions at once)
 * huge variety of web browsers (from mobile to desktop)
 * Continuous Integration and Continuous Delivery process
+* support multi type programming languages  (java, javascript, python, ...) 
 
 
 In daily base test case execution/develop test automation engineer uses his local environments. 
