@@ -8,8 +8,8 @@
     * Every Test class must extend BaseTests
     * **TO FINISH** What for is BeforeClass,  Setup, Teardown, AfterClass
 * [Generate lavish report](https://github.com/devonfw/devonfw-testing/wiki/Allure-report)
-* [Run on different environments:  DEV, QA, SIT, PROD](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#different-environments)
-* [Inject set of test data – Data Driven approach](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#data-driven-approach) 
+* [Run on different environments:  DEV, QA, SIT, PROD](https://github.com/devonfw/devonfw-testing/wiki/Different-environments)
+* [Inject set of test data – Data Driven approach](https://github.com/devonfw/devonfw-testing/wiki/Data-driven-approach) 
 * **TO DO** [How to build Test Suites based on Tagged test cases](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#tags-and-test-suites)
 
 
@@ -17,16 +17,6 @@
 
 ### My first Test class
 [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-test-class)
-
-
-
-
-
-### Different environments
-[Different environments](https://github.com/devonfw/devonfw-testing/wiki/Different-environments)  
-
-### Data Driven approach
-[Data driven approach](https://github.com/devonfw/devonfw-testing/wiki/Data-driven-approach)
 
 
 ### Tags and Test Suites
