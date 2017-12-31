@@ -13,7 +13,7 @@ There are two ways to set up your Continuous Integration environment:
 
 1.  Create a Jenkins instance from scratch (e.g. by using the Jenkins Docker image)
 
-Using a clean Jenkins instance requires the installation of additional plugins. The plugins required and their versions can be found on https://github.com/devonfw/devonfw-testing/wiki/jenkins-plugins[this page].
+Using a clean Jenkins instance requires the installation of additional plugins. The plugins required and their versions can be found on [this page](https://github.com/devonfw/devonfw-testing/wiki/jenkins-plugins).
 
 2. Use thre pre-configured custom Docker image provided by us
 
