@@ -22,8 +22,8 @@ As a result, we must **test our developed test case** just as it is done during 
 
 # Continuous Integration (CI) and Continuous Delivery (CD)
  
-* Continuous Integration (CI) - procedure where quality gates validate test case creation process  
-* Continuous Delivery (CD) - procedure where we include as smoke/regression/security created test cases, validated against CI
+* [Continuous Integration (CI)](continuous-integration) - procedure where quality gates validate test case creation process  
+* [Continuous Delivery (CD)](continuous-delivery) - procedure where we include as smoke/regression/security created test cases, validated against CI
  
 ![Continuous Integration and Continuous Delivery](images/ci-cd.png)
 
