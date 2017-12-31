@@ -13,14 +13,14 @@ However created browser test case must be able to run on any other infrastructur
 
 # Selenium Grid structure
 
-![](images/seleniumgrid/Slide6.PNG)
+![](images/seleniumgrid/Slide7.PNG) 
 
 Selenium Grid is based on two, not to much complicated ingredients.
 1. Selenium Hub
 2. Selenium Node
 
 
-![](images/seleniumgrid/Slide7.PNG)  
+ 
 
   
 
@@ -28,3 +28,9 @@ Selenium Grid is based on two, not to much complicated ingredients.
 # How to setup
 
 # Hot to use it with **E2E Allure Test Frameworks**
+
+
+
+
+
+![](images/seleniumgrid/Slide6.PNG)
