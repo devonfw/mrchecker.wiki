@@ -35,11 +35,17 @@ There are two solution:
 * Cloud, scalable solution - [link](https://bitbucket.org/lukasz_stefaniszyn/seleniumgriddockercompose/overview)
 
 Pros and cons of both solutions: 
+
 ![](images/seleniumgrid/Slide6.PNG)
 
 
-# Hot to use it with **E2E Allure Test Frameworks**
+# How to use it with **E2E Allure Test Frameworks**
 
+Run this command either in Eclipse or in Jenkins. 
+`mvn test -Dtest=com.capgemini.ntc.selenium.tests.samples.resolutions.ResolutionTest -DseleniumGrid=true -Dbrowser=chrome`
+
+As a result of this command: 
+1. -DseleniumGrid=true   -   
 
 
 
