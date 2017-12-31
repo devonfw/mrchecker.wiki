@@ -1,3 +1,29 @@
-![](images/devops/DevOps_infrastructure.png) 
+# How do we see DevOps
 
+DevOps it is mix of three key components in technical project: 
+* people skills and mid set
+* processes 
+* tools 
+
+In **E2E Allure Test Framework** we would like to address majority of this components. 
+![](images/devops/DevOps_infrastructure.png)
+
+# QA team goal
+
+As a QA engineers we always take care a lot of about product code quality.
+
+Therefore we also have to understand, **test case it is also a code which must validated** against quality gates. 
+As a result we must **test our developed test case** just as it is done during standard Software Delivery Life Cycle.  
+
+# Well rounded test case production process
+
+* How we define top notch test cases develop process in **E2E Allure Test Framework**
+![TC_develop_process](images/devops/TC_develop_process.png)
+
+# Continuous Integration (CI) and Continuous Delivery (CD)
+ 
+* Continuous Integration (CI) - procedure where quality gates validate test case creation process  
+* Continuous Delivery (CD) - procedure where we include as smoke/regression/security created test cases, validated against CI
+ 
 ![Continuous Integration and Continuous Delivery](images/ci-cd.png)
+
