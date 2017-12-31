@@ -4,13 +4,13 @@
 
 # Core test module functions
 
-* [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#my-first-test-class)
+* [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-test-class)
     * Every Test class must extend BaseTests
     * **TO FINISH** What for is BeforeClass,  Setup, Teardown, AfterClass
 * [Generate lavish report](https://github.com/devonfw/devonfw-testing/wiki/Allure-report)
 * [Run on different environments:  DEV, QA, SIT, PROD](https://github.com/devonfw/devonfw-testing/wiki/Different-environments)
 * [Inject set of test data – Data Driven approach](https://github.com/devonfw/devonfw-testing/wiki/Data-driven-approach) 
-* **TO DO** [How to build Test Suites based on Tagged test cases](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module#tags-and-test-suites)
+* **TO DO** [How to build Test Suites based on Tagged test cases](https://github.com/devonfw/devonfw-testing/wiki/tags-and-test-suites)
 
 
 ***
