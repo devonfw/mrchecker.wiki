@@ -17,6 +17,6 @@
 * link:Mobile-test-module[Mobile test module]
 * link:Standalone-test-module[Standalone test module]
 * link:DevOps-module[DevOps module]
-** link:continuous-integration[Continuous Integration - Running Test Cases on independent Infrastructure]
-** link:continuous-delivery[Continuous Delivery - Building regression Test Suites with Jenkins and Selenium Grid]
+** link:continuous-integration[Continuous Integration]
+** link:continuous-delivery[Continuous Delivery]
 ** link:Selenium-Grid[Selenium Grid]
