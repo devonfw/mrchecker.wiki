@@ -1,13 +1,8 @@
-:toc: macro
-toc::[]
-:idprefix:
-:idseparator: -
-
 # Continuous Integration
 
-image::images/ci-cd.png["Continuous Integration and Continuous Delivery", link="images/ci-cd.png"]
-image::images/devops/Standard_CI.png["Continuous Integration", link="images/devops/Standard_CI.png"]
-image::images/devops/TC_develop_process.png["TC_develop_process", link="images/devops/TC_develop_process.png"]
+![Continuous Integration and Continuous Delivery](images/ci-cd.png)
+![Continuous Integration](images/devops/Standard_CI.png)
+![TC_develop_process](images/devops/TC_develop_process.png)
 
 
 
@@ -31,13 +26,13 @@ Jenkins is an Open Source Continuous Integration Tool. It allows the user to cre
 
 Tests created by using the testing framework can be easily implemented on a Jenkins instance. The following chapter will describe such a job configuration. If you're running your own Jenkins instance you may have to install additional plugins listed on the page https://github.com/devonfw/devonfw-testing/wiki/jenkins-plugins[Jenkins Plugins] for a trouble-free integration of your tests.
 
-1. *Initial Configuration*
+1. Initial Configuration
 
 The test job is configured as a so-called _parametrized_ job. This means, after starting the job, parameters can be specified, which will then be used in the build process. In this case, _branch_ and _testname_ will be expected when starting the job. These parameters specify which branch in the code repository should be checked out (possibly feature branch) and the name of the test, that should be executed.
 
-!["Parameterized Jenkins Job"](images/jenkins-parameterized.png")
+![Parameterized Jenkins Job](images/jenkins-parameterized.png)
 
-2. *Build Process Configuration*
+1. Build Process Configuration
 
 * The first step inside the build process configuration is to get the author of the commit that was made. The mail will be extracted and gets stored in a file called _build.properties_. This way, the author can be notified if the build fails.
 
@@ -55,7 +50,7 @@ The test job is configured as a so-called _parametrized_ job. This means, after 
 
 ![Generating reports](images/jenkins-build-4.png)
 
-1. *Post Build Configuration*
+1. Post Build Configuration
 
 * At first, the results will be imported to the Allure System.
 
@@ -66,10 +61,10 @@ The test job is configured as a so-called _parametrized_ job. This means, after 
 ![Reporting JUnit test reports](images/jenkins-post-2.png)
 
 * Finally, an E-Mail will be sent to the previously extracted author of the commit.
-+
+
 ![Sending mail on failure](images/jenkins-post-3.png)
 
-=== Allure Reports
+### Allure Reports
 
 Allure is a tool designed for test reports. In our case, we'll use the Allure Jenkins plugin. When integrating Allure in the Jenkins job configuration, we'll have direct access to the build's test report.
 
