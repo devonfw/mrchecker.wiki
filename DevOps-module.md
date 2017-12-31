@@ -6,7 +6,6 @@ DevOps it is mix of three key components in technical project:
 * tools 
 
 In **E2E Allure Test Framework** we would like to address majority of this components. 
-![](images/devops/DevOps_infrastructure.png)
 
 # QA team goal
 
@@ -27,3 +26,6 @@ As a result, we must **test our developed test case** just as it is done during 
  
 ![Continuous Integration and Continuous Delivery](images/ci-cd.png)
 
+# What you will receive in this DevOps module 
+
+![](images/devops/DevOps_infrastructure.png)
