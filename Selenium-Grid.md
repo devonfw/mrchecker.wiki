@@ -16,7 +16,7 @@ However created browser test case must be able to run on any other infrastructur
 
 ![](images/seleniumgrid/Slide7.PNG) 
 
-Full documentation for Selenium Grid can be found [here](https://github.com/SeleniumHQ/selenium)
+Full documentation for Selenium Grid can be found [here](https://github.com/SeleniumHQ/selenium) and [here](http://docs.seleniumhq.org/docs/07_selenium_grid.jsp)
 
 As vanila flavor Selenium Grid is based on two, not to much complicated, ingredients:
 1. Selenium Hub  - as a one machine, accepts connections to grid from test cases executors. Moreover it plays managerial role in connection to/from Selenium Nodes
@@ -30,10 +30,17 @@ As vanila flavor Selenium Grid is based on two, not to much complicated, ingredi
 
 # How to setup
 
+There are two solution: 
+* Classic, static solution - [link](http://docs.seleniumhq.org/docs/07_selenium_grid.jsp#installation)
+* Cloud, scalable solution - [link](https://bitbucket.org/lukasz_stefaniszyn/seleniumgriddockercompose/overview)
+
+Pros and cons of both solutions: 
+![](images/seleniumgrid/Slide6.PNG)
+
+
 # Hot to use it with **E2E Allure Test Frameworks**
 
 
 
 
 
-![](images/seleniumgrid/Slide6.PNG)
