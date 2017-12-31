@@ -12,8 +12,8 @@ In **E2E Allure Test Framework** we would like to address majority of this compo
 
 As a QA engineers we always take care a lot of about product code quality.
 
-Therefore we also have to understand, **test case it is also a code which must validated** against quality gates. 
-As a result we must **test our developed test case** just as it is done during standard Software Delivery Life Cycle.  
+Therefore we also have to understand, **test case it is also a code which must be validated** against quality gates. 
+As a result, we must **test our developed test case** just as it is done during standard Software Delivery Life Cycle.  
 
 # Well rounded test case production process
 
