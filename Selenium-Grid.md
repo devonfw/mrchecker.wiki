@@ -42,11 +42,16 @@ Pros and cons of both solutions:
 # How to use it with **E2E Allure Test Frameworks**
 
 Run this command either in Eclipse or in Jenkins. 
-`mvn test -Dtest=com.capgemini.ntc.selenium.tests.samples.resolutions.ResolutionTest -DseleniumGrid=true -Dbrowser=chrome`
+
+`mvn test -Dtest=com.capgemini.ntc.selenium.tests.samples.resolutions.ResolutionTest -DseleniumGrid="http://10.40.232.61:4444/wd/hub" -Dos=LINUX -Dbrowser=chrome`
 
 As a result of this command: 
-1. -DseleniumGrid=true   -   
++ **-Dtest=com.capgemini.ntc.selenium.tests.samples.resolutions.ResolutionTest** - name of test case to execute
++ **-DseleniumGrid="http://10.40.232.61:4444/wd/hub"**   -  IP address of Selenium Hub 
++ **-Dos=LINUX** - what operating system must taken while test case execution 
++ **-Dbrowser=chrome** - what type of browser will be used while test case execution
 
+![](images/seleniumgrid/SeleniumGrid_Example.png)
 
 
 
