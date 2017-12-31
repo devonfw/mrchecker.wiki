@@ -1,8 +1,29 @@
 # What it is Selenium Grid
-
 ![](images/seleniumgrid/Slide2.PNG)  
-![](images/seleniumgrid/Slide6.PNG)  
+
+Allows to run web/mobile browsers test cases to full fill bedrock factors, such as: 
+* independence infrastructure , similar to end users
+* scalable infrastructure (~50 simultaneous sessions at once)
+* huge variety of web browsers (from mobile to desktop)
+* Continuous Integration and Continuous Delivery process
+
+
+In daily base test case execution/develop test automation engineer uses his local environments. 
+However created browser test case must be able to run on any other infrastructure. Therefore Selenium Grid allows us this portability.     
+
+# Selenium Grid structure
+
+![](images/seleniumgrid/Slide6.PNG)
+
+Selenium Grid is based on two, not to much complicated ingredients.
+1. Selenium Hub
+2. Selenium Node
+
+
 ![](images/seleniumgrid/Slide7.PNG)  
+
+  
+
 
 # How to setup
 
