@@ -18,9 +18,9 @@ However created browser test case must be able to run on any other infrastructur
 
 Full documentation for Selenium Grid can be found [here](https://github.com/SeleniumHQ/selenium)
 
-As vanila flavor Selenium Grid is based on two, not to much complicated, ingredients.
-1. Selenium Hub  - as a one machine, accepts connections to grid from test cases, as so manages connection to Selenium Nodes
-2. Selenium Node - from one to many machines, where on each is installed browser used during test case execution. 
+As vanila flavor Selenium Grid is based on two, not to much complicated, ingredients:
+1. Selenium Hub  - as a one machine, accepts connections to grid from test cases executors. Moreover it plays managerial role in connection to/from Selenium Nodes
+2. Selenium Node - from one to many machines, where on each machine is installed browser used during test case execution. 
 
 
  
