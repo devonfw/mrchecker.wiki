@@ -1,0 +1,33 @@
+### Allure Reports
+
+Allure is a tool designed for test reports. In our case, we'll use the Allure Jenkins plugin. When integrating Allure in the Jenkins job configuration, we'll have direct access to the build's test report.
+
+![Jenkins Job Overview](images/jenkins-job-overview.PNG)
+
+There are several ways to access the Allure Test Reports:
+
+. Using the "Allure Report" button on the left navigation bar or center of the general job overview
+. Using the "Allure Report" button on theleft navigation bar or center of a specific build overview
+
+Afterwards you'll be greeted with either the general Allure Dashboard (showing the newest build) or the Allure Dashboard for a specific (older) build.
+
+![Allure Dashboard](images/allure-dashboard.PNG)
+
+The Dashboard provides a graphical overview on how many test cases were successful, failed or are broken.
+
+. *Passed* means, that the test case was executed successfully.
+. *Broken* means, that there were mistakes inside of the test method or test class. As tests are being treated as code, broken code has to be expected, resulting in occasionally _broken_ test results.
+. *Failed* means that an assertion failed.
+
+#### Defects
+
+The defects tab lists out all the defects that occurred, including a description. Clicking on a list item displays the test case which resulted in an error. Again, clicking on the test case allows the user to have a look at the test case steps, as well as Log files or Screenshots of the failure.
+
+![Allure Defects Page](images/allure-defects.PNG)
+
+#### Graph
+
+The graph page includes a pie chart of all tests, showing their result status (failed, passed, etc.). Another graph allows insight into the time elapsed during the tests. This is a very useful information to find and eliminate possible bottlenecks in test implementations.
+
+![Allure Graphs Page](images/allure-graphs.PNG)
+
