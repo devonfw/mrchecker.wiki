@@ -25,7 +25,7 @@ Jenkins is an Open Source Continuous Integration Tool. It allows the user to cre
 
 ### Jenkins Configuration
 
-Tests created by using the testing framework can be easily implemented on a Jenkins instance. The following chapter will describe such a job configuration. If you're running your own Jenkins instance you may have to install additional plugins listed on the page https://github.com/devonfw/devonfw-testing/wiki/jenkins-plugins[Jenkins Plugins] for a trouble-free integration of your tests.
+Tests created by using the testing framework can be easily implemented on a Jenkins instance. The following chapter will describe such a job configuration. If you're running your own Jenkins instance you may have to install additional plugins listed on the page [Jenkins Plugins](https://github.com/devonfw/devonfw-testing/wiki/jenkins-plugins) for a trouble-free integration of your tests.
 
 1. Initial Configuration
 
