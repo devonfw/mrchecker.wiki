@@ -27,13 +27,19 @@ Jenkins is an Open Source Continuous Integration Tool. It allows the user to cre
 
 Tests created by using the testing framework can be easily implemented on a Jenkins instance. The following chapter will describe such a job configuration. If you're running your own Jenkins instance you may have to install additional plugins listed on the page [Jenkins Plugins](https://github.com/devonfw/devonfw-testing/wiki/jenkins-plugins) for a trouble-free integration of your tests.
 
+
+***
+
 1. Initial Configuration
 
 The test job is configured as a so-called _parametrized_ job. This means, after starting the job, parameters can be specified, which will then be used in the build process. In this case, _branch_ and _testname_ will be expected when starting the job. These parameters specify which branch in the code repository should be checked out (possibly feature branch) and the name of the test, that should be executed.
 
 ![Parameterized Jenkins Job](images/jenkins-parameterized.png)
 
-1. Build Process Configuration
+
+***
+
+2. Build Process Configuration
 
 * The first step inside the build process configuration is to get the author of the commit that was made. The mail will be extracted and gets stored in a file called _build.properties_. This way, the author can be notified if the build fails.
 
@@ -51,7 +57,10 @@ The test job is configured as a so-called _parametrized_ job. This means, after 
 
 ![Generating reports](images/jenkins-build-4.png)
 
-1. Post Build Configuration
+
+***
+
+3. Post Build Configuration
 
 * At first, the results will be imported to the Allure System.
 
