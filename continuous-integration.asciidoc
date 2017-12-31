@@ -6,8 +6,8 @@ toc::[]
 = Continuous Integration
 
 image::images/ci-cd.png["Continuous Integration and Continuous Delivery", width="450", link="images/ci-cd.png"]
-image::images/devops/Standard_CI.png["Continuous Integration", width="450", link="images/devops/Standard_CI.png"]
-image::images/devops/TC_develop_process.png["TC_develop_process", width="450", link="images/devops/TC_develop_process.png"]
+image::images/devops/Standard_CI.png["Continuous Integration", link="images/devops/Standard_CI.png"]
+image::images/devops/TC_develop_process.png["TC_develop_process", link="images/devops/TC_develop_process.png"]
 
 
 
