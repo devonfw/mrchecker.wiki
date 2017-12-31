@@ -2,14 +2,15 @@
 
 As a QA engineers we always take care a lot of about product code quality.
 
-Therefore we also have to understand, **test case it is also a code witch must validated**. As a result we must **test our developed test case** just as it done during Software Delivery Life Cycle.  
+Therefore we also have to understand, **test case it is also a code witch must validated** against quality gates. 
+As a result we must **test our developed test case** just as it is done during standard Software Delivery Life Cycle.  
 
 
 * How we define top notch test cases develop process in **E2E Allure Test Framework**
 ![TC_develop_process](images/devops/TC_develop_process.png)
 
 
-Embrace quality with Continuous Integration while we produce test case
+* Embrace quality with Continuous Integration while we produce test case
 ![Continuous Integration](images/devops/Standard_CI.png)
 
 
