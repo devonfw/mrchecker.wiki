@@ -1,3 +1,10 @@
+Content:
+* [What it is Selenium Grid](https://github.com/devonfw/devonfw-testing/wiki/Selenium-Grid#what-it-is-selenium-grid)
+* [Selenium Grid structure](https://github.com/devonfw/devonfw-testing/wiki/Selenium-Grid#selenium-grid-structure)
+* [How to setup](https://github.com/devonfw/devonfw-testing/wiki/Selenium-Grid#how-to-setup)
+* [How to use it with E2E Allure Test Frameworks](https://github.com/devonfw/devonfw-testing/wiki/Selenium-Grid#how-to-use-it-with-e2e-allure-test-frameworks)
+
+
 # What it is Selenium Grid
 ![](images/seleniumgrid/Slide2.PNG)  
 
