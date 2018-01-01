@@ -1,9 +1,9 @@
 Content:
 * [Overview](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#overview)
 * [Jenkins overview](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#jenkins-overview)
-    * [Jenkins Smoke Tests]()  
-    * [Jenkins Integration Tests]()
-    * [Jenkins Performance Tests]()
+    * [Jenkins for Smoke Tests]()  
+    * [Jenkins for Integration Tests]()
+    * [Jenkins for Performance Tests]()
 
 
 ***
