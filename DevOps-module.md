@@ -1,3 +1,11 @@
+Content:
+* [How do we see DevOps](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#how-do-we-see-devops)
+* [QA team goal](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#qa-team-goal)
+* [Well rounded test case production process](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#well-rounded-test-case-production-process)
+* [Continuous Integration (CI) and Continuous Delivery (CD)](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#continuous-integration-ci-and-continuous-delivery-cd)
+* [What will you receive in this DevOps module](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#what-will-you-receive-in-this-devops-module)
+
+***
 # How do we see DevOps
 
 DevOps it is mix of three key components in technical project: 
