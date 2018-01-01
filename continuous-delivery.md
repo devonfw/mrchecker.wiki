@@ -9,12 +9,13 @@ Content:
 ***
 
 
-# Continuous Integration
+# Continuous Delivery
 
-Include quality with Continuous Deploy while product release
+Include quality with Continuous Delivery during product release
 ![CD](images/devops/CD.png)
 
 ## Overview
 
-There are two ways to set up your Continuous Integration environment:
+CD from Jenkins point of view does not change a lot from Continuous Integration one. 
+For Jenkins CD setup please use the same Jenkins settings as for CI [link](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#jenkins-configuration) 
 
