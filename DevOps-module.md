@@ -26,6 +26,6 @@ As a result, we must **test our developed test case** just as it is done during 
  
 ![Continuous Integration and Continuous Delivery](images/ci-cd.png)
 
-# What you will receive in this DevOps module 
+# What will you receive in this DevOps module 
 
 ![](images/devops/DevOps_infrastructure.png)
