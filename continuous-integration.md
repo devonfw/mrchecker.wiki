@@ -2,15 +2,16 @@
 
 Embrace quality with Continuous Integration while you produce test case\s
 
-![Continuous Integration](images/devops/Standard_CI.png)
-
 Content:
 * [Overview](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#overview)
 * [Jenkins overview](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#jenkins-overview)
-*   
+    * [Jenkins initial-configuration](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#initial-configuration)  
+    * [Jenkins build configuration](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#build-process-configuration)
+    * [Jenkins post build configuration](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#post-build-configuration)
+* [Using the Pre-Configured Custom Docker Image](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#using-the-pre-configured-custom-docker-image)
 
 
-
+![Continuous Integration](images/devops/Standard_CI.png)
 
 ## Overview
 
