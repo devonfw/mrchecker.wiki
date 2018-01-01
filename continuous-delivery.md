@@ -21,9 +21,10 @@ CD from Jenkins point of view does not change a lot from Continuous Integration 
 ## Jenkins overview
 
 For Jenkins CD setup please use the same Jenkins settings as for CI [link](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#jenkins-configuration) 
-The only difference:
-* is what type of test you we will execute. Before we have been picking test case(s), however now we will choose test suite(s)
+The only difference is:
+* what type of test you we will execute. Before we have been picking test case(s), however now we will choose test suite(s)
 * who will will trigger given Smoke/Integration/Performance job 
+* what is the name of official branch. This branch ought to use be used always in every CD execution. It will be either *master*, or *develop*.
 
 
 ### Jenkins for Smoke Tests
