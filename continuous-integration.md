@@ -1,8 +1,13 @@
 # Continuous Integration
 
-Embrace quality with Continuous Integration while we produce test case
+Embrace quality with Continuous Integration while you produce test case\s
 
 ![Continuous Integration](images/devops/Standard_CI.png)
+
+Content:
+* [Overview](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#overview)
+* [Jenkins overview](https://github.com/devonfw/devonfw-testing/wiki/continuous-integration#jenkins-overview)
+*   
 
 
 
