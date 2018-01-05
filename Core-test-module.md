@@ -3,11 +3,19 @@
 
 
 # Core test module functions
+* [Test reports with logs and/or screenshoots](https://github.com/devonfw/devonfw-testing/wiki/Allure-report)
+* [Test groups/tags]()
+* [Data Driven approach](https://github.com/devonfw/devonfw-testing/wiki/Data-driven-approach) 
+* [Test case parallel execution]()
+* [BDD - Gherkin - Cucumber approach]()
+* [Run on independent Operating Systems]()
+* [Externalize test environment (DEV, QA, SIT, PROD)](https://github.com/devonfw/devonfw-testing/wiki/Different-environments)
+
+
+
+* **TO DO** [How to build Test Suites based on Tagged test cases](https://github.com/devonfw/devonfw-testing/wiki/tags-and-test-suites)
+
 
 * [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-test-class)
     * Every Test class must extend BaseTests
     * **TO FINISH** What for is BeforeClass,  Setup, Teardown, AfterClass
-* [Generate lavish report](https://github.com/devonfw/devonfw-testing/wiki/Allure-report)
-* [Run on different environments:  DEV, QA, SIT, PROD](https://github.com/devonfw/devonfw-testing/wiki/Different-environments)
-* [Inject set of test data – Data Driven approach](https://github.com/devonfw/devonfw-testing/wiki/Data-driven-approach) 
-* **TO DO** [How to build Test Suites based on Tagged test cases](https://github.com/devonfw/devonfw-testing/wiki/tags-and-test-suites)
