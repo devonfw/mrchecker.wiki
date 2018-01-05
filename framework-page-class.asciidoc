@@ -9,7 +9,7 @@ Page Object Models allow the representation of a webpage as a Java Class. It con
 
 == Initialization
 
-*Source folder*: selenium_workshop/src/main/java
+*Source folder*: allure-app-under-test/src/main/java
 
 *Name*: com.example.selenium.pages.YOUR_PROJECT
 

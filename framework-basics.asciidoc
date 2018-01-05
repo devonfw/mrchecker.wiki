@@ -7,7 +7,7 @@ toc::[]
 
 == Framework Overview
 
-To use the framework the user should be familiar with at least *these three packages* inside of the root directory _selenium_workshop_:
+To use the framework the user should be familiar with at least *these three packages* inside of the root directory _allure-app-under-test_:
 
 * _src/main/java_
 +
@@ -15,7 +15,7 @@ _Page Object_ classes should be placed in this directory. A few examples come pr
 +
 [source]
 ----
-selenium_workshop
+allure-app-under-test
 	src/main/java
 		selenium
 			pages
@@ -29,7 +29,7 @@ This path contains the test case classes. Again, a few examples are included wit
 +
 [source]
 ----
-selenium_workshop
+allure-app-under-test
 	src/test/java
 		selenium.tests
 			tests

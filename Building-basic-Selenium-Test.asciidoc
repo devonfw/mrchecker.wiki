@@ -24,7 +24,7 @@ We will need two new packages, one for the new page classes, the other one for o
 
 Open Eclipse, use the "Project Explorer" on the left to navigate to
 
-selenium_workshop -> src/test/java -> com.example -> selenium.tests -> tests
+allure-app-under-test -> src/test/java -> com.example -> selenium.tests -> tests
 
 Right click on "tests", click on "New" -> New Package. We'll the new package "com.example.selenium.tests.googleSearch".
 
@@ -34,7 +34,7 @@ image::images/new-test-class-package.png["Creating a new test class package", wi
 
 Navigate to
 
-selenium_workshop -> src/main/java -> com.example -> selenium -> pages
+allure-app-under-test -> src/main/java -> com.example -> selenium -> pages
 
 Right click on "pages", click on "New" -> New Package. The new package will be called "com.example.selenium.pages.googleSearch".
 

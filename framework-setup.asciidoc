@@ -44,7 +44,7 @@ As soon as all requirements are met, the framework can be installed.
 
 . *Downloading the Framework*
 +
-The framework can be downloaded https://bitbucket.org/capntc/selenium_workshop/downloads/testing-selenium-java-applications.7z[here].
+The framework can be downloaded https://bitbucket.org/capntc/allure-app-under-test/downloads/testing-selenium-java-applications.7z[here].
 
 . *Unzipping*
 +
@@ -55,13 +55,13 @@ image::images/7zip.png["Unzipping the framework with 7-Zip", width="450", link="
 == Starting the IDE
 
 . Use the script "start-eclipse.bat" to run the Eclipse IDE.
-. When running the IDE for the first time, a project called "selenium_workshop" should already be imported as default. If not however, it can be re-imported manually.
+. When running the IDE for the first time, a project called "allure-app-under-test" should already be imported as default. If not however, it can be re-imported manually.
 . Click on File -> Import -> "Existing Maven Projects"
 +
 image::images/import_maven.png["Importing Maven Project", width="450", link="images/import_maven.png"]
-. When being prompted for the Project "Root Folder", select "selenium_workshop". It's located at:
+. When being prompted for the Project "Root Folder", select "allure-app-under-test". It's located at:
 +
-_your_extracted_framework/workspace/selenium_workshop_
+_your_extracted_framework/workspace/allure-app-under-test_
 +
 Finally, select check the _pom.xml_ and click on finish to import the project.
 +
