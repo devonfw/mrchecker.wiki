@@ -4,7 +4,7 @@
 
 # Core test module functions
 * [Test reports with logs and/or screenshoots](https://github.com/devonfw/devonfw-testing/wiki/Allure-report)
-* [Test groups/tags](https://github.com/devonfw/devonfw-testing/wiki/tags-and-test-suites)
+* [Test groups/tags](https://github.com/devonfw/devonfw-testing/wiki/Tags---categories-and-test-suites)
 * [Data Driven approach](https://github.com/devonfw/devonfw-testing/wiki/Data-driven-approach) 
 * [Test case parallel execution](https://github.com/devonfw/devonfw-testing/wiki/parallel-test-execution)
 * [BDD - Gherkin - Cucumber approach]()
