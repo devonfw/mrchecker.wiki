@@ -1,4 +1,33 @@
-### Allure Reports
+# Allure Logger  - > BFLogger 
+
+In Allure E2E Test Framework you have ability to use and log any additional information crucial either for: 
+* test steps
+* test exection
+* page object actions , and many more. 
+
+## Where to find saved loggs
+Every logged information is saved in separate test file, as a result of use parallel tests execution.
+
+Place where they are saved: 
+1. In test folder _C:\Allure_Test_Framework\allure-app-under-test\logs_
+1. In every Allure Test report, logs are always embedded as a attachment, according to test run.
+
+
+
+## How to use logger: 
+* Start typing 
+> BFLogger
+* Then type **.** (dot)
+
+## Type of loggers:
+* *BFLogger.logInfo("Your text")*  - used for test steps
+* *BFLogger.logDebug("Your text")*  - used for non official information, either during test build process or in Page Object files
+* *BFLogger.logError("Your text")* - used to emphasize critical information
+
+
+
+
+# Allure Reports
 
 Allure is a tool designed for test reports. In our case, we'll use the Allure Jenkins plugin. When integrating Allure in the Jenkins job configuration, we'll have direct access to the build's test report.
 
@@ -19,13 +48,13 @@ The Dashboard provides a graphical overview on how many test cases were successf
 * **Broken** means, that there were mistakes inside of the test method or test class. As tests are being treated as code, broken code has to be expected, resulting in occasionally _broken_ test results.
 * **Failed** means that an assertion failed.
 
-#### Defects
+## Defects
 
 The defects tab lists out all the defects that occurred, including a description. Clicking on a list item displays the test case which resulted in an error. Again, clicking on the test case allows the user to have a look at the test case steps, as well as Log files or Screenshots of the failure.
 
 ![Allure Defects Page](images/allure-defects.PNG)
 
-#### Graph
+## Graph
 
 The graph page includes a pie chart of all tests, showing their result status (failed, passed, etc.). Another graph allows insight into the time elapsed during the tests. This is a very useful information to find and eliminate possible bottlenecks in test implementations.
 
