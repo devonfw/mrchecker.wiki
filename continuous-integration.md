@@ -70,7 +70,7 @@ The test job is configured as a so-called _parametrized_ job. This means, after 
 
 #### Post Build Configuration
 
-* At first, the results will be imported to the Allure System.
+* At first, the results will be imported to the [Allure System](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#allure-reports).
 
 ![Reporting test results to Allure](images/jenkins-post-1.png)
 
