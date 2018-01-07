@@ -24,12 +24,31 @@ Regression testing is a type of [software testing](https://en.wikipedia.org/wiki
 
 
 
-
-
-
-
+***
 
 # How to build Test Suite based on tags
+
+## Structure of Test Suite
+
+![](images/tags/Tags_TestSuite.PNG)
+
+Where:
+* *@RunWith(WildcardPatternSuiteBF.class)*  - search for test files under */src/test/java*
+* *@IncludeCategories({ TestsTag1.class })* - search all test files with Tag *"TestsTag1.class"*
+* *@ExcludeCategories({ })* - at last exclude test files. In this example, there is not exclusion
+* *@SuiteClasses({ "\*\*/\*Test.class" })* - search only test files, where file name ends with *"<anyChar/s>Test.class"*
+* *public class TS_Tag1*  - name of Test Suite "TS_Tag1"
+
+Most commonly used filter to build Test Suite is usage of: 
+* *@IncludeCategories({ })* 
+* *@ExcludeCategories({ })* 
+
+Example: 
+1. *@IncludeCategories({ TestsTag1.class })* ,  *@ExcludeCategories({ })*   ->   will execute all test cases with tag *TestsTag1.class*
+2. *@IncludeCategories({ TestsTag1.class })* ,  *@ExcludeCategories({ SlowTest.class })*   ->   will execute all test cases with tag *"TestsTag1.class"* although it will exclude, from this list, test cases with tag *"SlowTest.class"*
+3. *@IncludeCategories({ })* ,  *@ExcludeCategories({ SlowTest.class })*   ->   will execute all test cases from */src/test/java*, although it will exclude, from this list, test cases with tag *"SlowTest.class"*
+
+
 
 ## Annotation in *Test* *Suite* 
 
