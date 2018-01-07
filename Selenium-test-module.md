@@ -32,4 +32,4 @@ https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities
 ### How to start?
 
 Read: 
-[My first Test class](https://github.com/devonfw/devonfw-testing/wiki/Building-basic-Selenium-Test)
+[My first Selenium Test](https://github.com/devonfw/devonfw-testing/wiki/Building-basic-Selenium-Test)
