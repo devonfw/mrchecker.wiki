@@ -16,4 +16,4 @@
 ### How to start?
 
 Read: 
-[My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-test-class)
+[My first Test Class](https://github.com/devonfw/devonfw-testing/wiki/framework-test-class)
