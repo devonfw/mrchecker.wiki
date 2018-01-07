@@ -3,7 +3,7 @@ Content:
 * [How to build Test Suite based on tags](https://github.com/devonfw/devonfw-testing/wiki/Tags---categories-and-test-suites#how-to-build-test-suite-based-on-tags)
     * [Structure of Test Suite](https://github.com/devonfw/devonfw-testing/wiki/Tags---categories-and-test-suites#structure-of-test-suite)
     * [Structure of Test Case](https://github.com/devonfw/devonfw-testing/wiki/Tags---categories-and-test-suites#structure-of-test-case)
-    * [https://github.com/devonfw/devonfw-testing/wiki/Tags---categories-and-test-suites#structure-of-tags--categories](https://github.com/devonfw/devonfw-testing/wiki/Tags---categories-and-test-suites#structure-of-tags--categories)
+    * [Structure of Tags / Categories](https://github.com/devonfw/devonfw-testing/wiki/Tags---categories-and-test-suites#structure-of-tags--categories)
 * [How to run Test Suite](https://github.com/devonfw/devonfw-testing/wiki/Tags---categories-and-test-suites#how-to-run-test-suite)
 
 
