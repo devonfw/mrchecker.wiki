@@ -70,6 +70,17 @@ Where:
 
 ## Structure of Tags / Categories
 
+Tag name: *TestsTag1.class*
+![](images/tags/Tags_TagNameTestTag1.PNG)
+
+Tag name: *TestsSmoke.class*
+![](images/tags/Tags_TagNameSmoke.PNG)
+
+Tag name: *TestSelenium.class*
+![](images/tags/Tags_TagNameSelenium.PNG)
+
+
+
 
 
 ## How to run Test Suite
