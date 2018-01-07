@@ -21,7 +21,7 @@
     * Verification points of well-defined Page classes and Test classes - [documentation](https://github.com/devonfw/devonfw-testing/blob/master/allure-app-under-test/CONTRIBUTING.md)
 
 
-* **TO DO** [Run on different browsers:   Chrome, Firefox, IE, Safari, Edge](https://github.com/devonfw/devonfw-testing/wiki/Run-on-different-browsers)
+* [Run on different browsers:   Chrome, Firefox, IE, Safari, Edge](https://github.com/devonfw/devonfw-testing/wiki/Run-on-different-browsers)
 
 * **TO DO** [Run with full range of resolution (mobile and desktop): testing Response Design Webpage](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module#run-for-different-resolutions) 
 
