@@ -15,9 +15,9 @@ Afterwards you'll be greeted with either the general Allure Dashboard (showing t
 
 The Dashboard provides a graphical overview on how many test cases were successful, failed or are broken.
 
-. *Passed* means, that the test case was executed successfully.
-. *Broken* means, that there were mistakes inside of the test method or test class. As tests are being treated as code, broken code has to be expected, resulting in occasionally _broken_ test results.
-. *Failed* means that an assertion failed.
+* **Passed** means, that the test case was executed successfully.
+* **Broken** means, that there were mistakes inside of the test method or test class. As tests are being treated as code, broken code has to be expected, resulting in occasionally _broken_ test results.
+* **Failed** means that an assertion failed.
 
 #### Defects
 
