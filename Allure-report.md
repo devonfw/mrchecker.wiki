@@ -34,6 +34,8 @@ Place where they are saved:
 
 # Allure Reports
 
+![](images/allure/Allure_Report_overview.png)
+
 Allure is a tool designed for test reports. In our case, we'll use the Allure Jenkins plugin. When integrating Allure in the Jenkins job configuration, we'll have direct access to the build's test report.
 
 ![Jenkins Job Overview](images/jenkins-job-overview.PNG)
