@@ -6,8 +6,8 @@ Allure is a tool designed for test reports. In our case, we'll use the Allure Je
 
 There are several ways to access the Allure Test Reports:
 
-. Using the "Allure Report" button on the left navigation bar or center of the general job overview
-. Using the "Allure Report" button on theleft navigation bar or center of a specific build overview
+* Using the "Allure Report" button on the left navigation bar or center of the general job overview
+* Using the "Allure Report" button on the left navigation bar or center of a specific build overview
 
 Afterwards you'll be greeted with either the general Allure Dashboard (showing the newest build) or the Allure Dashboard for a specific (older) build.
 
