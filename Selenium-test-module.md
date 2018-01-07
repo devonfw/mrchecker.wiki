@@ -23,9 +23,8 @@
 
 * [Run on different browsers:   Chrome, Firefox, IE, Safari, Edge](https://github.com/devonfw/devonfw-testing/wiki/Run-on-different-browsers)
 
-* **TO DO** [Run with full range of resolution (mobile and desktop): testing Response Design Webpage](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module#run-for-different-resolutions) 
+* [Run with full range of resolution (mobile and desktop): testing Response Design Webpage](https://github.com/devonfw/devonfw-testing/wiki/Run-with-full-range-of-resolution) 
 
-https://github.com/devonfw/devonfw-testing/wiki/Allure-functionalities
 
 
 ***
