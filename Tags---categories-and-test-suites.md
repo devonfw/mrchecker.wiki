@@ -84,8 +84,6 @@ Tag name: *TestSelenium.class*
 
 
 
-
-
 ## How to run Test Suite
 To run Test Suite you will do the same steps as you do to run test case
 
@@ -95,26 +93,4 @@ To run Test Suite you will do the same steps as you do to run test case
 
 *Eclipse*
 
-
-
-
-
-## Annotation in *Test* *Suite* 
-
-
-@IncludeCategories
-@ExcludeCategories 
-
-
-Eclipse
-
-![](images/allure/42.PNG)
-
-![](images/allure/43.PNG)
-
-
-
-
-https://github.com/devonfw/devonfw-testing/wiki/Categorize-functionality-and-severity
-
-https://github.com/devonfw/devonfw-testing/wiki/Different-cases-of-annotation
+![](images/tags/Tags_RunTest.PNG)
