@@ -13,8 +13,7 @@
 
 
 ***
+### How to start?
 
-
-* [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-test-class)
-    * Every Test class must extend BaseTests
-    * **TO FINISH** What for is BeforeClass,  Setup, Teardown, AfterClass
+Read: 
+[My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-test-class)
