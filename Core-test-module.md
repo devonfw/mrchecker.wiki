@@ -12,8 +12,7 @@
 * [Externalize test environment (DEV, QA, SIT, PROD)](https://github.com/devonfw/devonfw-testing/wiki/Different-environments)
 
 
-
-* **TO DO** [How to build Test Suites based on Tagged test cases](https://github.com/devonfw/devonfw-testing/wiki/tags-and-test-suites)
+***
 
 
 * [My first Test class](https://github.com/devonfw/devonfw-testing/wiki/framework-test-class)
