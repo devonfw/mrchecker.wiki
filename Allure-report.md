@@ -10,7 +10,7 @@ Every logged information is saved in separate test file, as a result of use para
 
 Place where they are saved: 
 1. In test folder _C:\Allure_Test_Framework\allure-app-under-test\logs_
-1. In every Allure Test report, logs are always embedded as a attachment, according to test run.
+1. In every [Allure Test report](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#allure-reports), logs are always embedded as a attachment, according to test run.
 
 
 
@@ -24,6 +24,10 @@ Place where they are saved:
 * *BFLogger.logDebug("Your text")*  - used for non official information, either during test build process or in Page Object files
 * *BFLogger.logError("Your text")* - used to emphasize critical information
 
+
+
+
+***
 
 
 
