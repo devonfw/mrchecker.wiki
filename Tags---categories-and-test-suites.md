@@ -96,7 +96,7 @@ Tag name: *TestSelenium.class*
 
 
 
-## How to run Test Suite
+# How to run Test Suite
 To run Test Suite you will do the same steps as you do to run test case
 
 *Command line*
