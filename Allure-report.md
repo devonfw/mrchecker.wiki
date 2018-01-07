@@ -24,7 +24,8 @@ Place where they are saved:
 * *BFLogger.logDebug("Your text")*  - used for non official information, either during test build process or in Page Object files
 * *BFLogger.logError("Your text")* - used to emphasize critical information
 
-
+![BFLogger](images/Logger/BFLogger.PNG)
+![BFLogger](images/Logger/BFLogger_info.PNG)
 
 
 ***
