@@ -14,7 +14,7 @@
 
 # How to use system environment
 
-# How to maintenance system environment
+# How to create / update system environment
 
 # Run test case with system environment
 
