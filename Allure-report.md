@@ -41,22 +41,24 @@ Console output:
 
 Allure is a tool designed for test reports. 
 
-#### Generate report - command line
+### Generate report - command line
 
 > mvn test site -Dtest=TS_Tag1
 
 Report is created here *allure-app-under-test\target\site\allure-report\index.html*
+
 **NOTE:** Please open *index.html* file under Firefox. Chrome has some limitation to present dynamic content
 
-#### Generate report - Eclipse
+### Generate report - Eclipse
 
 Report is created here *allure-app-under-test\target\site\allure-report\index.html*
+
 **NOTE:** Please open *index.html* file under Firefox. Chrome has some limitation to present dynamic content
 
 ![](images/EclipseMaven_start.png)
 ![](images/allure/EclipseMaven_AllureReport.PNG)
 
-#### Generate report - Jenkins
+### Generate report - Jenkins
 
 In our case, we'll use the Allure Jenkins plugin. When integrating Allure in the Jenkins job configuration, we'll have direct access to the build's test report.
 
