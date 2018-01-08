@@ -2,7 +2,7 @@ Content:
 * [What is _E2E Allure Test Framework_](https://github.com/devonfw/devonfw-testing/wiki#what-is-e2e-allure-test-framework)
 * [Benefits to the project](https://github.com/devonfw/devonfw-testing/wiki#benefits-to-the-project)
 * [Road map plan](https://github.com/devonfw/devonfw-testing/wiki#road-map-plan)
-
+* [Wiki structure](https://github.com/devonfw/devonfw-testing/wiki#wiki-structure)
 ***
 
 
