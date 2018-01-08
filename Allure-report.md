@@ -25,6 +25,9 @@ Place where they are saved:
 * *BFLogger.logError("Your text")* - used to emphasize critical information
 
 ![BFLogger](images/Logger/BFLogger.PNG)
+
+Console output:
+
 ![BFLogger](images/Logger/BFLogger_info.PNG)
 
 
@@ -36,7 +39,26 @@ Place where they are saved:
 
 ![](images/allure/Allure_Report_overview.png)
 
-Allure is a tool designed for test reports. In our case, we'll use the Allure Jenkins plugin. When integrating Allure in the Jenkins job configuration, we'll have direct access to the build's test report.
+Allure is a tool designed for test reports. 
+
+## Generate report - command line
+
+> mvn test site -Dtest=TS_Tag1
+
+Report is created here *allure-app-under-test\target\site\allure-report\index.html*
+**NOTE:** Please open *index.html* file under Firefox. Chrome has some limitation to present dynamic content
+
+## Generate report - Eclipse
+
+Report is created here *allure-app-under-test\target\site\allure-report\index.html*
+**NOTE:** Please open *index.html* file under Firefox. Chrome has some limitation to present dynamic content
+
+![](images/EclipseMaven_start.png)
+![](images/allure/EclipseMaven_AllureReport.PNG)
+
+## Generate report - Jenkins
+
+In our case, we'll use the Allure Jenkins plugin. When integrating Allure in the Jenkins job configuration, we'll have direct access to the build's test report.
 
 ![Jenkins Job Overview](images/jenkins-job-overview.PNG)
 
@@ -47,6 +69,8 @@ There are several ways to access the Allure Test Reports:
 
 Afterwards you'll be greeted with either the general Allure Dashboard (showing the newest build) or the Allure Dashboard for a specific (older) build.
 
+### Allure dashboard
+
 ![Allure Dashboard](images/allure-dashboard.PNG)
 
 The Dashboard provides a graphical overview on how many test cases were successful, failed or are broken.
@@ -55,13 +79,13 @@ The Dashboard provides a graphical overview on how many test cases were successf
 * **Broken** means, that there were mistakes inside of the test method or test class. As tests are being treated as code, broken code has to be expected, resulting in occasionally _broken_ test results.
 * **Failed** means that an assertion failed.
 
-## Defects
+### Defects
 
 The defects tab lists out all the defects that occurred, including a description. Clicking on a list item displays the test case which resulted in an error. Again, clicking on the test case allows the user to have a look at the test case steps, as well as Log files or Screenshots of the failure.
 
 ![Allure Defects Page](images/allure-defects.PNG)
 
-## Graph
+### Graph
 
 The graph page includes a pie chart of all tests, showing their result status (failed, passed, etc.). Another graph allows insight into the time elapsed during the tests. This is a very useful information to find and eliminate possible bottlenecks in test implementations.
 
