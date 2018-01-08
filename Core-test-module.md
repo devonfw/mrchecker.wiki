@@ -8,7 +8,7 @@
 * [Data Driven approach](https://github.com/devonfw/devonfw-testing/wiki/Data-driven-approach) 
 * [Test case parallel execution](https://github.com/devonfw/devonfw-testing/wiki/parallel-test-execution)
 * [BDD - Gherkin - Cucumber approach]()
-* [Run on independent Operating Systems]()
+* [Run on independent Operating Systems](https://github.com/devonfw/devonfw-testing/wiki/run-on-independent-os)
 * [Externalize test environment (DEV, QA, SIT, PROD)](https://github.com/devonfw/devonfw-testing/wiki/Different-environments)
 
 
