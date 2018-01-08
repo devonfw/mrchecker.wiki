@@ -1,6 +1,6 @@
 Content:
 * [Allure Logger  - > BFLogger](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#allure-logger-----bflogger)
-    * [Where to find saved logs](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#where-to-find-saved-loggs)
+    * [Where to find saved logs](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#where-to-find-saved-logs)
     * [How to use logger](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#how-to-use-logger)
     * [Type of loggers](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#type-of-loggers)
 * [Allure Reports](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#allure-reports) 
