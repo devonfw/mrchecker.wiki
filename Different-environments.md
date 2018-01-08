@@ -54,10 +54,12 @@ To run test case with system environment, please use:
 * *\<NameOfEnvironment\>* is taken as column name from file *allure-app-under-test\src\test\resources\enviroments\environments.csv* 
 
 
-*Command Line*
+## Command Line
 
 > mvn test site -Dtest=RegistryPageTest -Denv=DEV
 
-*Eclpise*
+## Eclipse
 
+![](images/EclipseMaven_start.png)
+![](images/environment/EclipseMaven_Environment.png)
 
