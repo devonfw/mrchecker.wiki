@@ -14,6 +14,36 @@
 
 # How to use system environment
 
+### Read file with system enviromnent. 
+
+#### System environment variable - Page class** 
+
+In Page classes, when you load / start web, it is uncommon to save fixed main url.  
+
+Value flexibility is a must, when your web application under test, have different main url, dependence on environmnent (DEV, QA, SIT, ..., PROD) 
+
+Instead of *hard coded* main url variable, you build your Page classe with dynamic variable. 
+
+Example dynamic variable *GetEnvironmentParam.WWW_FONT_URL*
+![](Env_PageClass.PNG)
+
+
+#### System environment variable - External file with values** 
+
+You can find it under path *allure-app-under-test\src\resources\enviroments\environments.csv*. 
+
+**NOTE:** As environments.csv is Comma-separated file, please be aware of any edit and then save it under Excel. 
+![](Env_fileCSV.PNG)
+
+
+
+
+![](Env_GetParam.PNG)
+
+
+
+
+
 # How to create / update system environment
 
 # Run test case with system environment
