@@ -1,3 +1,18 @@
+Content:
+* [System under test environments](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#system-under-test-environments)
+* [How to use system environment](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#how-to-use-system-environment)
+* [How to create / update system environment](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#how-to-create--update-system-environment)
+    * [External file with variable values](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#external-file-with-variable-values)
+    * [Bridge between external file nad Page class](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#bridge-between-external-file-nad-page-class)
+* [Run test case with system environment](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#run-test-case-with-system-environment)
+    * [Command Line](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#command-line)
+    * [Eclipse](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#eclipse)
+
+
+***
+
+
+
 # System under test environments
 
 ![](images/allure/36.png)
