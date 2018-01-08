@@ -24,7 +24,7 @@ Value flexibility is a must, when your web application under test, have differen
 
 Instead of *hard coded* main url variable, you build your Page classe with dynamic variable. 
 
-Example dynamic variable *GetEnvironmentParam.WWW_FONT_URL*
+Example of dynamic variable *GetEnvironmentParam.WWW_FONT_URL*
 ![](images/environment/Env_PageClass.PNG)
 
 
