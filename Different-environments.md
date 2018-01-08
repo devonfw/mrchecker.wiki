@@ -12,6 +12,21 @@
 
 ![](images/allure/51.png)
 
+# How to use system environment
+
+# How to maintenance system environment
+
+# Run test case with system environment
+
+To run test case with system environment, please use:
+* *-Denv=\<NameOfEnvironment\>*
+* *\<NameOfEnvironment\>* is taken as column name from file *allure-app-under-test\src\test\resources\enviroments\environments.csv* 
+
+
 *Command Line*
 
-> mvn test surefire:test site -Dtest=RegistryPageTest -Denv=DEV
+> mvn test site -Dtest=RegistryPageTest -Denv=DEV
+
+*Eclpise*
+
+
