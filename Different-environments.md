@@ -30,14 +30,17 @@ Example of dynamic variable *GetEnvironmentParam.WWW_FONT_URL*
 Dynamic variable values are stored under path *allure-app-under-test\src\resources\enviroments\environments.csv*. 
 
 **NOTE:** As environments.csv is Comma-separated file, please be aware of any edition and then save it under Excel. 
+
 ![](images/environment/Env_fileCSV.PNG)
 
 ## Bridge between external file nad Page class
 
 To map values from external file with Page class you ought to use class *GetEnvironmentParam*
-![](images/environment/Env_GetParam.PNG)
 
 Therefore when you add new variable (row) in *environments.csv* you might need to add this variable to *GetEnvironmentParam*. 
+
+![](images/environment/Env_GetParam.PNG)
+
 
 
 
