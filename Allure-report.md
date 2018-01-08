@@ -1,3 +1,17 @@
+Content:
+* [Allure Logger  - > BFLogger](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#allure-logger-----bflogger)
+    * [Where to find saved logs](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#where-to-find-saved-loggs)
+    * [How to use logger](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#how-to-use-logger)
+    * [Type of loggers](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#type-of-loggers)
+* [Allure Reports](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#allure-reports) 
+        * [Generate report - command line](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#generate-report---command-line)
+        * [Generate report - Eclipse](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#generate-report---eclipse)
+        * [Generate report - Jenkins](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#generate-report---jenkins)
+    * [Allure dashboard](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#allure-dashboard)
+    * [Defects](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#defects)
+    * [Graph](https://github.com/devonfw/devonfw-testing/wiki/Allure-report#graph)
+***
+
 # Allure Logger  - > BFLogger 
 
 In Allure E2E Test Framework you have ability to use and log any additional information crucial either for: 
@@ -5,7 +19,7 @@ In Allure E2E Test Framework you have ability to use and log any additional info
 * test exection
 * page object actions , and many more. 
 
-## Where to find saved loggs
+## Where to find saved logs
 Every logged information is saved in separate test file, as a result of use parallel tests execution.
 
 Place where they are saved: 
