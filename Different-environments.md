@@ -25,7 +25,7 @@ Value flexibility is a must, when your web application under test, have differen
 Instead of *hard coded* main url variable, you build your Page classe with dynamic variable. 
 
 Example dynamic variable *GetEnvironmentParam.WWW_FONT_URL*
-![](Env_PageClass.PNG)
+![](images\environment\Env_PageClass.PNG)
 
 
 #### System environment variable - External file with values 
@@ -33,12 +33,12 @@ Example dynamic variable *GetEnvironmentParam.WWW_FONT_URL*
 You can find it under path *allure-app-under-test\src\resources\enviroments\environments.csv*. 
 
 **NOTE:** As environments.csv is Comma-separated file, please be aware of any edit and then save it under Excel. 
-![](Env_fileCSV.PNG)
+![](images\environment\Env_fileCSV.PNG)
 
 
 
 
-![](Env_GetParam.PNG)
+![](images\environment\Env_GetParam.PNG)
 
 
 
