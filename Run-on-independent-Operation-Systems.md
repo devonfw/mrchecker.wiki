@@ -2,7 +2,7 @@ As *E2E Allure test framework* is build on top of:
 * Java 1.8 
 * Maven 3.3
 
-**guarantees all systems portability**. 
+**This guarantees portability to all operating systems**. 
 
 *E2E Allure test framework* can run on OS: 
 * Windows,
