@@ -8,7 +8,7 @@ Content:
 
 ### What is _E2E Allure Test Framework_
 
-End to end automation test framework written in Java. 
+**End to end automation test framework written in Java.**
 
 ![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4.PNG)  
 ![](documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG)  
