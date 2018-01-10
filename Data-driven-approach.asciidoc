@@ -28,7 +28,7 @@ Parameters that are passed into tests using the @Parameters annotation must be O
 
 The different means to pass in parameters are shown below.
 
-*In the annotation:*
+=== In the annotation:
 
 [source,java]
 ----
@@ -40,7 +40,7 @@ image:images/datadriven/DataDriven_Parameters.PNG[approach]
 
 The parameters must be primitive objects such as integers, strings, or booleans. Each set of parameters is contained within a single string and will be parsed to their correct values as defined by the test method's signature.
 
-*In a method named in the annotation:*
+=== In a method named in the annotation:
 
 [source,java]
 ----
@@ -51,7 +51,7 @@ image:images/datadriven/DataDriven_ParametersMethod.PNG[approach]
 
 A separate method can be defined and referred to for parameters. This method must return an Object[] and can contain normal objects.
 
-*In a class:*
+=== In a class:
 
 [source,java]
 ----
