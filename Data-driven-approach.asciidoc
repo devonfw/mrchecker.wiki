@@ -6,7 +6,7 @@ toc::[]
 
 == Data driven approach 
 
-image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/49.png[approach]
+image::images/allure/49.png[approach]
 
 *Data* *driven* *approach* - External *data* *driven*
 
