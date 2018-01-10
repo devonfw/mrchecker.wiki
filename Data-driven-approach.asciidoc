@@ -51,16 +51,6 @@ image:images/datadriven/DataDriven_ParametersMethod.PNG[approach]
 
 A separate method can be defined and referred to for parameters. This method must return an Object[] and can contain normal objects.
 
-*In a method not named in the annotation:*
-
-[source,java]
-----
-@Parameters
-----
-
-
-When the annotation is left blank, it will look for a method that has the same name of the test it is attached to prefixed with parametersFor. So if your method is called testA, the parameter method will be called parametersForTestA.
-
 *In a class:*
 
 [source,java]
