@@ -15,7 +15,7 @@ image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/all
 *Test* *case* - Categorize *functionality* and *severity*
 
 
-More information about data driven you can find [here](https://dzone.com/articles/working-with-junitparams) and [here](https://github.com/Pragmatists/JUnitParams)
+More information about data driven you can find https://dzone.com/articles/working-with-junitparams[here] and https://github.com/Pragmatists/JUnitParams[here]
 
 
 There are a few ways to define parameters for tests. 
@@ -81,3 +81,28 @@ Tests use the annotation @FileParameters to inject CSVs file.
 ----
 
 A CSV can also be used to contain the parameters for the tests. It is pretty simple to set up, as it's just a comma separated list. 
+
+== Classic CSV 
+
+image:images/datadriven/DataDriven_ParamCSV.PNG[approach]
+
+and CSV file structure 
+
+image:images/datadriven/DataDriven_testCSV.PNG[approach]
+
+
+== CSV with headers
+
+image:images/datadriven/DataDriven_ParamCSV_Header.PNG[approach]
+
+and CSV file structure 
+
+image:images/datadriven/DataDriven_test_withHeaderCSV.PNG[approach]
+
+== CSV with specific column mapper
+
+image:images/datadriven/DataDriven_ParamCSV_SpecificMapper.PNG[approach]
+
+and Mapper implementation
+
+DataDriven_ParamCSV_ImpMapper.PNG
