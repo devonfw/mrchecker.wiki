@@ -1,3 +1,6 @@
+image::images/browsers/Overview.png[approach]
+
+
 To execute each test with chosen installed browser, it is required to use specific arguments in Run configuration. 
 
 ![Installation Folder](images/browsers/runConfigurations.png)
