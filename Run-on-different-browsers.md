@@ -1,4 +1,4 @@
-image:images/browsers/Overview.png[approach]
+![](images/browsers/Overview.png)
 
 To execute each test with chosen installed browser, it is required to use specific arguments in Run configuration. 
 
