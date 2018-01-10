@@ -82,7 +82,7 @@ Tests use the annotation @FileParameters to inject CSVs file.
 
 A CSV can also be used to contain the parameters for the tests. It is pretty simple to set up, as it's just a comma separated list. 
 
-== Classic CSV 
+=== Classic CSV 
 
 image:images/datadriven/DataDriven_ParamCSV.PNG[approach]
 
@@ -91,7 +91,7 @@ and CSV file structure
 image:images/datadriven/DataDriven_testCSV.PNG[approach]
 
 
-== CSV with headers
+=== CSV with headers
 
 image:images/datadriven/DataDriven_ParamCSV_Header.PNG[approach]
 
@@ -99,7 +99,7 @@ and CSV file structure
 
 image:images/datadriven/DataDriven_test_withHeaderCSV.PNG[approach]
 
-== CSV with specific column mapper
+=== CSV with specific column mapper
 
 image:images/datadriven/DataDriven_ParamCSV_SpecificMapper.PNG[approach]
 
