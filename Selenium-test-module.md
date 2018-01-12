@@ -10,7 +10,7 @@
 
 # Framework features
 
-* [Construction of Framework Page Class](https://github.com/devonfw/devonfw-testing/wiki/framework-page-class) 
+* [Construction of Framework Page Class](https://github.com/devonfw/devonfw-testing/wiki/Construction-of-Framework-Page-Class) 
     * Every Page class must extends BasePage
     * What for is isLoaded(), load(), pageTitle()
     * How to create selector variable - `private static final By  ButtonOkSelector = By.Css(….)`
