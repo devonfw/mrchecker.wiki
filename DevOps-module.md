@@ -4,6 +4,7 @@ Content:
 * [Well rounded test case production process](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#well-rounded-test-case-production-process)
 * [Continuous Integration (CI) and Continuous Delivery (CD)](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#continuous-integration-ci-and-continuous-delivery-cd)
 * [What will you receive in this DevOps module](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#what-will-you-receive-in-this-devops-module)
+* [How to build this DevOps module](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#how-to-build-this-devops-module)
 
 ***
 # How do we see DevOps
@@ -37,3 +38,7 @@ As a result, we must **test our developed test case** just as it is done during 
 # What will you receive in this DevOps module 
 
 ![](images/devops/DevOps_infrastructure.png)
+
+# How to build this DevOps module
+
+Process start
