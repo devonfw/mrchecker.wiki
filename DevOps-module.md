@@ -41,4 +41,11 @@ As a result, we must **test our developed test case** just as it is done during 
 
 # How to build this DevOps module
 
-Process start
+Prerequisites:
+* 64-bit Linux operating server system (recommended: Ubuntu 14.04 LTS server)
+* Non-root user with sudo privileges
+* Docker service installation
+`
+    curl -fsSL get.docker.com -o get-docker.sh
+
+    sh get-docker.sh `
