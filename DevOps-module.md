@@ -49,16 +49,27 @@ As a result, we must **test our developed test case** just as it is done during 
 **Install docker service and create users**
 
 Docker service installation:
+```
+$  curl -fsSL get.docker.com -o get-docker.sh
 
-`curl -fsSL get.docker.com -o get-docker.sh`
-
-`sh get-docker.sh`
+$  sh get-docker.sh
+```
 
 Create special system users:
+```
+$  sudo useradd -M jenkins
 
-`sudo useradd -M jenkins`
+$  sudo usermod -L jenkins
 
-`sudo usermod -L jenkins`
+$  sudo usermod -a -G docker jenkins
+```
 
-`sudo usermod -a -G docker jenkins`
+**Running module**
 
+Copy source code to chosen working directory, open JenkinsDockerCompose catalog and print the path by `pwd` command:
+
+```
+$ pwd
+/home/lstefan/repo/jenkinsdockercompose/
+```
+ 
