@@ -3,6 +3,7 @@ Content:
 * [How to use system environment](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#how-to-use-system-environment)
 * [How to create / update system environment](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#how-to-create--update-system-environment)
     * [External file with variable values](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#external-file-with-variable-values)
+    * [Encrypting sensitive data](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#encrypting-sensitive-data)
     * [Bridge between external file nad Page class](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#bridge-between-external-file-nad-page-class)
 * [Run test case with system environment](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#run-test-case-with-system-environment)
     * [Command Line](https://github.com/devonfw/devonfw-testing/wiki/Different-environments#command-line)
