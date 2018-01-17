@@ -48,6 +48,60 @@ Dynamic variable values are stored under path *allure-app-under-test\src\resourc
 
 ![](images/environment/Env_fileCSV.PNG)
 
+## Encrypting sensitive data
+
+Some types of data you might want to store as environment settings are sensitive in nature (e.g. passwords). You might not want to store them (at least not in their plaintext form) in your repository. To be able to encrypt sensitive data you need to do following:
+
+1. Create a secret (long, random chain of characters) and store it under *allure-app-under-test\src\resources\enviroments\secret.txt*. Example: `LhwbTm9V3FUbBO5Tt5PiTUEQrXGgWrDLCMthnzLKNy1zA5FVTFiTdHRQAyPRIGXmsAjPUPlJSoSLeSBM`
+2. Exclude the file from being checked into the git repository by adding it to *git.ignore*. You will need to pass the file over a different channel among your teammates.
+3. Encrypt the values before putting them into the *environments.csv* file by creating following script (put the script where your jasypt library resides, e.g. *C:\Allure_Test_Framework\m2\repository\org\jasypt\jasypt\1.9.2*):
+
+```
+@ECHO OFF
+
+set SCRIPT_NAME=encrypt.bat
+set EXECUTABLE_CLASS=org.jasypt.intf.cli.JasyptPBEStringEncryptionCLI
+set EXEC_CLASSPATH=jasypt-1.9.2.jar
+if "%JASYPT_CLASSPATH%" == "" goto computeclasspath
+set EXEC_CLASSPATH=%EXEC_CLASSPATH%;%JASYPT_CLASSPATH%
+
+:computeclasspath
+IF "%OS%" == "Windows_NT" setlocal ENABLEDELAYEDEXPANSION
+FOR %%c in (%~dp0..\lib\*.jar) DO set EXEC_CLASSPATH=!EXEC_CLASSPATH!;%%c
+IF "%OS%" == "Windows_NT" setlocal DISABLEDELAYEDEXPANSION
+
+set JAVA_EXECUTABLE=java
+if "%JAVA_HOME%" == "" goto execute
+set JAVA_EXECUTABLE="%JAVA_HOME%\bin\java"
+
+:execute
+%JAVA_EXECUTABLE% -classpath %EXEC_CLASSPATH% %EXECUTABLE_CLASS% %SCRIPT_NAME% %*
+```
+4. Encrypt the values by calling
+
+```
+.\encrypt.bat input=someinput password=secret
+
+----ENVIRONMENT-----------------
+
+Runtime: Oracle Corporation Java HotSpot(TM) 64-Bit Server VM 25.111-b14
+
+
+
+----ARGUMENTS-------------------
+
+input: someinput
+password: secret
+
+
+
+----OUTPUT----------------------
+
+JN3nOFol2GMZoUxR5z2wI2qdipcNH1UD
+```
+
+5. Mark the value as encrypted by adding a prefix 'ENC(' and suffix ')' like: `ENC(JN3nOFol2GMZoUxR5z2wI2qdipcNH1UD)`
+
 ## Bridge between external file nad Page class
 
 To map values from external file with Page class you ought to use class *GetEnvironmentParam*
