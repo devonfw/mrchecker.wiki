@@ -85,7 +85,17 @@ Replace variable value in the second line  with the path previously displayed:
 1  echo "Set global variables"
 2  REPO_HOME=/home/lstefan/repo/jenkinsdockercompose/
 ```
-Finish editing this file: Nano: `Ctrl + X` and `Y` Vi: `Esc + wq`
 
+Finish editing this file: Nano: `Ctrl + X` and `Y` Vi: `Esc + wq` and run the script:
+```
+$ sudo ./create_and_run.sh
+```
 
+Please wait until the end of the building process. It can take a few minutes. What happened there?
+1. setting global variables
+2. removing older docker images (if they exist)
+3. Building jenkins_home_security image
+4. Building jenkins_home_jobs image
+5. Building jenkins_home_mng image
+6. Start Jenkins
 
