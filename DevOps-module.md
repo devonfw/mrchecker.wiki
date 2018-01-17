@@ -101,4 +101,4 @@ Please wait until the end of the building process. It can take a few minutes. Wh
 
 Run web browser with address `http://<server-ip-address>:8080`. If the configuration is correct, the Jenkins main page will be displayed.
 
-<to added image with main Jenkins page>
+### Jenkins page image
