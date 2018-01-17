@@ -101,4 +101,39 @@ Please wait until the end of the building process. It can take a few minutes. Wh
 
 Run web browser with address `http://<server-ip-address>:8080`. If the configuration is correct, the Jenkins main page will be displayed.
 
-### Jenkins page image
+Image Jenkins page image
+
+# Exploring Docker options
+
+Remove dangling images
+```
+    docker rmi $(docker images -f dangling=true -q) 
+```
+Remove all images
+```
+    docker rmi $(docker images -a -q) 
+```
+Removing images according to a pattern
+```
+    docker images | grep "pattern" | awk '{print $2}' | xargs docker rm 
+```
+Remove all exited containers
+```
+    docker rm $(docker ps -a -f status=exited -q) 
+```
+Remove containers according to a pattern
+```
+    docker ps -a | grep "pattern" | awk '{print $1}' | xargs docker rmi 
+```
+Remove dangling volumes
+```
+    docker volume rm $(docker volume ls -f dangling=true -q) 
+```
+
+# Maintaining
+
+1. Executors managment: Click "Build Executor Status" button on the left side. Next click gearwheel icon for master machine. You can see three parameters responsible for
+* checking amount of executors
+* executors labels
+* nodes resources managment
+
