@@ -103,6 +103,8 @@ JN3nOFol2GMZoUxR5z2wI2qdipcNH1UD
 
 5. Mark the value as encrypted by adding a prefix 'ENC(' and suffix ')' like: `ENC(JN3nOFol2GMZoUxR5z2wI2qdipcNH1UD)`
 
+![](images/environment/Env_fileCSVEnc.png)
+
 ## Bridge between external file nad Page class
 
 To map values from external file with Page class you ought to use class *GetEnvironmentParam*
