@@ -42,8 +42,9 @@ As a result, we must **test our developed test case** just as it is done during 
 # How to build this DevOps module
 
 **Prerequisites**
-* 64-bit Linux operating server system (recommended: Ubuntu 14.04 LTS server)
-* Non-root user with sudo privileges
+* 64-bit Linux operating server system (recommended: Ubuntu 14.04 LTS server - [Download](http://releases.ubuntu.com/14.04/ubuntu-14.04.5-server-amd64.iso)) 
+* Non-root user with sudo privileges (the default user created during the operating system installation process) 
+* Docker - open source software platform to create, deploy and manage virtualized application containers on a common operating system (OS), with an ecosystem of allied tools.
 
 **Install docker service and create users**
 
