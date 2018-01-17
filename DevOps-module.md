@@ -73,3 +73,19 @@ $ pwd
 /home/lstefan/repo/jenkinsdockercompose/
 ```
  
+Let's edit a configuration file `create_and_run.sh`. You can use default system text editors such as "nano" or "vi":
+
+```
+$ nano create_and_run.sh
+```
+
+Replace variable value in the second line  with the path previously displayed:
+
+```
+1  echo "Set global variables"
+2  REPO_HOME=/home/lstefan/repo/jenkinsdockercompose/
+```
+
+Finish editing this file: Nano: `Ctrl + X` and `Y` Vi: `Esc + wq`
+
+
