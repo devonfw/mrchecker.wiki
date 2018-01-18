@@ -112,7 +112,7 @@ $ sudo groupadd docker
 $ sudo usermod -aG docker $USER
 ```
 
-Build an image from a Dockerfile
+Build an image from a Dockerfile:
 ```
 # docker build [OPTIONS] PATH | URL | -
 # 
@@ -122,7 +122,7 @@ Build an image from a Dockerfile
 $ docker build -t vc_jenkins_jobs .
 ```
 
-Container start
+Container start:
 ```
 # docker run [OPTIONS] IMAGE[:TAG|@DIGEST] [COMMAND] [ARG...]
 #
@@ -138,7 +138,7 @@ Container start
 $ docker run -d --name vc_jenkins_jobs vc_jenkins_jobs
 ```
 
-Remove one or more containers
+Remove one or more containers:
 ```
 # docker rm [OPTIONS] CONTAINER
 #
@@ -148,7 +148,7 @@ Remove one or more containers
 $ docker rm -f jenkins
 ```
 
-List containers
+List containers:
 ```
 # docker ps [OPTIONS]
 # --all, -a : Show all containers (default shows just running)
@@ -156,7 +156,7 @@ List containers
 $ docker ps
 ```
 
-Pull an image or a repository from a registry
+Pull an image or a repository from a registry:
 ```
 # docker pull [OPTIONS] NAME[:TAG|@DIGEST]
 
@@ -164,7 +164,7 @@ $ docker pull jenkins/jenkins:2.73.1
 ```
 
 Push the image or a repository to a registry.
-Pushing new image takes place in two steps. First save image by adding container ID to commit command and next use push
+Pushing new image takes place in two steps. First save image by adding container ID to commit command and next use push:
 ```
 # docker push [OPTIONS] NAME[:TAG]
 
@@ -174,7 +174,7 @@ $ docker commit b46778v943fh vc_jenkins_mng:project_x
 $ docker push vc_jenkins_mng:project_x
 ```
 
-Return information on Docker object
+Return information on Docker object:
 ```
 # docker inspect [OPTIONS] NAME|ID [NAME|ID...]
 #
@@ -184,7 +184,7 @@ Return information on Docker object
 $ docker inspect -f '{{ .Mounts }}' vc_jenkins_mng
 ```
 
-List images
+List images:
 ```
 # docker images [OPTIONS] [REPOSITORY[:TAG]]
 #
@@ -195,7 +195,7 @@ $ docker images
 $ docker images jenkins
 ```
 
-Remove one or more images
+Remove one or more images:
 ```
 # docker rmi [OPTIONS] IMAGE [IMAGE...]
 #
@@ -205,7 +205,7 @@ Remove one or more images
 $ docker rmi jenkins/jenkins:latest
 ```
 
-Other commands:
+**Other commands:**
 
 Remove dangling images
 ```
