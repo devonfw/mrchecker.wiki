@@ -118,8 +118,6 @@ Build an image from a Dockerfile
 # 
 # Options:
 #  --tag , -t : Name and optionally a tag in the ‘name:tag’ format
-#
-#
 
 $ docker build -t vc_jenkins_jobs .
 ```
@@ -154,7 +152,6 @@ List containers
 ```
 # docker ps [OPTIONS]
 # --all, -a : Show all containers (default shows just running)
-#
 
 $ docker ps
 ```
@@ -162,8 +159,6 @@ $ docker ps
 Pull an image or a repository from a registry
 ```
 # docker pull [OPTIONS] NAME[:TAG|@DIGEST]
-#
-#
 
 $ docker pull jenkins/jenkins:2.73.1
 ```
@@ -172,8 +167,6 @@ Push the image or a repository to a registry.
 Pushing new image takes place in two steps. First save image by adding container ID to commit command and next use push
 ```
 # docker push [OPTIONS] NAME[:TAG]
-#
-#
 
 $ docker ps
   # copy container ID from the result
@@ -184,11 +177,35 @@ $ docker push vc_jenkins_mng:project_x
 Return information on Docker object
 ```
 # docker inspect [OPTIONS] NAME|ID [NAME|ID...]
+#
 # Options:
 # --format , -f : output format
 
 $ docker inspect -f '{{ .Mounts }}' vc_jenkins_mng
 ```
+
+List images
+```
+# docker images [OPTIONS] [REPOSITORY[:TAG]]
+#
+# Options:
+--all , -a : show all images with intermediate images
+
+$ docker images
+$ docker images jenkins
+```
+
+Remove one or more images
+```
+# docker rmi [OPTIONS] IMAGE [IMAGE...]
+#
+# Options:
+#   --force , -f : Force removal of the image
+
+$ docker rmi jenkins/jenkins:latest
+```
+
+Other commands:
 
 Remove dangling images
 ```
