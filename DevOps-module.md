@@ -105,29 +105,63 @@ Image Jenkins page image
 
 # Exploring Docker options
 
+Let's expose some of the most important commands that are needed when working with our DevOps module based on the Docker platform. Each command given below should be preceded by a `sudo` call by default. If you don’t want to use sudo command create a Unix group called docker and add user to it.
+
+```
+$ sudo groupadd docker
+$ sudo usermod -aG docker $USER
+```
+
+Build an image from a Dockerfile
+```
+# docker build [OPTIONS] PATH | URL | -
+# 
+# Options:
+#  --tag , -t : Name and optionally a tag in the ‘name:tag’ format
+#
+#
+
+$ docker build -t vc_jenkins_jobs .
+```
+
+Container start
+```
+# docker run [OPTIONS] IMAGE[:TAG|@DIGEST] [COMMAND] [ARG...]
+#
+# Options:
+# -d : To start a container in detached mode (background)
+# -it : interactive terminal
+# --name : assign a container name
+# --rm : clean up
+# --volumes-from="": Mount all volumes from the given container(s)
+# -p : explicitly map a single port or range of ports
+
+$ docker run -d --name vc_jenkins_jobs vc_jenkins_jobs
+```
+
 Remove dangling images
 ```
-    docker rmi $(docker images -f dangling=true -q) 
+$ docker rmi $(docker images -f dangling=true -q) 
 ```
 Remove all images
 ```
-    docker rmi $(docker images -a -q) 
+$ docker rmi $(docker images -a -q) 
 ```
 Removing images according to a pattern
 ```
-    docker images | grep "pattern" | awk '{print $2}' | xargs docker rm 
+$ docker images | grep "pattern" | awk '{print $2}' | xargs docker rm 
 ```
 Remove all exited containers
 ```
-    docker rm $(docker ps -a -f status=exited -q) 
+$ docker rm $(docker ps -a -f status=exited -q) 
 ```
 Remove containers according to a pattern
 ```
-    docker ps -a | grep "pattern" | awk '{print $1}' | xargs docker rmi 
+$ docker ps -a | grep "pattern" | awk '{print $1}' | xargs docker rmi 
 ```
 Remove dangling volumes
 ```
-    docker volume rm $(docker volume ls -f dangling=true -q) 
+$ docker volume rm $(docker volume ls -f dangling=true -q) 
 ```
 
 # Maintaining
