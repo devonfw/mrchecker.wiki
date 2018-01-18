@@ -9,7 +9,8 @@
 ## Easy out of the box install
 
 1. Java 1.8 JDK 64bit
-    + download and install <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
+    + download and install [Java download link](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
       ![Oracle JAva download](images/install/3137412086-JAva_install.png)      
 
     + Windows Local Environment: 
