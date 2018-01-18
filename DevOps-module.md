@@ -239,3 +239,11 @@ $ docker volume rm $(docker volume ls -f dangling=true -q)
 * executors labels
 * nodes resources managment
 
+proposition of new sub-points: 
+* docker tools (windows) - to prerequisites
+* running example jobs
+* how to change user in security module
+* how to change jobs in jobs module
+* how to edit default list of plugins
+* how to added next psychical machines
+
