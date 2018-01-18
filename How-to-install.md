@@ -13,7 +13,7 @@
 
       ![Oracle JAva download](images/install/3137412086-JAva_install.png)      
 
-    + Windows Local Environment: 
+    + Windows Local Environment [how to set](https://www.java.com/en/download/help/path.xml): 
         - *Variable name*: JAVA_HOME    *Variable value*: c:\Where_You've_Installed_Java
         - *Variable name*: PATH    *Variable value*: %JAVA_HOME%\bin; %JAVA_HOME%\lib
     
@@ -41,10 +41,11 @@ NOTE: Please double check,  place where you have unzipped Allure_Test_Framework
 ## Manual step by step install 
 
 1. Java 1.8 JDK 64bit
-    + download and install <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
+    + download and install [Java download link](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
       ![Oracle JAva download](images/install/3137412086-JAva_install.png)      
 
-    + Windows Local Environment: 
+    + Windows Local Environment [how to set](https://www.java.com/en/download/help/path.xml): 
         - *Variable name*: JAVA_HOME    *Variable value*: c:\Where_You've_Installed_Java
         - *Variable name*: PATH    *Variable value*: %JAVA_HOME%\bin; %JAVA_HOME%\lib
     
@@ -52,6 +53,7 @@ NOTE: Please double check,  place where you have unzipped Allure_Test_Framework
 
     + verify in command line:  
        > java --version
+
 
 2. Maven 3.5
     + download maven <http://www-eu.apache.org/dist/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip>
