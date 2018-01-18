@@ -135,8 +135,59 @@ Container start
 # --rm : clean up
 # --volumes-from="": Mount all volumes from the given container(s)
 # -p : explicitly map a single port or range of ports
+# --volume : storage associated with the image
 
 $ docker run -d --name vc_jenkins_jobs vc_jenkins_jobs
+```
+
+Remove one or more containers
+```
+# docker rm [OPTIONS] CONTAINER
+#
+# Options:
+# --force , -f : Force the removal of a running container
+
+$ docker rm -f jenkins
+```
+
+List containers
+```
+# docker ps [OPTIONS]
+# --all, -a : Show all containers (default shows just running)
+#
+
+$ docker ps
+```
+
+Pull an image or a repository from a registry
+```
+# docker pull [OPTIONS] NAME[:TAG|@DIGEST]
+#
+#
+
+$ docker pull jenkins/jenkins:2.73.1
+```
+
+Push the image or a repository to a registry.
+Pushing new image takes place in two steps. First save image by adding container ID to commit command and next use push
+```
+# docker push [OPTIONS] NAME[:TAG]
+#
+#
+
+$ docker ps
+  # copy container ID from the result
+$ docker commit b46778v943fh vc_jenkins_mng:project_x
+$ docker push vc_jenkins_mng:project_x
+```
+
+Return information on Docker object
+```
+# docker inspect [OPTIONS] NAME|ID [NAME|ID...]
+# Options:
+# --format , -f : output format
+
+$ docker inspect -f '{{ .Mounts }}' vc_jenkins_mng
 ```
 
 Remove dangling images
