@@ -55,8 +55,8 @@ DevOps module supports delivery model in which executors are made available to t
 * Eliminate guessing on your infrastructure capacity needs
 * Stop spending time on running and maintaining additional executors
 
-![](images/devops/j1.png)
-![](images/devops/j2.png)
+![](images/devops/Traditional_jenkins_infrastructure.png
+![](images/devops/On_demand_jenkins_infrastructure.png)
 
 # How to build this DevOps module
 
