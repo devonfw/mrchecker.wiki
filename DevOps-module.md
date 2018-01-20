@@ -66,9 +66,11 @@ If you want to install the module, please click the link below. Installation sho
 * [DevOps module installation](How-to-build-this-DevOps-module) 
 
 Once you have implemented the module, you can learn more about:
-* [Docker commands](Docker-commands) 
 * [Running jobs]() 
+* [Change of default jenkins users]()
 * [Edition of the list of plugins]() 
+* [Docker commands](Docker-commands)
+* [Windows install]()
 
 
 # Maintaining
@@ -77,12 +79,3 @@ Once you have implemented the module, you can learn more about:
 * checking amount of executors
 * executors labels
 * nodes resources managment
-
-proposition of new sub-points: 
-* docker tools (windows) - to prerequisites
-* running example jobs
-* how to change user in security module
-* how to change jobs in jobs module
-* how to edit default list of plugins
-* how to added next psychical machines
-
