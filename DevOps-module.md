@@ -43,6 +43,9 @@ The CI procedure has been divided into transparent modules. This solution makes 
 
 ![](images/devops/Superior_CI_ingredients.png)
 
+![](images/devops/Setup_your_own_proven_CI.png)
+
+
 # How to build this DevOps module
 
 **Prerequisites**
