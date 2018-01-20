@@ -46,6 +46,8 @@ The CI procedure has been divided into transparent modules. This solution makes 
 
 ![](images/devops/Superior_CI_ingredients.png)
 
+Your CI process will be matched to the current project. you can easily go back to the previous configuration, test a new one or move a selected one to other projects.
+
 ![](images/devops/Setup_your_own_proven_CI.png)
 
 
