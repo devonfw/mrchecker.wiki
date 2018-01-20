@@ -58,9 +58,7 @@ DevOps module supports delivery model in which executors are made available to t
 ![](images/devops/Traditional_jenkins_infrastructure.png)
 ![](images/devops/On_demand_jenkins_infrastructure.png)
 
-# Summary
-
-<img src="https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/devops/Devops_module_benefits.PNG" width="342" height="352">
+<img src="https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/devops/Devops_module_benefits.PNG" width="392" height="392">
 
 # How to build this DevOps module
 
