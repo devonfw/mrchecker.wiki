@@ -1,3 +1,7 @@
+# What is Docker
+
+Docker - open source software platform to create, deploy and manage virtualized application containers on a common operating system (OS), with an ecosystem of allied tools. 
+
 # Exploring Docker options
 
 Let's expose some of the most important commands that are needed when working with our DevOps module based on the Docker platform. Each command given below should be preceded by a `sudo` call by default. If you don’t want to use sudo command create a Unix group called docker and add user to it.
