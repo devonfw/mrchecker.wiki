@@ -39,6 +39,8 @@ As a result, we must **test our developed test case** just as it is done during 
 
 ![](images/devops/DevOps_infrastructure.png)
 
+![](images/devops/Superior_CI_ingredients.png)
+
 # How to build this DevOps module
 
 **Prerequisites**
