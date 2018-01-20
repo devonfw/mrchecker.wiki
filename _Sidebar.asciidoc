@@ -20,4 +20,4 @@
 ** link:continuous-integration[Continuous Integration]
 ** link:continuous-delivery[Continuous Delivery]
 ** link:Selenium-Grid[Selenium Grid]
-** link:Building-basic-CI-%26-CD-procedure[Building basic CI & CD procedure]
+** link:How-to-build-this-DevOps-module[Building basic CI & CD procedure]
