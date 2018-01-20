@@ -13,6 +13,11 @@ $  curl -fsSL get.docker.com -o get-docker.sh
 $  sh get-docker.sh
 ```
 
+Git installation:
+```
+$  sudo apt-get install git
+```
+
 Create special system users:
 ```
 $  sudo useradd -M jenkins
