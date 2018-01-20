@@ -58,9 +58,18 @@ DevOps module supports delivery model in which executors are made available to t
 ![](images/devops/Traditional_jenkins_infrastructure.png)
 ![](images/devops/On_demand_jenkins_infrastructure.png)
 
-<img src="https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/devops/Devops_module_benefits.PNG" width="392" height="392">
+<img src="https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/devops/Devops_module_benefit.png" width="392" height="392">
 
 # How to build this DevOps module
+
+If you want to install the module, please click the link below. Installation should not take more than a few minutes
+* [DevOps module installation](How-to-build-this-DevOps-module) 
+
+Once you have implemented the module, you can learn more about:
+* [Docker commands](How-to-build-this-DevOps-module) 
+* [Running jobs]() 
+* [edition of the list of plugins]() 
+
 
 # Maintaining
 
