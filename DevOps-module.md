@@ -60,7 +60,7 @@ DevOps module supports delivery model in which executors are made available to t
 
 # Summary
 
-<img src="https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/devops/Devops_module_benefits.PNG" width="242" height="252">
+<img src="https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/devops/Devops_module_benefits.PNG" width="342" height="352">
 
 # How to build this DevOps module
 
