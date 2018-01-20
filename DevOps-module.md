@@ -42,11 +42,11 @@ As a result, we must **test our developed test case** just as it is done during 
 
 # What will you gain with our DevOps module 
 
-The CI procedure has been divided into transparent modules. This solution makes configuration and maintenance very easy because you can manage versions and customize the configuration independently for each module.
+The CI procedure has been divided into transparent modules. This solution makes configuration and maintenance very easy because you can manage versions and customize the configuration independently for each module. A separate security module ensures protection of your credentials and assigned access roles regardless of changes in other modules.
 
 ![](images/devops/Superior_CI_ingredients.png)
 
-Your CI process will be matched to the current project. you can easily go back to the previous configuration, test a new one or move a selected one to other projects.
+Your CI process will be matched to the current project. You can easily go back to the previous configuration, test a new one or move a selected one to other projects.
 
 ![](images/devops/Setup_your_own_proven_CI.png)
 
