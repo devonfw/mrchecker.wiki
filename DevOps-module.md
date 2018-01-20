@@ -71,11 +71,3 @@ Once you have implemented the module, you can learn more about:
 * [Edition of the list of plugins]() 
 * [Docker commands](Docker-commands)
 * [Windows install]()
-
-
-# Maintaining
-
-1. Executors managment: Click "Build Executor Status" button on the left side. Next click gearwheel icon for master machine. You can see three parameters responsible for
-* checking amount of executors
-* executors labels
-* nodes resources managment
