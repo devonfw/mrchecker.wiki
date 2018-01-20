@@ -66,9 +66,9 @@ If you want to install the module, please click the link below. Installation sho
 * [DevOps module installation](How-to-build-this-DevOps-module) 
 
 Once you have implemented the module, you can learn more about:
-* [Docker commands](How-to-build-this-DevOps-module) 
+* [Docker commands](Docker-commands) 
 * [Running jobs]() 
-* [edition of the list of plugins]() 
+* [Edition of the list of plugins]() 
 
 
 # Maintaining
