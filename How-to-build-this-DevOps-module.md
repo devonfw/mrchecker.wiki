@@ -2,8 +2,9 @@
 * 64-bit Linux operating server system (recommended: Ubuntu 14.04 LTS server - [Download](http://releases.ubuntu.com/14.04/ubuntu-14.04.5-server-amd64.iso)) 
 * Non-root user with sudo privileges (the default user created during the operating system installation process) 
 * Docker - open source software platform to create, deploy and manage virtualized application containers on a common operating system (OS), with an ecosystem of allied tools.
+* git - version control system software to clone module code
 
-**Install docker service and create users**
+**Install docker service, git and create users**
 
 Docker service installation:
 ```
@@ -20,14 +21,30 @@ $  sudo usermod -L jenkins
 
 $  sudo usermod -a -G docker jenkins
 ```
+Clone the repository:
+
+Check Your current directory, create a new for DevOps module in /home/<YourUserName>. Open it and enter git clone command  
+```
+$  pwd
+   /home/<YourUserName>/
+$  mkdir dev_ops_module
+$  cd dev_ops_module
+$  pwd
+   /home/<YourUserName>/dev_ops_module
+$  git clone <repository_link>
+```
+
 
 **Running module**
 
-Copy source code to chosen working directory, open JenkinsDockerCompose catalog and print the path by `pwd` command:
+open JenkinsDockerCompose directory and print the path by `pwd` command:
 
 ```
 $ pwd
-/home/lstefan/repo/jenkinsdockercompose/
+/home/<YourUserName>/dev_ops_module
+$ cd jenkinsdockercompose
+$ pwd
+/home/<YourUserName>/jenkinsdockercompose/
 ```
  
 Let's edit a configuration file `create_and_run.sh`. You can use default system text editors such as "nano" or "vi":
@@ -36,11 +53,11 @@ Let's edit a configuration file `create_and_run.sh`. You can use default system 
 $ nano create_and_run.sh
 ```
 
-Replace variable value in the second line  with the path previously displayed:
+Replace variable value in the second line with the path previously displayed: `/home/<YourUserName>/jenkinsdockercompose/`
 
 ```
 1  echo "Set global variables"
-2  REPO_HOME=/home/lstefan/repo/jenkinsdockercompose/
+2  REPO_HOME=/home/<DefaultUserName>/jenkinsdockercompose/
 ```
 
 Finish editing this file: Nano: `Ctrl + X` and `Y` Vi: `Esc + wq` and run the script:
