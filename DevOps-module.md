@@ -60,7 +60,7 @@ DevOps module supports delivery model in which executors are made available to t
 
 # Summary
 
-![](images/devops/Devops_module_benefits.PNG | width=242 height=252)
+![](images/devops/Devops_module_benefits.PNG = 250x250)
 
 # How to build this DevOps module
 
