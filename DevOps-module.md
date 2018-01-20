@@ -39,6 +39,8 @@ As a result, we must **test our developed test case** just as it is done during 
 
 ![](images/devops/DevOps_infrastructure.png)
 
+The CI procedure has been divided into transparent modules. This solution makes configuration and maintenance very easy because you can manage versions and customize the configuration independently for each module.
+
 ![](images/devops/Superior_CI_ingredients.png)
 
 # How to build this DevOps module
