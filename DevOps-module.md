@@ -4,6 +4,7 @@ Content:
 * [Well rounded test case production process](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#well-rounded-test-case-production-process)
 * [Continuous Integration (CI) and Continuous Delivery (CD)](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#continuous-integration-ci-and-continuous-delivery-cd)
 * [What will you receive in this DevOps module](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#what-will-you-receive-in-this-devops-module)
+* [What will you gain with our DevOps module](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#what-will-you-gain-with-our-devops-module)
 * [How to build this DevOps module](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module#how-to-build-this-devops-module)
 
 ***
@@ -38,6 +39,8 @@ As a result, we must **test our developed test case** just as it is done during 
 # What will you receive in this DevOps module 
 
 ![](images/devops/DevOps_infrastructure.png)
+
+# What will you gain with our DevOps module 
 
 The CI procedure has been divided into transparent modules. This solution makes configuration and maintenance very easy because you can manage versions and customize the configuration independently for each module.
 
