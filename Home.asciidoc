@@ -9,17 +9,17 @@ toc::[]
 
 End to end automation test framework written in Java.
 
-image::documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide4.PNG["E2E Test Framework  for DevOps & Smart Automation", width="450", link="documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide4.PNG"]
+image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4.PNG["E2E Test Framework  for DevOps & Smart Automation", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4.PNG"]
 
-image::documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide6.PNG["E2E Test Framework  modules", width="450", link="documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide6.PNG"]
+image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG["E2E Test Framework  modules", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG"]
 
 == Benefits to the project
 
-image::documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide7.PNG["Benefits to project", width="450", link="documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide7.PNG"]
+image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide7.PNG["Benefits to project", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide7.PNG"]
 
 == Road map plan
 
-image::documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide9.PNG["Allure E2E Framework road map", width="450", link="documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide9.PNG"]
+image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide9.PNG["Allure E2E Framework road map", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide9.PNG"]
 
 == Wiki Structure:
 
