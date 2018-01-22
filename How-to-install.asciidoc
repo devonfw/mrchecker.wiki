@@ -1,0 +1,100 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= How to install
+
+== Install can be done in two scenarios:
+
+* Out of the box install - Fast and easy
+* Advanced installation - How to install all ingredients
+
+=== Easy out of the box install
+
+. Java 1.8 JDK 64bit
++
+** Download and install http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[Java download link]
++
+image::images/install/3137412086-JAva_install.png["Java download", width="450", link="images/install/3137412086-JAva_install.png"]
++
+** Windlows Local Environment https://www.java.com/en/download/help/path.xml[how to set]:
+*** *Variable name*: JAVA_HOME | *Variable value*: c:\Where_You've_Installed_Java
+*** *Variable name*: PATH | *Variable value*: %JAVA_HOME%/bin;%JAVA_HOME%\lib
++
+image::images/install/427137171-Java.png["Environment Variables", width="450", link="images/install/427137171-Java.png"]
++
+** Verify in command line:
++
+[source, bash]
+----
+> java --version
+----
+. Download package https://github.com/devonfw/devonfw-testing/releases/download/2.1.0/Allure_Test_Framework.7z[Ready to use AllureTestEnvironment]
+. To folder C:\ unzip with http://www.7-zip.org/download.html[7z] downloaded Allure Test Framework
++
+*Note:* Please double check, place where you have unzipped Allure_Test_Framework
++
+image::images/install/Installation_folder_AllureTestFramework.PNG["Installation folder", width="450", link="images/install/Installation_folder_AllureTestFramework.PNG"]
+. In unzipped folder (C:\Allure_Test_Framework\) run _start-eclipse.bat_
+. . Update project structure (_ALT + F5_)
++
+image::images/install/UpdateProjects_in_AllureTestFramework.PNG["Update project structure", width="450", link="images/install/UpdateProjects_in_AllureTestFramework.PNG"]
+
+=== Manual step by step install
+
+. Java 1.8 JDK 64bit
++
+** Download and install http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[Java download link]
++
+image::images/install/3137412086-JAva_install.png["Oracle Java download", width="450", link="images/install/3137412086-JAva_install.png"]
++
+** Windows Local Environment https://www.java.com/en/download/help/path.xml[how to set]:
+*** *Variable name*: JAVA_HOME | *Variable value*: c:\Where_You've_Installed_Java
+*** *Variable name*: PATH | *Variable value*: %JAVA_HOME%/bin;%JAVA_HOME%\lib
++
+image::images/install/427137171-Java.png["Environment Variables", width="450", link="images/install/427137171-Java.png"]
++
+** Verify in command line:
++
+[source, bash]
+----
+> java --version
+----
+. Maven 3.5
++
+** Download Maven http://www-eu.apache.org/dist/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip
+** Unzip, to C:\maven
+** Windows Local Environment
+*** *Variable name*: M2_HOME | *Variable value*: c:\maven
+*** *Variable name*: PATH | *Variable value*: %M2_HOME%\bin
++
+image::images/install/4126112216-Maven.png["Maven.PNG", width="450", images/install/4126112216-Maven.png]
++
+** Verify in command line:
++
+[source, bash]
+----
+> mvn --version
+----
+. Eclipse IDE
++
+** Download and unzip https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-win32-x86_64.zip[Eclipse]
+. Download Allure Test Framework https://github.com/devonfw/devonfw-testing/archive/2.0.0.zip[source code]
+. Import projects in Eclipse
++
+** Import:
++
+image::images/install/Install_ImportProject.PNG["Importing Project", width="450", link="images/install/Install_ImportProject.PNG"]
++
+** Projects from folders:
++
+image:images/install/Install_ImportAlreadyCreated.PNG["Projects from folders", width="450", link="images/install/Install_ImportAlreadyCreated.PNG"]
++
+** Open already created projects
++
+image::images/install/Install_OpenAlreadyCreatedProjects.PNG["Open already created projects", width="450", link="images/install/Install_OpenAlreadyCreatedProjects.PNG"]
++
+** Update project structure - _ALT + F5_
++
+image::images/install/UpdateProjects_in_AllureTestFramework.PNG["Update project structure", width="450", link="images/install/UpdateProjects_in_AllureTestFramework.PNG"]
