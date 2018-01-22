@@ -1,0 +1,35 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Home
+
+== What is E2E Allure Test Framework
+
+End to end automation test framework written in Java.
+
+image::images["E2E Test Framework  for DevOps & Smart Automation", width="450", link="documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide4.PNG"]
+
+image::images["E2E Test Framework  modules", width="450", link="documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide6.PNG"]
+
+== Benefits to the project
+
+image::images["Benefits to project", width="450", link="documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide7.PNG"]
+
+== Road map plan
+
+image::images["Allure E2E Framework road map", width="450", link="documentation/E2E_Test_Framework_for_DevOps-Smart_Automation_ver2/Slide9.PNG"]
+
+== Wiki Structure:
+
+* https://github.com/devonfw/devonfw-testing/wiki/How-to-install[How to install _Allure Test Framework_]
+* Allure Test Framework modules:
+** https://github.com/devonfw/devonfw-testing/wiki/Core-test-module[Core test module]
+** https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module[Selenium test module]
+** https://github.com/devonfw/devonfw-testing/wiki/WebAPI-test-module[WebAPI test module]
+** https://github.com/devonfw/devonfw-testing/wiki/Security-test-module[Security test module]
+** https://github.com/devonfw/devonfw-testing/wiki/DataBase-test-module[DataBase test module]
+** https://github.com/devonfw/devonfw-testing/wiki/Mobile-test-module[Mobile test module]
+** https://github.com/devonfw/devonfw-testing/wiki/Standalone-test-module[Standalone test module]
+** https://github.com/devonfw/devonfw-testing/wiki/DevOps-module[DevOps module]
