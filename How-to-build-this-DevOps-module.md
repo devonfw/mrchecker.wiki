@@ -49,7 +49,7 @@ $ pwd
 /home/<YourUserName>/dev_ops_module
 $ cd jenkinsdockercompose
 $ pwd
-/home/<YourUserName>/jenkinsdockercompose/
+/home/<YourUserName>/dev_ops_module/jenkinsdockercompose/
 ```
  
 Let's edit a configuration file `create_and_run.sh`. You can use default system text editors such as "nano" or "vi":
@@ -58,11 +58,11 @@ Let's edit a configuration file `create_and_run.sh`. You can use default system 
 $ nano create_and_run.sh
 ```
 
-Replace variable value in the second line with the path previously displayed: `/home/<YourUserName>/jenkinsdockercompose/`
+Replace variable value in the second line with the path previously displayed: `/home/<YourUserName>/dev_ops_module/jenkinsdockercompose/`
 
 ```
 1  echo "Set global variables"
-2  REPO_HOME=/home/<DefaultUserName>/jenkinsdockercompose/
+2  REPO_HOME=/home/<DefaultUserName>/dev_ops_module/jenkinsdockercompose/
 ```
 
 Finish editing this file: Nano: `Ctrl + X` and `Y` Vi: `Esc + wq` and run the script:
