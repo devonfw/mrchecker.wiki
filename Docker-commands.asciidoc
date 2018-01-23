@@ -10,10 +10,12 @@ Docker - open source software platform to create, deploy and manage virtualized 
 = Where do we use Docker
 
 DevOps module consists of Docker images
-* Jenkins image
-* Jenkins job image
-* Jenkins management image
-* Security image
+
+. Jenkins image
+. Jenkins job image
+. Jenkins management image
+. Security image
+
 in addition, each new node is also based on the Docker
 
 = Exploring basic Docker options
