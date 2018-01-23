@@ -126,22 +126,27 @@ $ docker exec vc_jenkins_jobs sh -c "chmod 755 config.xml"
 ```
 $ docker rmi $(docker images -f dangling=true -q) 
 ```
+
 == Remove all images
 ```
 $ docker rmi $(docker images -a -q) 
 ```
+
 == Removing images according to a pattern
 ```
 $ docker images | grep "pattern" | awk '{print $2}' | xargs docker rm 
 ```
+
 == Remove all exited containers
 ```
 $ docker rm $(docker ps -a -f status=exited -q) 
 ```
+
 == Remove containers according to a pattern
 ```
 $ docker ps -a | grep "pattern" | awk '{print $1}' | xargs docker rmi 
 ```
+
 == Remove dangling volumes
 ```
 $ docker volume rm $(docker volume ls -f dangling=true -q) 
