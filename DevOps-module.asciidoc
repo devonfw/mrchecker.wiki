@@ -65,7 +65,7 @@ Installation should not take more than a few minutes
 
 Once you have implemented the module, you can learn more about:
 
-* Running jobs
+* https://github.com/devonfw/devonfw-testing/wiki/Building-jobs-&-running-builds[Building jobs & Running builds]
 * Change of default Jenkins users
 * Edition of the list of plugins
 * https://github.com/devonfw/devonfw-testing/wiki/Docker-commands[Docker commands]
