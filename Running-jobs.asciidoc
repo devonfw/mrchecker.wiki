@@ -1,0 +1,16 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Adding a new item
+
+under construction
+
+= Configuring own job
+
+under construction
+
+= Running example build
+
+under construction
