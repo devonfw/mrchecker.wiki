@@ -4,6 +4,8 @@
 
 :leveloffset: 0
 
+== Basics
+
 :leveloffset: 2
 
 include::Home[]
