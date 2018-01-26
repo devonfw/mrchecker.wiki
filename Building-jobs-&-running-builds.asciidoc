@@ -29,6 +29,18 @@ Click on the name - "selenium_workshop". You will be taken to the main page of t
 
 image::images/devops/Selenium_workshop_content.png["Selenium workshop content", width="450", link="images/devops/Selenium_workshop_content.png"]
 
+From the menu on the left select "configure". 
+
+image::images/devops/Job_config_page.png["Job config page", width="450", link="images/devops/Job_config_page.png"]
+
+The configuration categories are displayed there:
+
+. General 
+. Source Code Management
+. Build Triggers
+. Build Environment
+. Build
+. Post-build Actions
 
 
 = Running example build
