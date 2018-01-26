@@ -13,4 +13,26 @@ under construction
 
 = Running example build
 
-under construction
+Let create the first build. Load the main page again and next look at the middle of the page. Two job catalogs are displayed there.
+
+<image1> images/devops/List_of_jobs.png
+
+Click "Training" job name. You will be taken to a page with a list of available jobs. In the default configuration there are:
+
+. selenium_workshop
+. selenium_workshop_cucumber
+. selenium_workshop_cucumberParallel
+
+<image2> images/devops/List_of_training_jobs.png
+
+Let's choose one of them and build our first build. To do this, click on the name "selenium workshop". You should see the main page for Selenium workshop job
+
+<image3> images/devops/Selenium_workshop_content.png
+
+Click the link "Build with parameters " in the menu on the left. On this page you can choose the configuration of the branch name and the name of the test that will run.
+
+<image4> images/devops/Build_with_parameters_page_content.png
+
+Click the button and see that your build has been targeted. After assigning to him the executor it will be executed.
+
+<image5> images/devops/Waiting_for_executor_for_first_build.png
