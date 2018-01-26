@@ -7,13 +7,11 @@ toc::[]
 
 under construction
 
-= Configuring own job
+= Configuring job
 
-under construction
+Each job can be configured according to your preferences. This is done on the page available in the menu of the job page. Just click on "configure".
 
-= Running example build
-
-Let create the first build. Load the main page again and next look at the middle of the page. Two job catalogs are displayed there.
+Load the main page again and next look at the middle of the page. Two job catalogs are displayed there.
 
 image::images/devops/List_of_jobs.png["List of jobs", width="450", link="images/devops/List_of_jobs.png"]
 
@@ -25,7 +23,15 @@ Click "Training" job name. You will be taken to a page with a list of available 
 
 image::images/devops/List_of_training_jobs.png["List of training jobs", width="450", link="images/devops/List_of_training_jobs.png"]
 
-Let's choose one of them and build our first build. To do this, click on the name "selenium workshop". You should see the main page for Selenium workshop job
+Click on the name - "selenium_workshop"
+
+image::images/devops/Selenium_workshop_content.png["Selenium workshop content", width="450", link="images/devops/Selenium_workshop_content.png"]
+
+
+
+= Running example build
+
+Let create the first build. Choose selenium workshop main page again.
 
 image::images/devops/Selenium_workshop_content.png["Selenium workshop content", width="450", link="images/devops/Selenium_workshop_content.png"]
 
