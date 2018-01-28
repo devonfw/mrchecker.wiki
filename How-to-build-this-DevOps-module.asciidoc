@@ -46,6 +46,39 @@ $  pwd
    /home/<YourUserName>/dev_ops_module
 $  git clone <repository_link>
 ```
+== Enabling Docker remote API
+
+Allow port communication:
+```
+$  sudo ufw allow 4243/tcp
+$  sudo ufw allow 32000:33000/tcp
+```
+
+Enable Docker API - Replace variable `ExecStart` value in Docker service file.
+```
+$  sudo nano /lib/systemd/system/docker.service
+#
+# Find variable ExecStart and change value to: /usr/bin/dockerd -H tcp://0.0.0.0:4243 -H unix:///var/run/docker.sock
+#
+
+$  ExecStart=/usr/bin/dockerd -H tcp://0.0.0.0:4243 -H unix:///var/run/docker.sock
+```
+Finish editing this file: Nano: `Ctrl + X` and `Y` Vi: `Esc + wq`
+
+Next, please restart deamon and docker service:
+```
+$  sudo systemctl daemon-reload
+$  sudo service docker restart
+```
+
+Please, test configuration:
+```
+$  curl --noproxy GET http://127.0.0.1:4243/version
+```
+
+The answer should be similar to the one shown in the picture:
+
+image::images/devops/Api_version_test.png["Api version test", width="450", link="images/devops/Api_version_test.png"]
 
 
 = Running module
