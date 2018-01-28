@@ -56,3 +56,5 @@ image::images/devops/Build_with_parameters_page_content.png["Build with paramete
 Click the button and see that your build has been targeted. After assigning to him the executor it will be executed.
 
 image::images/devops/Waiting_for_executor_for_first_build.png["Waiting for executor for first build", width="450", link="images/devops/Waiting_for_executor_for_first_build.png"]
+
+image::images/devops/Jenkins_slave_execution_process.png["Jenkins slave execution process", width="450", link="images/devops/Jenkins_slave_execution_process.png"]
