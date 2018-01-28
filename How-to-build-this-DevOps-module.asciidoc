@@ -140,4 +140,4 @@ Login as jenkins admin and run web browser with address `http://<server-ip-addre
 
 Find API ip address option and change it to `http://<server-ip-address>:4243`
 
-image::images/devops/Jenkins_api_gui_test.png["Jenkins api gui test", width="450", link="images/devops/Jenkins_api_gui_test.png"]
+image::images/devops/Jenkins_api_gui_test.PNG["Jenkins api gui test", width="450", link="images/devops/Jenkins_api_gui_test.PNG"]
