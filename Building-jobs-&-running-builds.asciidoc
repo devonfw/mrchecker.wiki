@@ -5,7 +5,18 @@ toc::[]
 
 = Adding a new item
 
-under construction
+The easiest way to create a new job is to use the "new item" option. You can create a whole new item or copy the configuration from an already existing job with changing only the parameters we are interested in.
+
+image::images/devops/Jobs_menu.png["List of jobs", width="450", link="images/devops/Jobs_menu.png"]
+
+Click "new item" in the menu and next and on the next page enter an item name and choose the type.
+
+image::images/devops/New_item_name.png["List of jobs", width="450", link="images/devops/New_item_name.png"]
+
+If you want, you can copy an existing configuration:
+
+image::images/devops/Copy_conf_from_old_job.png["List of jobs", width="450", link="images/devops/Copy_conf_from_old_job.png"]
+
 
 = Configuring job
 
