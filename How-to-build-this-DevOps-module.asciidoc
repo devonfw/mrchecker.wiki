@@ -46,6 +46,7 @@ $  pwd
    /home/<YourUserName>/dev_ops_module
 $  git clone <repository_link>
 ```
+
 == Enabling Docker remote API
 
 Allow port communication:
@@ -54,7 +55,7 @@ $  sudo ufw allow 4243/tcp
 $  sudo ufw allow 32000:33000/tcp
 ```
 
-Enable Docker API - Replace variable `ExecStart` value in Docker service file.
+Enable Docker API - Open file docker service and replace variable `ExecStart` value:
 ```
 $  sudo nano /lib/systemd/system/docker.service
 #
@@ -79,6 +80,15 @@ $  curl --noproxy GET http://127.0.0.1:4243/version
 The answer should be similar to the one shown in the picture:
 
 image::images/devops/Api_version_test.png["Api version test", width="450", link="images/devops/Api_version_test.png"]
+
+== Jenkins with Docker
+
+Execute commands:
+```
+$  sudo apt-get upgrade -y
+$  sudo apt-get install -y sudo libltdl-dev
+$  GID=$(cut -d: -f3 < <(getent group docker))
+```
 
 
 = Running module
@@ -123,3 +133,9 @@ Please wait until the end of the building process. It can take a few minutes. Wh
 Run web browser with address `http://<server-ip-address>:8080`. If the configuration is correct, the Jenkins main page will be displayed.
 
 image::images/devops/Jenkins_main_page.png["Jenkins main page", width="450", link="images/devops/Jenkins_main_page.png"]
+
+== Configure slaves
+
+Run web browser with address `http://<server-ip-address>:8080/configure`
+
+Find API ip address option and change it to http://<server-ip-address>:4243
