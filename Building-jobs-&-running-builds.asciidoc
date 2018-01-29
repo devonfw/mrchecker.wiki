@@ -92,3 +92,21 @@ The second way is to edit plugins option in the GUI.
 
 
 = User management
+Please, open `/home/<YourUserName>/dev_ops_module/jenkinsdockercompose/jenkins_home_security/jenkins_home/users` directory. Print content of it by `ls` command. You should see list of jenkins users. 
+```
+$  cd /home/<YourUserName>/dev_ops_module/jenkinsdockercompose/jenkins_home_security/jenkins_home/users
+$  ls
+```
+The easiest way to create a new user is to copy his configuration file from one of the existing users and substitute the required options. 
+
+```
+# Please create directory for new user and copy files
+#
+$  mkdir newUserName
+$  cd newUserName
+$  cp ../user1/config.xml .
+$  ls
+#  You should see Your config. Please edit chosen option if You want
+$  nano config.xml
+```
+Finish editing this file: Nano: `Ctrl + X` and `Y`
