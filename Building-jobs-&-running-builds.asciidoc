@@ -78,5 +78,17 @@ image::images/devops/Jenkins_after_build_page.png["Jenkins after build page", wi
 
 = Edition of the list of plugins
 
+Please, open `/home/<YourUserName>/dev_ops_module/jenkinsdockercompose/jenkins_home_mng` directory. You should see file  `plugins.txt` on the list. Please edit it. It is possible to add or remove plugins that interest you.
+
+```
+$  cd /home/<YourUserName>/dev_ops_module/jenkinsdockercompose/jenkins_home_mng
+$  ls
+$  nano plugins.txt
+```
+Finish editing this file: Nano: `Ctrl + X` and `Y` Vi: `Esc + wq`. After this operation, the application must be restarted:
+* https://github.com/devonfw/devonfw-testing/wiki/How-to-build-this-DevOps-module[DevOps module installation]
+
+The second way is to edit plugins option in the GUI.
+
 
 = User management
