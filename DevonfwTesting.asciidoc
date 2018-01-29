@@ -1,4 +1,4 @@
-= Devonfw Testing
+= Devonfw Testing Guide
 
 :imagesdir: ./images/
 
@@ -10,6 +10,8 @@
 
 include::Home[]
 
+<<<<
+
 include::How-to-install[]
 
 == Modules
@@ -18,9 +20,31 @@ include::How-to-install[]
 
 include::Core-test-module[]
 
-=== Building Basic Test
+<<<<
 
-:leveloffset: 4
+include::Selenium-test-module[]
 
-include::framework-test-class[]
+<<<<
+
+include::WebAPI-test-module[]
+
+<<<<
+
+include::Security-test-module[]
+
+<<<<
+
+include::Database-test-module[]
+
+<<<<
+
+include::Mobile-test-module[]
+
+<<<<
+
+include::Standalone-test-module[]
+
+<<<<
+
+include::DevOps-module[]
 
