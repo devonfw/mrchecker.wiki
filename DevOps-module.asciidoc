@@ -69,4 +69,3 @@ Once you have implemented the module, you can learn more about:
 * Change of default Jenkins users
 * Edition of the list of plugins
 * https://github.com/devonfw/devonfw-testing/wiki/Docker-commands[Docker commands]
-* Windows install
