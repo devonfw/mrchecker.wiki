@@ -9,3 +9,18 @@
 :leveloffset: 2
 
 include::Home[]
+
+include::How-to-install[]
+
+== Modules
+
+:leveloffset: 2
+
+include::Core-test-module[]
+
+=== Building Basic Test
+
+:leveloffset: 4
+
+include::framework-test-class[]
+
