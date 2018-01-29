@@ -75,3 +75,8 @@ image::images/devops/Jenkins_slave_execution_process.png["Jenkins slave executio
 It is also possible to preview the build page:
 
 image::images/devops/Jenkins_after_build_page.png["Jenkins after build page", width="450", link="images/devops/Jenkins_after_build_page.png"]
+
+= Edition of the list of plugins
+
+
+= User management
