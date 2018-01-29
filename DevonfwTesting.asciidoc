@@ -16,6 +16,8 @@ include::Home[]
 
 include::How-to-install[]
 
+:leveloffset: 0
+
 == Modules
 
 :leveloffset: 2
