@@ -44,7 +44,7 @@ $  mkdir dev_ops_module
 $  cd dev_ops_module
 $  pwd
    /home/<YourUserName>/dev_ops_module
-$  git clone <repository_link>
+$  git clone https://bitbucket.org/lukasz_stefaniszyn/jenkinsdockercompose.git
 ```
 
 == Enabling Docker remote API
