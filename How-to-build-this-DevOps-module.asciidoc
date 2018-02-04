@@ -6,7 +6,7 @@ toc::[]
 = How to build this DevOps module
 
 == Prerequisites
-* 64-bit Linux operating server system (recommended: Ubuntu 14.04 LTS server - http://releases.ubuntu.com/14.04/ubuntu-14.04.5-server-amd64.iso[Download]
+* 64-bit Linux operating server system (recommended: Ubuntu 16.04 LTS server - https://www.ubuntu.com/download/server/thank-you?version=16.04.3&architecture=amd64[Download]
 * Non-root user with sudo privileges (the default user created during the operating system installation process) 
 * Docker - open source software platform to create, deploy and manage virtualized application containers on a common operating system (OS), with an ecosystem of allied tools.
 * git - version control system software to clone module code
@@ -49,13 +49,15 @@ $  git clone <repository_link>
 
 == Enabling Docker remote API
 
+Enable Docker remote API - By default, due to security reasons Docker runs via a non-networked Unix socket. This solution allows only local communication. The Docker daemon in Ubuntu 16.04 is configured by the systemd, so You need to modify file `/lib/systemd/system/docker.service`. You'll enable the access to the Docker daemon from specific IP address. 
+
 Allow port communication:
 ```
 $  sudo ufw allow 4243/tcp
 $  sudo ufw allow 32000:33000/tcp
 ```
 
-Enable Docker API - Open file docker service and replace variable `ExecStart` value:
+Open file docker service and replace variable `ExecStart` value:
 ```
 $  sudo nano /lib/systemd/system/docker.service
 #
