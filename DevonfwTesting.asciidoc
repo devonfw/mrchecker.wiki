@@ -58,6 +58,8 @@ include::Standalone-test-module[]
 
 <<<<
 
+:leveloffset: 2
+
 include::DevOps-module[]
 
 :leveloffset: 4
