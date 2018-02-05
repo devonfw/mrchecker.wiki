@@ -26,7 +26,7 @@ include::Core-test-module[]
 
 :leveloffset: 4
 
-include::framework-test-class[]
+include::Framework-Test-Class[]
 
 :leveloffset: 2
 
@@ -34,7 +34,7 @@ include::Selenium-test-module[]
 
 :leveloffset: 4
 
-include::Building-basic-Selenium-test[]
+include::Building-basic-Selenium-Test[]
 
 :leveloffest: 2
 
@@ -46,7 +46,7 @@ include::Security-test-module[]
 
 <<<<
 
-include::Database-test-module[]
+include::DataBase-test-module[]
 
 <<<<
 
