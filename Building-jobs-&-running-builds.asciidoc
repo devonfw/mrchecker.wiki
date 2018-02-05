@@ -97,6 +97,9 @@ Please, open `/home/<YourUserName>/dev_ops_module/jenkinsdockercompose/jenkins_h
 $  cd /home/<YourUserName>/dev_ops_module/jenkinsdockercompose/jenkins_home_security/jenkins_home/users
 $  ls
 ```
+
+== Adding new user
+
 The easiest way to create a new user is to copy his configuration file from one of the existing users and substitute the required options. 
 
 ```
@@ -110,3 +113,17 @@ $  ls
 $  nano config.xml
 ```
 Finish editing this file: Nano: `Ctrl + X` and `Y`
+
+== Removing user
+
+Open default directory of users again: `/home/<YourUserName>/dev_ops_module/jenkinsdockercompose/jenkins_home_security/jenkins_home/users`. Choose user name to remove and execute it by Unix `rm` command:
+
+```
+$  cd /home/<YourUserName>/dev_ops_module/jenkinsdockercompose/jenkins_home_security/jenkins_home/users
+$  ls
+#  execute commmand : rm -rf <userName>
+#  ! Take special care, executing the following command in the wrong directory can cause undesirable effects for other
+#  applications or the entire operating system
+$  rm -rf user1
+```
+

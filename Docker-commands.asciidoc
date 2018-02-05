@@ -153,6 +153,11 @@ $ docker images | grep "pattern" | awk '{print $2}' | xargs docker rm
 $ docker rm $(docker ps -a -f status=exited -q) 
 ```
 
+== Remove all stopped containers
+```
+$ docker rm $(docker ps --no-trunc -aq) 
+```
+
 == Remove containers according to a pattern
 ```
 $ docker ps -a | grep "pattern" | awk '{print $1}' | xargs docker rmi 
