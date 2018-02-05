@@ -36,7 +36,7 @@ include::Selenium-test-module[]
 
 include::Building-basic-Selenium-Test[]
 
-:leveloffest: 2
+:leveloffest: 0
 
 include::WebAPI-test-module[]
 
