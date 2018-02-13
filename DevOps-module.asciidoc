@@ -8,8 +8,11 @@ toc::[]
 == How we see DevOps
 
 DevOps consists of a mix of three key components in a technical project:
+
 * People skills and mind set
+
 * Processes
+
 * Tools
 
 In *E2E Allure Test Framework* we would like to address majority of these components.
@@ -30,6 +33,7 @@ image::images/devops/TC_develop_process.png[TC Development Process, width="450",
 == Continuous Integration (CI) and Continuous Delivery (CD)
 
 * https://github.com/devonfw/devonfw-testing/wiki/continuous-integration[Continuous Integration (CI)] - procedure where quality gates validate test case creation process
+
 * https://github.com/devonfw/devonfw-testing/wiki/continuous-delivery[Continuous Delivery (CD)] - procedure where we include as smoke/regression/security created test cases, validated against CI
 
 image::images/ci-cd.png["CI/CD", width="450", link="images/ci-cd.png"]
@@ -49,21 +53,28 @@ Your CI process will be matched to the current project. You can easily go back t
 image::images/devops/Setup_your_own_proven_CI.png["Setup your own proven CI", width="450", link="images/devops/Setup_your_own_proven_CI.png"]
 
 DevOps module supports delivery model in which executors are made available to the user as needed. It has advantages such as:
+
 * Save computing resources
+
 * Eliminate guessing on your infrastructure capacity needs
+
 * Stop spending time on running and maintaining additional executors
 
 image::images/devops/Traditional_jenkins_infrastructure.png["Traditional Jenkins Infrastructure", width="450", link="images/devops/Traditional_jenkins_infrastructure.png"]
+
 image::images/devops/On_demand_jenkins_infrastructure.png["On demand Jenkins Infrastructure", width="450", link="images/devops/On_demand_jenkins_infrastructure.png"]
+
 image::images/devops/Devops_module_benefit.png["Devops module benefit", width="450", link="images/devops/Devops_module_benefit.png"]
 
 == How to build this DevOps module
 
 If you want to install the module, please click the link below.
 Installation should not take more than a few minutes
+
 * https://github.com/devonfw/devonfw-testing/wiki/How-to-build-this-DevOps-module[DevOps module installation]
 
 Once you have implemented the module, you can learn more about:
 
 * https://github.com/devonfw/devonfw-testing/wiki/Building-jobs-&-running-builds[Building jobs & Running builds]
+
 * https://github.com/devonfw/devonfw-testing/wiki/Docker-commands[Docker commands]
