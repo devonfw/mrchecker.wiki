@@ -10,10 +10,15 @@ toc::[]
 image::images/seleniumgrid/Slide2.PNG["Selenium Grid", link="images/seleniumgrid/Slide2.PNG", width="450"]
 
 Allows to run web/mobile browsers test cases to full fill bedrock factors, such as:
+
 * Independence infrastructure , similar to end users
+
 * Scalable infrastructure (\~50 simultaneous sessions at once)
+
 * Huge variety of web browsers (from mobile to desktop)
+
 * Continuous Integration and Continuous Delivery process
+
 * Support multi type programming languages  (java, javascript, python, ...)
 
 In daily base test case execution/develop test automation engineer uses his local environments.
@@ -35,6 +40,7 @@ As vanila flavor Selenium Grid is based on two, not to much complicated, ingredi
 There are two solutions:
 
 * Classic, static solution - http://docs.seleniumhq.org/docs/07_selenium_grid.jsp#installation[link]
+
 * Cloud, scalable solution - https://bitbucket.org/lukasz_stefaniszyn/seleniumgriddockercompose/overview[link]
 
 Pros and cons of both solutions:
@@ -53,8 +59,11 @@ Run this command either in Eclipse or in Jenkins:
 As a result of this command:
 
 * _-Dtest=com.capgemini.ntc.selenium.features.samples.resolutions.ResolutionTest_ - name of test case to execute
+
 * _-DseleniumGrid="http://10.40.232.61:4444/wd/hub"_   -  IP address of Selenium Hub
+
 * _-Dos=LINUX_ - what operating system must taken during test case execution
-** _-Dbrowser=chrome_ - what type of browser will be used during test case execution
+
+* _-Dbrowser=chrome_ - what type of browser will be used during test case execution
 
 image::images/seleniumgrid/SeleniumGrid_Example.png["Selenium Grid Example", width="450", link="images/seleniumgrid/SeleniumGrid_Example.png"]
