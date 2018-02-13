@@ -21,7 +21,7 @@ image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide7.
 
 image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide9.PNG["Allure E2E Framework road map", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide9.PNG"]
 
-All slides: documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2.pptx[link]
+All slides: https://github.com/devonfw/devonfw-testing/wiki/documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2.pptx[link]
 
 == Wiki Structure:
 
