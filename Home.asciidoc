@@ -5,6 +5,10 @@ toc::[]
 
 = Home
 
+== Contact
+
+In case of any questions, please send mail to: DL PL E2E Test Framework <e2etestframework.pl@capgemini.com>
+
 == What is E2E Allure Test Framework
 
 End to end automation test framework written in Java.
