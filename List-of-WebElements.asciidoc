@@ -24,3 +24,34 @@ image::images/ListOfElements_2.png[Installation Folder]
 |Link| -
 |Combobox| elementList()
 |====
+
+
+
+
+
+Comparision how pick value from `checkbox` can be done: 
+
+* by classic Selenium atomic actions
+
+* by our enhanced Selenium wrapper 
+
+Classic Selenium atomic actions
+----
+		List<WebElement> checkboxesList = getDriver()
+						.findElements(selectorHobby);
+		WebElement currentElement;
+		for (int i = 0; i < checkboxesList.size(); i++) {
+			currentElement = checkboxesList.get(i);
+			if (currentElement.getAttribute("value")
+							.equals(hobby.toString()) && currentElement.isSelected() != true) 
+                                {
+				currentElement.click();
+         			}
+		}
+----
+
+Enhanced Selenium in E2E test framework
+----
+		getDriver().elementCheckbox(selectorHobby)
+						.setCheckBoxByValue(hobby.toString());
+----
