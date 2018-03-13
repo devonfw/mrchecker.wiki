@@ -33,4 +33,4 @@ Read: https://github.com/devonfw/devonfw-testing/wiki/Building-basic-Selenium-Te
 
 == Selenium UFT Comparison
 
-* https://github.com/devonfw/devonfw-testing/wiki/Selenium-UFT-Comparison[Selenium UFT Comparison document]
+* https://github.com/devonfw/devonfw-testing/wiki/Selenium-UFT-Comparison[Selenium UFT Comparison]
