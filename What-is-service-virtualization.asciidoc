@@ -1,7 +1,7 @@
 
 = Is it double to keep pace in QA with today's software agile approach? 
 
-DevOps + Microservices + Shift left + Time to Market =?= Service virtualization
+DevOps + Microservices + Shift left + Time to Market  == *? Service virtualization ?*
 
 image::images/service_virtualization/Service_virtualization_ingredients.png["Service virtualization ingredients", width="450", link="images/service_virtualization/Service_virtualization_ingredients.png"]
 
