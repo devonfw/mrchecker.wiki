@@ -17,15 +17,15 @@ Service Virtualization has become recognized as one of the best ways to speed up
 
 According to http://en.wikipedia.org/wiki/Service_virtualization[Wikipedia's service virtualization] entry:
 
-_Service virtualization emulates the behavior of software components to remove dependency constraints on development and testing teams. Such constraints occur in complex, interdependent environments when a component connected to the application under test is:
+_Service virtualization emulates the behavior of software components to remove dependency constraints on development and testing teams. Such constraints occur in complex, interdependent environments when a component connected to the application under test is:_
 
-* Not yet completed
-* Still evolving
-* Controlled by a third-party or partner
-* Available for testing only in limited capacity or at inconvenient times
-* Difficult to provision or configure in a test environment
-* Needed for simultaneous access by different teams with varied test data setup and other requirements
-* Restricted or costly to use for load and performance testing_
+* _Not yet completed_
+* _Still evolving_
+* _Controlled by a third-party or partner_
+* _Available for testing only in limited capacity or at inconvenient times_
+* _Difficult to provision or configure in a test environment_
+* _Needed for simultaneous access by different teams with varied test data setup and other requirements_
+* _Restricted or costly to use for load and performance testing_
 
 Service virtualization emulates only the behavior of the specific dependent components that developers or testers need to exercise in order to complete their end-to-end transactions. Rather than virtualizing entire systems, it virtualizes only specific slices of dependent behavior critical to the execution of development and testing tasks. This provides just enough application logic so that the developers or testers get what they need without having to wait for the actual service to be completed and readily available. 
 
