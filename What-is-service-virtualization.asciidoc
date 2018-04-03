@@ -19,8 +19,6 @@ _Service virtualization emulates the behavior of software components to remove d
 * _Needed for simultaneous access by different teams with varied test data setup and other requirements_
 * _Restricted or costly to use for load and performance testing_
 
-Service virtualization emulates only the behavior of the specific dependent components that developers or testers need to exercise in order to complete their end-to-end transactions. Rather than virtualizing entire systems, it virtualizes only specific slices of dependent behavior critical to the execution of development and testing tasks. This provides just enough application logic so that the developers or testers get what they need without having to wait for the actual service to be completed and readily available. 
-
 For instance, instead of virtualizing an entire database (and performing all associated test data management as well as setting up the database for every test session), you monitor how the application interacts with the database, then you emulate the related database behavior (the SQL queries that are passed to the database, the corresponding result sets that are returned, and so forth).
 
 
