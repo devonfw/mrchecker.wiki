@@ -8,8 +8,7 @@
 
 
 
-According to http://en.wikipedia.org/wiki/Service_virtualization[Wikipedia's service virtualization] entry:
-
+.According to http://en.wikipedia.org/wiki/Service_virtualization[Wikipedia's service virtualization] entry:
 _Service virtualization emulates the behavior of software components to remove dependency constraints on development and testing teams. Such constraints occur in complex, interdependent environments when a component connected to the application under test is:_
 
 * _Not yet completed_
