@@ -15,7 +15,7 @@ Service Virtualization has become recognized as one of the best ways to speed up
 
 == What it is
 
-According to Wikipedia's service virtualization entry:
+According to http://en.wikipedia.org/wiki/Service_virtualization[Wikipedia's service virtualization] entry:
 
 Service virtualization emulates the behavior of software components to remove dependency constraints on development and testing teams. Such constraints occur in complex, interdependent environments when a component connected to the application under test is:
 
