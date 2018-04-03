@@ -1,10 +1,13 @@
 == What is service virtualization
 
-Service virtualization lets you automatically execute tests even when the application under test’s dependent system components (APIs, third-party applications, etc.) cannot be properly accessed or configured for testing. By simulating these dependencies, you can ensure that your tests will encounter the appropriate dependency behavior and data each and every time that they execute.  
-
 *Service Virtualization has become recognized as one of the best ways to speed up testing and accelerate your time to market.*
 
+.When
+Service virtualization lets you automatically execute tests even when the application under test’s dependent system components (APIs, third-party applications, etc.) cannot be properly accessed or configured for testing. By simulating these dependencies, you can ensure that your tests will encounter the appropriate dependency behavior and data each and every time that they execute.  
+
 *Service virtualization is the simulation of interfaces – not the virtualization of systems.*
+
+
 
 According to http://en.wikipedia.org/wiki/Service_virtualization[Wikipedia's service virtualization] entry:
 
