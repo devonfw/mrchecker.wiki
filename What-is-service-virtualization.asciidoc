@@ -1,3 +1,13 @@
+
+= Is it double to keep pace in QA ? 
+
+DevOps + Microservices + Shift left + Time to Market = Service virtualization
+
+image::images/service_virtualization/Service_virtualization_ingredients.png["Service virtualization ingredients", width="450", link="images/service_virtualization/Service_virtualization_ingredients.png"]
+
+
+
+
 == What is service virtualization
 
 *Service Virtualization has become recognized as one of the best ways to speed up testing and accelerate your time to market.*
