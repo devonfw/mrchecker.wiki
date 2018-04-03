@@ -5,6 +5,10 @@ DevOps + Microservices + Shift left + Time to Market  == *? Service virtualizati
 
 image::images/service_virtualization/Service_virtualization_ingredients.png["Service virtualization ingredients", width="450", link="images/service_virtualization/Service_virtualization_ingredients.png"]
 
+Test pyramid
+
+image::images/service_virtualization/Test_pyramid.png["Test pyramid", width="450", link="images/service_virtualization/Test_pyramid.png"]
+
 
 
 
