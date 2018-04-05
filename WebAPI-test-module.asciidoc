@@ -7,3 +7,4 @@ toc::[]
 
 = Service Virtualization
 * https://github.com/devonfw/devonfw-testing/wiki/What-is-service-virtualization[What is service virtualization]
+* https://github.com/devonfw/devonfw-testing/wiki/How-to-make-virtual-asset[How to make virtual asset]
