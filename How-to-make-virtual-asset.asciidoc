@@ -103,6 +103,8 @@ Link to full file structure: https://github.com/devonfw/devonfw-testing/blob/dev
 Link to full file structure: 
 https://github.com/devonfw/devonfw-testing/blob/develop/allure-framework-modules/mrchecker-webapi-module/src/main/java/com/capgemini/ntc/webapi/core/stubs/StubREST_Builder.java[StubREST_Builder.java]
 
+Source link to http://wiremock.org/docs/stubbing/[How to create Stub]
+
 
 .StubREST_Builder.java
 [source,java]
