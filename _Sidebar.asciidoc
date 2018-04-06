@@ -12,7 +12,7 @@
 ** link:Selenium-test-module#framework-features[Selenium module functions]
 ** link:Building-basic-Selenium-test[Building basic Selenium test]
 * link:WebAPI-test-module[WebAPI test module] 
-** link:WebAPI-test-module#service-virtualization
+** link:WebAPI-test-module#service-virtualization[Service virtualization]
 * link:Security-test-module[Security test module]  
 * link:DataBase-test-module[DataBase test module]
 * link:Mobile-test-module[Mobile test module]
