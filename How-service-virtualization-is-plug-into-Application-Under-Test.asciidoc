@@ -22,19 +22,15 @@ Special while, component (WebAPI) connected to the application under test is:
 * Not yet completed
 * Still evolving
 * Controlled by a third-party or partner
-
 * Available for testing only in limited capacity or at inconvenient times
-
 * Difficult to provision or configure in a test environment
-
 * Needed for simultaneous access by different teams with varied test data setup and other requirements
-
 * Restricted or costly to use for load and performance testing
 
 
 Full list of such "classic application structure" limitation you can find here https://github.com/devonfw/devonfw-testing/wiki/What-is-service-virtualization[What-is-service-virtualization]
 
-To address such list of impediments, service virtualization is the key. 
+*To address such list of impediments, service virtualization is the key solution.* 
 
 For simplicity, AUT connects to other component by TCP/IP protocol. 
 Therefore AUT has IP address and port number where given components operates. 
