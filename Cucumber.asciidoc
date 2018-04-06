@@ -228,6 +228,3 @@ The main services provided by the center of expertise are:
 * Advise on the feasibility of automation.
 * Support with installation.
 * Coaching teams in the use of BDD.
-* Support in writing the first feature files and step implementations.
-We help teams to start up. (For teams who want to have their feature
-files implemented by us, we offer the service Testing BOX. )
