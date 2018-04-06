@@ -6,5 +6,5 @@ toc::[]
 = WebAPI Test Module
 
 = Service Virtualization
-* https://github.com/devonfw/devonfw-testing/wiki/sites/WebAPI_module/service_virtualization/What-is-service-virtualization[What is service virtualization]
-* https://github.com/devonfw/devonfw-testing/wiki/sites/WebAPI_module/service_virtualization/How-to-make-virtual-asset[How to make virtual asset]
+* https://github.com/devonfw/devonfw-testing/wiki/What-is-service-virtualization[What is service virtualization]
+* https://github.com/devonfw/devonfw-testing/wiki/How-to-make-virtual-asset[How to make virtual asset]
