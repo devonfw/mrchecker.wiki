@@ -5,10 +5,8 @@ image:images/service_virtualization/Classic_application_structure.PNG["Sample",w
 This is quite common application structure, where we have either in Application Under Test (AUT):
 
 * UI / GUI   
-
-or
-
 * WebAPI
+* 3rd party service
 
 
 
