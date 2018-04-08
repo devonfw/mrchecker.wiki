@@ -7,11 +7,12 @@ toc::[]
 
 This can be done in 3 ways: 
 
-. https://github.com/devonfw/devonfw-testing/wiki/How-to-make-virtual-asset#record-all-traffic-mappings-and-responses-comes-through-proxy[Record all traffic (Mappings and Responses) comes through proxy]
+. https://github.com/devonfw/devonfw-testing/wiki/How-to-make-virtual-asset#record-all-traffic-mappings-and-responses-comes-through-proxy[Record all traffic (Mappings and Responses) comes through proxy - by UI]
+. . https://github.com/devonfw/devonfw-testing/wiki/How-to-make-virtual-asset#record-all-traffic-mappings-and-responses-comes-through-proxy[Record all traffic (Mappings and Responses) comes through proxy - by Code]
 . https://github.com/devonfw/devonfw-testing/wiki/How-to-make-virtual-asset#create-manually-mappings-and-responses-by-text-files[Create manually Mappings and Responses by text files]
 . https://github.com/devonfw/devonfw-testing/wiki/How-to-make-virtual-asset#create-manually-mappings-and-responses-by-code[Create manually Mappings and Responses by code]
 
-== Record all traffic (Mappings and Responses) comes through proxy
+== Record all traffic (Mappings and Responses) comes through proxy - UI
 
 *Full article here* http://wiremock.org/docs/record-playback/[Wiremock record-playback]
 
@@ -43,7 +44,28 @@ $ curl http://localhost:8080/recordables/123
 }
 ----
 
+== Record all traffic (Mappings and Responses) comes through proxy - by Code
 
+Example how such record can be achive
+
+[source, java]
+----
+	@Test
+	public void startRecording() {
+		
+		SnapshotRecordResult recordedMappings;
+		
+		DriverManager.getDriverVirtualService()
+				.start();
+		DriverManager.getDriverVirtualService()
+				.startRecording("http://example.mocklab.io");
+		recordedMappings = DriverManager.getDriverVirtualService()
+				.stopRecording();
+		
+		BFLogger.logDebug("Recorded messages: " + recordedMappings.toString());
+		
+	}
+----
 
 == Create manually Mappings and Responses by text files
 EMPTY
