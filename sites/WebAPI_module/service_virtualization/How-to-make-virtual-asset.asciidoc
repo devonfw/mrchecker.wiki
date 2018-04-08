@@ -5,12 +5,23 @@ toc::[]
 
 = How to make virtual asset
 
+This can be done in 3 ways: 
+1. Record all traffic (Mappings and Responses) comes thruought proxy 
+2. Create manually Mappings and Responses by text files
+3. Create manually Mappings and Responses by code 
+
+== Record all traffic (Mappings and Responses) comes thruought proxy 
+EMPTY
+
+
+== Create manually Mappings and Responses by text files
+EMPTY
+
+== Create manually Mappings and Responses by code 
 Link to full file structure: https://github.com/devonfw/devonfw-testing/blob/develop/allure-framework-modules/mrchecker-webapi-module/src/test/java/com/capgemini/ntc/endpoint/rest/REST_FarenheitToCelsiusMethod_Test.java[REST_FarenheitToCelsiusMethod_Test.java]
 
 
-== Start up Virtual Server
-
-
+=== Start up Virtual Server
 
 .REST_FarenheitToCelsiusMethod_Test.java
 [source,java]
@@ -36,10 +47,7 @@ Link to full file structure: https://github.com/devonfw/devonfw-testing/blob/dev
 ----
 
 
-== Plug in virtual asset
-
-
-
+=== Plug in virtual asset
 
 .REST_FarenheitToCelsiusMethod_Test.java
 [source,java]
@@ -66,13 +74,7 @@ Link to full file structure: https://github.com/devonfw/devonfw-testing/blob/dev
 ----
 
 
-== Plug in virtual asset
-
-
-
-
-
-
+=== Plug in virtual asset
 
 .REST_FarenheitToCelsiusMethod_Test.java
 [source,java]
