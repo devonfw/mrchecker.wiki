@@ -6,9 +6,9 @@ toc::[]
 = How to make virtual asset
 
 This can be done in 3 ways: 
-1. Record all traffic (Mappings and Responses) comes through proxy
-2. Create manually Mappings and Responses by text files
-3. Create manually Mappings and Responses by code 
+. 1. Record all traffic (Mappings and Responses) comes through proxy
+. 2. Create manually Mappings and Responses by text files
+. 3. Create manually Mappings and Responses by code 
 
 == Record all traffic (Mappings and Responses) comes through proxy
 
@@ -22,12 +22,10 @@ Enter the URL you wish to record from in the target URL field and click the Reco
 
 Now you need to make a request through WireMock to the target API so that it can be recorded. If you’re using the example URL, you can generate a request using curl:
 
-
-.
 [source,sh]
 ----        
 $ curl http://localhost:8080/recordables/123
----
+----
 
 Now click stop. You should see a message indicating that one stub was captured.
 
@@ -35,7 +33,6 @@ You should also see that a file has been created called something like _recordab
 
 Requesting the same URL again (possibly disabling your wifi first if you want firm proof) will now serve the recorded result:
 
-.
 [source,sh]
 ----        
 $ curl http://localhost:8080/recordables/123
@@ -43,7 +40,7 @@ $ curl http://localhost:8080/recordables/123
 {
   "message": "Congratulations on your first recording!"
 }
----
+----
 
 
 
