@@ -6,11 +6,11 @@ toc::[]
 = How to make virtual asset
 
 This can be done in 3 ways: 
-1. Record all traffic (Mappings and Responses) comes thruought proxy 
+1. Record all traffic (Mappings and Responses) comes through proxy
 2. Create manually Mappings and Responses by text files
 3. Create manually Mappings and Responses by code 
 
-== Record all traffic (Mappings and Responses) comes thruought proxy 
+== Record all traffic (Mappings and Responses) comes through proxy
 EMPTY
 
 
