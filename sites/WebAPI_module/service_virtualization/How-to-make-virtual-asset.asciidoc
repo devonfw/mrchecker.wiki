@@ -6,9 +6,10 @@ toc::[]
 = How to make virtual asset
 
 This can be done in 3 ways: 
-. 1. Record all traffic (Mappings and Responses) comes through proxy
-. 2. Create manually Mappings and Responses by text files
-. 3. Create manually Mappings and Responses by code 
+
+. https://github.com/devonfw/devonfw-testing/wiki/How-to-make-virtual-asset/_edit#record-all-traffic-mappings-and-responses-comes-through-proxy[Record all traffic (Mappings and Responses) comes through proxy]
+. https://github.com/devonfw/devonfw-testing/wiki/How-to-make-virtual-asset/_edit#create-manually-mappings-and-responses-by-text-files[Create manually Mappings and Responses by text files]
+. https://github.com/devonfw/devonfw-testing/wiki/How-to-make-virtual-asset#create-manually-mappings-and-responses-by-code[Create manually Mappings and Responses by code]
 
 == Record all traffic (Mappings and Responses) comes through proxy
 
