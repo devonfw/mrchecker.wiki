@@ -5,6 +5,7 @@ toc::[]
 
 = 2.1 Start virtual server
 The following picture presents process of executing Smoke Tests in virtualized environment:
+image:https://image.ibb.co/jD8Gux/process.jpg[process]
 
 == 2.1.1 Install docker service
 If docker is not actually installed on machine (this should be checked during C2C creation) then install docker, docker-compose, apache2-utils, openssl (You can use *script* to install docker & docker-compose OR refer to this *post* and add Alias for this machine <C2C_Alias_Name>):
