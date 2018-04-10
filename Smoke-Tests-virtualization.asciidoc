@@ -213,4 +213,9 @@ def properties = [
           ...
 ]
 ----
+Second one is to add properties in 'Configure job'. All of there properties are overriding properties from Jenkinsfile (have biggest priority). Then it can be set durring 'Build with Paremeters' process.
 
+*Reports*
+
+After job execution 'Allure report' and 'Cucumber-JVM' reports should be visible.
+If any tests fails You can check on which screen (printscreen from failures is attached, why and etc.)
