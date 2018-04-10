@@ -31,7 +31,81 @@ To run docker image execute following command:
 sudo docker run -td -p 8080:8080 -v /home/wiremock/repo/app/docker/QA/mappings:/app/mappings -v /home/wiremock/repo/app/docker/QA/__files:/app/__files --restart always docker.xxx.com/app/build/wiremock:v2.14.0.
 ----
 Where: 
+
 *-p* - publish a container's port to the host
-*-v* - bind mount a volume. WireMock server creates two directories under the current one: mappings and __files. It is needed to mount directories with already created mappings and responses to make it working
+
+*-v* - bind mount a volume. WireMock server creates two directories under the current one: mappings and __files. It is needed to mount directories with already created mappings and responses to make it working.
+
 *-restart always* - restart policy to apply when a container exists
-All of rin parameters are described in: https://docs.docker.com/engine/reference/run/[official docker documentation]
+
+All of run parameters are described in: https://docs.docker.com/engine/reference/run/[official docker documentation]
+
+= 2.2 Map requests with virtual assets
+*What is WireMock?*
+
+WireMock is an HTTP mock server. At its core it is web server that can be primed to serve canned responses to particular requests (stubing) and that captures incoming requests so that they can be checked later (verification). It also has an assortment of other useful features including record/playback of interactions with other APIs, injection of faults and delays, simulation of stateful behaviour.
+
+Full documentation can be found under following link: http://wiremock.org/docs[WireMock]
+
+== 2.2.1 Record / create virtual assets mappings
+*Record*
+
+WireMock can create stub mappings from requests it has received. Combined with its proxying feature this allows you to "record" stub mappings from interaction with existing APIs.
+
+Record and playback (Legacy): http://wiremock.org/docs/record-playback-legacy/[documentation]
+----
+java -jar wiremock-standalone-2.16.0.jar --proxy-all="http://search.twitter.com" --record-mappings --verbose
+----
+
+Once it's started and request is sent to it then it will be redirected to "http://search.twitter.com" and traffic (response) is saved to files in mappings and __files directories for futher use.
+
+Record and playback (New): http://wiremock.org/docs/record-playback/[documentation]
+
+== 2.2.2 Enable mappings in virtual server
+When the WireMock server starts it creates two directories uder the current one: mappings and __files.
+To create a stub it is needed to drop a file with a .son extension under mappings.
+
+*Run docker with mounted volumes*
+
+Mappings are in repository. It is needed to mount directories with already created mappings and responses to make it working:
+----
+sudo docker run -td -p 8080:8080 -v /home/wiremock/repo/app/docker/QA/mappings:/app/mappings -v /home/wiremock/repo/app/docker/QA/__files:/app/__files --restart always docker.xxx.com/app/build/wiremock:v2.14.0.
+----
+
+Description of how to build and run docker is available in: https://docs.docker.com/engine/reference/run/[Docker run command description]
+
+*Recorded mappings*
+
+Rrecorded mappings are in the project repository.
+
+== 2.2.3 Create user and map him to docker user
+
+To Enable connection from Jenkins  to Virtual Server (C2C) it is needed to create user and map him to docker group user. It can be done using following command:
+----
+adduser -G docker -m wiremock
+----
+To set the password for wiremock user:
+----
+passwd wiremock
+----
+
+== 2.2.4 Create SSH private and public keys for wiremock user
+SSH keys serve as a means of identifying yourself to an SSH server using https://en.wikipedia.org/wiki/Public-key_cryptography[public-key cryptography] and https://en.wikipedia.org/wiki/Challenge%E2%80%93response_authentication[challenge-response authentication]. One Immediate advantage this method has over traditional password is that you can be authenticated by the server without ever having to send your password over the network.
+
+To create SSH key, log in as wiremock (previously created user).
+----
+su wiremock
+----
+The .ssh directory is not by default created below user home directody. So, it is needed to create it:
+----
+mkdir ~/.ssh
+----
+Now we can proceed with creating RSA key using ssh-keygen (tool for creating new authentication key pairs for SSH):
+----
+ssh-keygen -t rsa
+----
+
+Key should be created under /.ssh/id_rsa
+
+== 2.2.5 Install SSH key in Jenkins
+To add ssh key to Jenkins go to credentials in location with your job.
