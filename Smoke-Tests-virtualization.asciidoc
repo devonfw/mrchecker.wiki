@@ -109,3 +109,108 @@ Key should be created under /.ssh/id_rsa
 
 == 2.2.5 Install SSH key in Jenkins
 To add ssh key to Jenkins go to credentials in location with your job.
+Choose Folder within credentials.
+Then 'global credentials'.
+And 'Add credentials'.
+Fill the fields.
+And finally entry should be created.
+
+== 2.2.6 Build Jenkins Groovy script
+
+Description of how to use SSH Agent plugin in Jenkins pipeline can be found under: https://www.karthikeyan.tech/2017/09/ssh-agent-blue-ocean-via-jenkins.html[https://www.karthikeyan.tech/2017/09/ssh-agent-blue-ocean-via-jenkins.html]
+
+Example of use:
+----
+sshagent (credentials: [env.WIREMOCK_CREDENTIALS]) {
+     sh """
+         ssh -T -o StrictHostKeyChecking=no -l ${env.WIREMOCK_USERNAME} ${env.WIREMOCK_IP_ADRESS} "docker container restart ${env.WIREMOCK_CONTAINER_NAME}"
+     """
+}
+----
+Where:
+env.WIREMOCK_CREDENTIALS is a credential id of previously created wiremock credentials.
+Now as it is presented we can execute commands on remote machine, where in ssh command:
+env.WIREMOCK_USERNAME - user name of user connected with configured private key
+env.WIREMOCK_IP_ADRESS - ip address of machine where this user with this private key exists
+
+== 2.2.7 Pull repository with virtual assets
+To pull the repository on remote kacine it is needed to use previously described SSH Agent plugin
+Example of use:
+----
+sshagent (credentials: [env.WIREMOCK_CREDENTIALS]) {
+withCredentials([usernamePassword(credentialsId: end.STASH_CREDENTIALS, passwordVariable: 'PASS', usernameVariable: 'USER')]) {
+     sh """
+         ssh -T -o StrictHostKeyChecking=no -l ${env.WIREMOCK_USERNAME} ${env.WIREMOCK_IP_ADRESS} "cd ~/${env.APPLICATION_DIRECTORY_WIREMOCK}/${env.PROJET_HOME}; git fetch https://&USER:$PASS@${env.GIT_WITHOUT_HTTPS} ${env.GIT_BRANCH}; git reset --hard FETCH_HEAD; git clean -df"
+      """
+    }
+}
+----
+Where:
+
+*withCredentials* allows various kinds of credentials (secrets) to be used in idiosyncratic ways. Each binding will define an environment variable active within the scope of the step.
+Then needed commands are executed:
+
+cd ... - command will change from current directory to specified directory with git repository
+
+git fetch ... ;git reset ... ;git clean ... - pull from GIT branch. Git pull or checkout are not used here to prevent situation with wrong coding between Mac OSX/Linux etc.
+
+*PLEASE remember that when using this script for the first time code from previous block should be turned to:*
+----
+stage("ssh-agent"){
+           sshagent (credentials: [env.WIREMOCK_CREDENTIALS]) {
+               withCredentials([usernamePassword(credentialsId: end.STASH_CREDENTIALS, passwordVariable: 'PASS', usernameVariable: 'USER')]) {
+                   sh 'ssh -T -o StrictHostKeyChecking=no -l ${env.WIREMOCK_USERNAME} ${env.WIREMOCK_IP_ADRESS} "cd ~/${env.APPLICATION_DIRECTORY_WIREMOCK} ;git clone --depth=1 --branch=develop https://&USER:$PASS@${env.GIT_WITHOUT_HTTPS}"';
+    }
+}
+----
+= 2.3 Install application with Smoke environment
+== 2.3.1 Update properties settings file
+New settings file is pushed to the repository.
+Example configuration:
+----
+...
+   <key>autocomplete</key>
+   <string>http://server:port</string>
+   <key>benefitsummary</key>
+   <string>http://server:port</string>
+   <key>checkscan</key>
+   <string>http://server:port</string>
+   <key>dpesb</key>
+   <string>http://server:port</string>
+...
+----
+
+Adress of service (backend) should be changed to wiremock addres as it is shown on listing to change the default route.
+
+== 2.3.2 Build application with updated properties file
+New version of application are prepared by Jenkins job.
+
+== 2.3.3 Install application on target properties file
+Installation of application is actually executed in non-automated way using SeeTest environment.
+
+= 2.4 UI tests
+
+== 2.4.1 Run Jenkins job 
+*Configuration - Jenkinsfile*
+It is possible to configure Jenkins job in two ways. First one is to edit Jenkinsfile. All of the properties are in properties collection as below:
+----
+def properties = [
+
+          JENKINS_LABELS                                : 'PWI_LINUX_DEV'
+   
+          ...
+
+          //Docker
+          ARTIFACTORY_USER_CREDENTIALS                  : 'ba2e4f46-56f1-4467-ae97-17b356d6s643',
+          SEETEST_DOCKER_IMAGE                          : 'docker.XXX.com/app/base-images/seetest:v1-8.3',
+
+          //SeeTest
+          SEETEST_APPLICATION_FOLDER                    : 'seetest_dit',
+          SEETEST_PROJECT_HOME                          : 'Automated_Scripts',
+          SEETEST_GIT_SSH                               : 'ssh://stash.xxx.com/app/seetest_automation_cucumber.git',
+          SEETEST_GIT_BRANCH                            : 'develop',
+
+          ...
+]
+----
+
