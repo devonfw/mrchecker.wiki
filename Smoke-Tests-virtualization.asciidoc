@@ -1,2 +1,6 @@
+
+* 2.1 Start virtual server
+* 2.1.1 Install docker service
+
 The following picture presents process of executing Smoke Tests in virtualized environment:
-![process](https://image.ibb.co/jD8Gux/process.jpg)
+
