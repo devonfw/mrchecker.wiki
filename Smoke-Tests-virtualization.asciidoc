@@ -15,7 +15,56 @@ If docker is not actually installed on machine (this should be checked during C2
 
 == 2.1.2 Build docker image
 *Dockerfile:*
+----
+FROM docker.xxx.com/ubuntu:16.04
+MAINTAINER Maintainer Name "maintainer@email.adress"
+LABEL name=ubuntu_java \
+           version=v1-8.0 \
+           base="ubuntu:16.04" \
+           build_date="03-22-2018" \
+           java="1.8.0_162" \
+           wiremock="2.14.0" \
+           description="Docker to use with Ubuntu, JAVA and WIREMOCK "
 
+# Update and install needed applications
+COPY 80proxy /etc/apt/apt.conf.d/80proxy
+RUN apt-get update
+RUN apt-get install -y \
+            wget \
+            libfontconfig \
+            unzip \
+            zip
+            ksh \
+            curl \
+            git
+
+COPY wgetrc /etc/wgetrc
+
+#Env parameters
+
+### JAVA PART ###
+#TO UPDATE:please verify url link to JDK http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+##Download and install JAVA JDK8
+RUN mkdir /opt/jdk
+RUN wget -qq --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u162-b12/0da788060d494f509bf8624735fa2f1/jdk-8u162-linux-x64.tar.gz && tar -zxf jdk-8u162-linux-x64.tar.gz -C /opt/jdk && rm jdk-8u162-linux-x64.tar.gz && update-alternatives --install /usr/bin/javac javac /opt/jdk/jdk1.8.0_162/bin/javac 100 && java -version && chmod 755 -R /opt/jdk/jdk1.8.0_162/
+RUN java -version
+
+##Add user
+RUN useradd -u 29001 -g 100 srvpwiredev
+
+##Add app
+RUN mkdir -p -m 777 /app
+COPY wiremock-standalone-2.14.0.jar /app/wiremock-standalone-2.14.0.jar
+
+##Expose port
+EXPOSE 8080
+
+##Set workdir
+WORKDIR /App
+
+##Run app
+CDM java -jar /app/wiremock-standalone-2.14.0.jar
+----
 To build docker image and push it to repository execute following steps with specified version:
 
 ----
