@@ -254,8 +254,114 @@ def properties = [
           WIREMOCK_CREDENTIALS                           : 'vc2crptXXXXXXn',
           WIREMOCK_USERNAME                              : 'wiremock',
           WIREMOCK_ADDRESS                               : 'http://vc2crptXXXXXXn.xxx.com:8080',
-          WIREMOCK_IP_ADRESS                             : '10.196.67.XXX'
+          WIREMOCK_IP_ADRESS                             : '10.196.67.XXX',
+          WIREMOCK_CONTAINER_NAME                        : 'wiremock',
+          APPLICATION_DIRECTORY_WIREMOCK                 : 'repo', 
+
+          //GIT
+          GIT_CREDENTIALS                                : 'e47742cc-bb66-4321-2341-a2342er24f2',
+          GIT_BRANCH                                     : 'develop',
+          GIT_SSH                                        : 'ssh://git@stash.xxx.com/app/app.git'
+          GIT_HTTPS                                      : 'HTTPS://git@stash.xxx.com/app/app.git',
+        
+          STASH_CREDENTIALS                              : 'e47742cc-bb66-4321-2341-a2342er24f2',
+
+
+          //DOCKER
+          ARTIFACTORY_USER_CREDENTIALS                   : 'e47742cc-bb66-4321-2341-a2342er24f2',
+          SEETEST_DOCKER_IMAGE                           : 'docker.xxx.com/project/images/app:v1-8.3',
+
+          //SEETEST_DOCKER_IMAGE
+          SEETEST_APPLICATION_FOLDER                     : 'seetest_dir',
+          SEETEST_PROJECT_HOME                           : 'Automated Scripts',
+          SEETEST_GIT_SSH                                : 'ssh://git@stash.xxx.com/pr/seetest_automation_cucumber.git'
+          SEETEST_GIT_BRANCH                             : 'develop',
+          SEETEST_GRID_USER_CREDENTIALS                  : 'e47742cc-bb66-4321-2341-a2342er24f2',
+          SEETEST_CUCUMBER_TAG                           : '@Virtualization',
+          SEETEST_CLOUD_NAME                             : 'Core Group',
+          SEETEST_IOS_VERSION                            : '11',
+          SEETEST_IOS_APP_URL                            : '',
+          SEETEST_INSTALL_APP                            : 'No',
+          SEETEST_APP_ENVIRONMENT                        : 'SmokeTests',
+          SEETEST_DEVICE_QUERY                           : '',
 ]
+
+node(properties.JENKINS_LABELS) {
+    try {
+        prepareEnv(properties)
+        gitCheckout()
+        stageStartVirtualServer()
+        stageMapApiRequests()
+        stageInstallApplication()
+        stageUITests()
+     } catch(Exception ex) {
+        currentBuild.result = 'FAILURE'
+        error = 'Error' + ex
+     }
+}
+
+//====================================END OF PIPELINE==========================================
+
+private void prepareEnv(properties) {
+    cleanWorkspace()
+    overrideProperties(properties)
+    setWorkspace()
+}
+
+private void gitCheckout() {
+    dir(env.APPLICATION_FOLDER) {
+        checkout([$class: 'GitSCM', branches: [[name: env.GIT_BRANCH]], doGenerateSubmoduleConfiguration: false, extensions: [[$class: 'CloneOption', depth: 0, noTags: false, reference: '', shallow: false, timeout: 50]], gitTool: 'Default', submoduleCfg: [], userRemoteConfigs: [[credentialsId: env.GIT_CREDENTIALS, url: env.GIT_SSH]])
+     }
+}
+
+private void stageStartVirtualServer() {
+    def module = load "${env.SUBMODULES_DIR}/stageStartVirtualServer.groovy"
+    module()
+}
+
+private void stageMapApiRequests() {
+    def module = load "${env.SUBMODULES_DIR}/stageMapApiRequests.groovy"
+    module()
+}
+
+private void stageInstallApplication() {
+    def module = load "${env.SUBMODULES_DIR}/stageInstallApplication.groovy"
+    module()
+}
+
+private void stageMapApiRequests() {
+    def module = load "${env.SUBMODULES_DIR}/stageMapApiRequests.groovy"
+    module()
+}
+
+private void setWorkspace() {
+    String workspace = pwd()
+    env.APPLICATION_DIRECTORY = "/${env.APPLICATION_DIRECTORY}"
+    env.WORKSPACE_LOCAL - workspace + env.APPLICATION_DIRECTORY
+    env.SEETEST_PROJECT_HOME_ABSOLute_PATH = "${workspace}/${env.SEETEST_APPLICATION_FOLDER}/${env.SEETEST_PROJECT_HOME}"
+    env.SUBMODULES_DIR = env.WORKSPACE_LOCAL + "/pipelines/SmokeTests.submodules"
+    env.COMMONS_DIR    = env.WORKSPACE_LOCAL + "/pipelines/commons"
+}
+
+/*
+    function ovverrides env vales based on provided properties
+*/
+private void overrideProperties(properties) {
+    for (param in properties) { 
+        if (env.(param.key) == null) {
+           echo "Adding parameter '${param.key}' with default value: '$param.value}'"
+           env.(param.key) = param.value
+        } else {
+           echo "Parameter '${param.key}' has overriden value: '${env.(param.key)}'"
+        }
+     }
+
+     echo sh(script: "env | sort", returnStdout: true)
+}
+
+private void cleanWorkspace() {
+   sh 'rm-rf *'
+}
 ----
 *Configuration*
 
