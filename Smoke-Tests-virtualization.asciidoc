@@ -10,7 +10,7 @@ image:https://image.ibb.co/jD8Gux/process.jpg[process]
 == 2.1.1 Install docker service
 If docker is not actually installed on machine (this should be checked during C2C creation) then install docker, docker-compose, apache2-utils, openssl (You can use *script* to install docker & docker-compose OR refer to this *post* and add Alias for this machine <C2C_Alias_Name>):
 
-* run he script
+* run the script
 * sudo apt-get install -y apache2-utils
 
 == 2.1.2 Build docker image
@@ -241,7 +241,24 @@ Installation of application is actually executed in non-automated way using SeeT
 = 2.4 UI tests
 
 == 2.4.1 Run Jenkins job 
-*Configuration - Jenkinsfile*
+*Jenkinsfile:*
+----
+// Jenkins parameters are overriding below properties
+def properties = [
+          
+          JENKINS_LABELS                                 : 'PWI_LINUX_DEV',
+          APPLICATION_FOLDER                             : 'app_dir',
+          PROJECT_HOME                                   : 'app_home_folder',
+          
+          //WIREMOCK
+          WIREMOCK_CREDENTIALS                           : 'vc2crptXXXXXXn',
+          WIREMOCK_USERNAME                              : 'wiremock',
+          WIREMOCK_ADDRESS                               : 'http://vc2crptXXXXXXn.xxx.com:8080',
+          WIREMOCK_IP_ADRESS                             : '10.196.67.XXX'
+]
+----
+*Configuration*
+
 It is possible to configure Jenkins job in two ways. First one is to edit Jenkinsfile. All of the properties are in properties collection as below:
 ----
 def properties = [
