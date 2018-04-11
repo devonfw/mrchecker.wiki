@@ -156,7 +156,10 @@ ssh-keygen -t rsa
 ----
 
 Key should be created under /.ssh/id_rsa
-
+Appending the public keys to authorized_keys:
+----
+wiremock@vc2crptXXXXXXXn:~/ssh$ cat id_rsa.pub >> authorized_keys
+----
 == 2.2.5 Install SSH key in Jenkins
 To add ssh key to Jenkins go to credentials in location with your job.
 Choose Folder within credentials.
@@ -209,7 +212,9 @@ git fetch ... ;git reset ... ;git clean ... - pull from GIT branch. Git pull or 
 stage("ssh-agent"){
            sshagent (credentials: [env.WIREMOCK_CREDENTIALS]) {
                withCredentials([usernamePassword(credentialsId: end.STASH_CREDENTIALS, passwordVariable: 'PASS', usernameVariable: 'USER')]) {
-                   sh 'ssh -T -o StrictHostKeyChecking=no -l ${env.WIREMOCK_USERNAME} ${env.WIREMOCK_IP_ADRESS} "cd ~/${env.APPLICATION_DIRECTORY_WIREMOCK} ;git clone --depth=1 --branch=develop https://&USER:$PASS@${env.GIT_WITHOUT_HTTPS}"';
+                   sh """
+                         ssh -T -o StrictHostKeyChecking=no -l ${env.WIREMOCK_USERNAME} ${env.WIREMOCK_IP_ADRESS} "cd ~/${env.APPLICATION_DIRECTORY_WIREMOCK} ;git clone --depth=1 --branch=develop https://&USER:$PASS@${env.GIT_WITHOUT_HTTPS}"';
+                   """
     }
 }
 ----
