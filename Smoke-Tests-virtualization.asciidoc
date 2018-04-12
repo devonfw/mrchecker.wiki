@@ -367,19 +367,105 @@ private void overrideProperties(properties) {
 private void cleanWorkspace() {
    sh 'rm-rf *'
 }
+----
 stageStartVirtualServer.groovy:
 
 ----
+def call () {
+    stage("Check virtual server") {
+        def statusCode
+
+        try {
+            def response = httpRequest "${env.WIREMOCK_ADDRESS}/__admin/"
+            statusCode = response.status
+        } catch(Exception ex) {
+            currentBuild.result = 'FAILURE'
+            error 'WireMock server os unreachable.'
+        }
+
+        if(statusCode !=200) {
+            currentBuild.result = 'FAILURE'
+            error 'WireMock server is unreachable. Return code: ${statusCode}'
+        }
+    }
+}
 ----
 
 stageMapApiRequests.groovy:
 
 ----
+def call() {
+    stage("Map API requests with virtual assets") {
+        checkoutRepository()
+        restartWiremock()
+        checkWiremockStatus()
+     }
+}
+
+private checkoutRepository() {
+    extractHTTPSUrl()
+    sshagent (credentials: [env.WIREMOCK_CREDENTIALS]) {
+        withCredentials([usernamePassword(credentialsId: env.STASH_CREDENTIALS, passwordVariable: 'PASS', usernameVariable: 'USER')]) {
+            sh """
+                ssh -T -o StrictHostKeyChecking=no -l ${env.WIREMOCK_USERNAME} ${env.WIREMOCK_IP_ADDRESS} "cd~/${env.APPLICATION_DIRECTORY_WIREMOCK}/${env.PROJECT_HOME}; git fetch https://$USER:$PASS@${env.GIT_WITHOUT_HTTPS} ${env.GIT_BRANCH}; git reset --hard FETCH_HEAD; git clean -df"
+             """
+         }
+     }
+}
+
+private restartWiremock() {
+    sshagent (credentials: [env.WIREMOCK_CREDENTIALS]) {
+            sh """
+                ssh -T -o StrictHostKeyChecking=no -l ${env.WIREMOCK_USERNAME} ${env.WIREMOCK_IP_ADDRESS} "docker container restart ${env.WIREMOCK_CONTAINER_NAME}"
+             """
+     }
+}
+
+private checkWiremockStatus() {
+    int wiremockStatusCheckCounter =6
+    int sleepTimeInSeconds = 10
+    def wiremockStatus
+ 
+    for (i = 0; i < wiremockStatusCheckCounter; i++) {
+         try {
+             wiremockStatus = getHttpRequestStatus()
+             echo "WireMock server status code: ${wiremockStatus}"
+         } catch(Exceprion ex) {
+             echo "Exception when checking connection to WireMock"
+         }
+         if(wiremockStatus == 200) break
+         else sh "sleep $(sleepTimeInSeconds}"
+      }
+
+      if(wiremockStatus != 200) {
+          currentBuild.result = 'FAILURE'
+          error 'WireMock server is unreachable. Return code: ${wiremockStatus}'
+      }
+}
+
+private def getHttpRequestStatus() {
+    def response = httpRequest "${env.WIREMOCK_ADDRESS}/__admin"
+    return response.status
+
+private extractHTTPSUrl() {
+    env.GIT_WITHOUT_HTTPS = env.GIT_HTTPS.replace("https://", "")
+}
+
+return this
 ----
 
 stageInstallApplication.groovy:
 
 ----
+def call() {
+    stage('Install application with smoke tests environment') {
+        dir(env.SEETEST_APPLICATION_FOLDER) {
+            checkout([$class: 'GitSCM', branches: [[name: env.SEETEST_GIT_BRANCH]], doGenerateSubmoduleConfigurations: false, extensions: [], gitTool: 'default', submoduleCfg: [], userRemoteConfigs: [[credentialsId: env.GIT_CREDENTIALS, url: env.SEETEST_GIT_SSH]])
+        }
+     }
+} 
+
+return this
 ----
 
 stageUITests.groovy:
