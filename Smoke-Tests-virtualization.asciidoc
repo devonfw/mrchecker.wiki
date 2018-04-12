@@ -471,6 +471,38 @@ return this
 stageUITests.groovy:
 
 ----
+def call() {
+    stage('UI tests') {
+        def utils = load "${env.SUBMODULES_DIR}/utils.groovy"
+
+        try {
+            utils.generateUserIDVariable(); //Generate USER_ID and USER_GROUP
+            docker.image(env.SEETEST_DOCKER_IMAGE).inside("-u ${env.USER_ID}:${env.USER_GROUP}") {
+                withCredentials([[$class: 'UsernamePasswordMultiBinding', credentialsId: "${env.ARTIFACTORY_USER_CREDENTIALS}", passwordVariable: 'ARTIFACTORY_PASSWORD', usernameVariable: 'ARTIFACTORY_USERNAME]]) {
+                    executeTests()
+                    compressArtifacts()
+                    publishJUnitTestResultReport()
+                    archiveArtifacts()
+                    publishHTMLReports()
+                    publishCucumberReports()
+                 }
+             }
+        } catch (Exception exc) {
+            throw exc
+        }
+   }
+}
+
+private executeTests() {
+    withCredentials([usernamePassword(credentialsId: env.SEETEST_GRID_USER_CREDENTIALS, passwordVariable: 'GRID_USER_PASSWORD', usernameVariable: 'GRID_USER_NAME')]) {
+            sh """
+                cd ${env.SEETEST_PROJECT_HOME_ABSOLUTE_PATH}
+                mvn clean test -B -Ddriver="grid" -Dtags="${env.SEETEST_CUCUMBER_TAG}" -DcloudName="${env.SEETEST_CLOUD_NAME}" -DdeviceQuery="${env.SEETEST_DEVICE_QUERY} -DgridUser="${GRID_USER_NAME}" -DgridPassword="${GRID_USER_PASSWORD}" -Dinstall="${env.SEETEST_INSTALL_APP}" -DiosUrl="${env.SEETEST_IOS_APP_URL}" -DdeviceType="iPhone" -DiosVersion="$env.SEETEST_IOS_VERSION}" -DparallelMode="allonall" -Denv="${env.SEETEST_APP_ENVIRONMENT}" site
+             """
+     }
+}
+
+
 ----
 
 *Configuration*
