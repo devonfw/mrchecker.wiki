@@ -334,8 +334,8 @@ private void stageInstallApplication() {
     module()
 }
 
-private void stageMapApiRequests() {
-    def module = load "${env.SUBMODULES_DIR}/stageMapApiRequests.groovy"
+private void stageUITests() {
+    def module = load "${env.SUBMODULES_DIR}/stageUITests.groovy"
     module()
 }
 
@@ -367,6 +367,26 @@ private void overrideProperties(properties) {
 private void cleanWorkspace() {
    sh 'rm-rf *'
 }
+stageStartVirtualServer.groovy:
+
+----
+----
+
+stageMapApiRequests.groovy:
+
+----
+----
+
+stageInstallApplication.groovy:
+
+----
+----
+
+stageUITests.groovy:
+
+----
+----
+
 ----
 *Configuration*
 
