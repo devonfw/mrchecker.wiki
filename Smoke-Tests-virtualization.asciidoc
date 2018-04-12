@@ -473,7 +473,6 @@ stageUITests.groovy:
 ----
 ----
 
-----
 *Configuration*
 
 It is possible to configure Jenkins job in two ways. First one is to edit Jenkinsfile. All of the properties are in properties collection as below:
