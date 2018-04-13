@@ -502,7 +502,53 @@ private executeTests() {
      }
 }
 
+private compressartifacts() {
+    echo "Compressing artifacts from /target/site"
+    sh """
+        zip -r allure_report.zip **/${env.SEETEST_PROJECT_homE}/target/site
+    """
 
+private publishJUnitTestResultReport() {
+    echo "Publishing JUnit reports from ${env.SEETEST_APPLICATION_FOLDER}/${env.SEETEST_PROJECT_HOME}/target/surefire-reports/junitreporters/*.xml"
+
+    try {
+        junit "${env.SEETEST_APPLICATION_FOLDER}/${env.SEETEST_PROJECT_HOME}/target/surefire-reports/junitreporters/*.xml"
+    } catch(e) {
+        echo("No JUnit report found")
+    }
+}
+
+private archiveArtifacts() {
+    echo "Archiving artifacts"
+
+    try {
+        archiveArtifacts allowEmptyArchive: true, artifacts: "**/allure_report.zip"
+    } catch(e) {
+        echo("No artifacts found")
+    }
+}
+
+private publishHTMLReports() {
+    echo "Publishing HTML reports from ${env.SEETEST_APPLICATION_FOLDER}/${env.SEETEST_PROJECT_HOME}/target/site/allure-maven-plugin"
+
+    try {
+        publishHTML([allowMissing: false, alwaysLinkToLastBuild: true, keepAll: true, reportDir: "${env.SEETEST_APPLICATION_FOLDER/${env.SEETEST_PROJECT_HOME}/target/site/allure-maven-plugin", reportFiles: 'index.html', reportName: 'Allure report', reportTitles: 'Allure report'])
+    } catch(e) {
+        echo("No artifacts found")
+    }
+}
+
+private publishCucumberREPORTS() {
+    echo "Publishing Cucumber reports from ${env.SEETEST_APPLICATION_FOLDER}/${env.SEETEST_PROJECT_HOME}/target/cucumber-parallel/*.json"
+
+    try {
+        step([$class: 'CucumberReportPublisher', fileExcludePattern '', fileIncludePattern: "#{env.SEETEST_APPLICATION_FOLDER}/${env.SEETEST_PROJECT_HOME}/target/cucumber-parallel/*.json", ignoreFailedTests: false, jenkinsBasePath: '', jsonReportDirectory: '', missingFails: false, parallelTesting: false, pendingFails: false, skippedFails: false, undefinedFails: false])
+    } catch(e) {
+        echo("No Cucumber report found")
+    }
+}
+
+return this
 ----
 
 *Configuration*
