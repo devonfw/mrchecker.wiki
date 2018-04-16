@@ -15,4 +15,4 @@ image::images/database/JPA-structure-schema.PNG["What is Mr. Checker Database Te
 
 == ORM representation applied in Framework
 
-image::images/database/Structure-of-ORM.PNG["What is Mr. Checker Database Test Module", width="120", link="images/database/Structure-of-ORM.PNG"]
+image::images/database/Structure-of-ORM.PNG["What is Mr. Checker Database Test Module", width="450", link="images/database/Structure-of-ORM.PNG"]
