@@ -9,4 +9,4 @@ toc::[]
 
 Database module is based on Object-Relational Mapping programming technique. All functionalities are build using Java Persistence API but examples use Hibernate as a main provider.
 
-image::images/database/JPA-structure-schema.PNG["What is Mr. Checker Database Test Module", width="250", link="images/database/JPA-structure-schema.PNG"]
+image::images/database/JPA-structure-schema.PNG["What is Mr. Checker Database Test Module", width="150", link="images/database/JPA-structure-schema.PNG"]
