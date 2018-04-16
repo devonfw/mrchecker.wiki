@@ -8,3 +8,5 @@ toc::[]
 == What is Mr. Checker Database Test Module
 
 Database module is based on Object-Relational Mapping programming technique. All functionalities are build using Java Persistence API but examples use Hibernate as a main provider.
+
+image::images/database/JPA-structure-schema.PNG["What is Mr. Checker Database Test Module", width="450", link="images/database/JPA-structure-schema.PNG"]
