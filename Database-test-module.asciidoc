@@ -11,4 +11,8 @@ Database module is based on Object-Relational Mapping programming technique. All
 
 == JPA structure schema
 
-image::images/database/JPA-structure-schema.PNG["What is Mr. Checker Database Test Module", width="120", possition="center", link="images/database/JPA-structure-schema.PNG"]
+image::images/database/JPA-structure-schema.PNG["What is Mr. Checker Database Test Module", width="120", link="images/database/JPA-structure-schema.PNG"]
+
+== ORM representation applied in Framework
+
+image::images/database/Structure-of-ORM.PNG["What is Mr. Checker Database Test Module", width="120", link="images/database/Structure-of-ORM.PNG"]
