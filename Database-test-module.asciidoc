@@ -1,0 +1,10 @@
+:toc: macro
+toc::[]
+:idprefix:
+:idseparator: -
+
+= Database Test Module
+
+== What is Mr. Checker Database Test Module
+
+Database module is based on Object-Relational Mapping programming technique. All functionalities are build using Java Persistence API but examples use Hibernate as a main provider.
