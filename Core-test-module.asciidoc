@@ -17,6 +17,7 @@ image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide13
 * https://github.com/devonfw/devonfw-testing/wiki/Cucumber[BDD - Gherkin - Cucumber approach]
 * https://github.com/devonfw/devonfw-testing/wiki/Run-on-independent-Operation-Systems[Run on independent Operating Systems]
 * https://github.com/devonfw/devonfw-testing/wiki/Different-environments[Externalize test environment (DEV, QA, SIT, PROD)]
+* https://github.com/devonfw/devonfw-testing/wiki/Different-environments#encrypting-sensitive-data[Encrypting sensitive data]
 
 == How to start?
 Read: https://github.com/devonfw/devonfw-testing/wiki/framework-test-class[Framework Test Class]
