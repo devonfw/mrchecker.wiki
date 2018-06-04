@@ -30,10 +30,10 @@ image::images/install/427137171-Java.png["Environment Variables", width="450", l
 ----
 > java --version
 ----
-. Download package https://github.com/devonfw/devonfw-testing/releases/download/2.4.0/Allure_Test_Framework.7z[Ready to use AllureTestEnvironment]
-. To folder C:\ unzip with http://www.7-zip.org/download.html[7z] downloaded Allure Test Framework
+. Download package https://github.com/devonfw/devonfw-testing/releases/download/2.5.0/MrChecker_Test_Framework.7z[Ready to use MrChecker_Test_Environment]
+. To folder C:\ unzip with http://www.7-zip.org/download.html[7z] downloaded MrChecker Test Framework
 +
-*Note:* Please double check, place where you have unzipped Allure_Test_Framework
+*Note:* Please double check, place where you have unzipped MrChecker_Test_Framework
 +
 image::images/install/Installation_folder_AllureTestFramework.PNG["Installation folder", width="450", link="images/install/Installation_folder_AllureTestFramework.PNG"]
 . In unzipped folder (C:\Allure_Test_Framework\) run _start-eclipse.bat_
