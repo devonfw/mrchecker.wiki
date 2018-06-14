@@ -126,35 +126,6 @@ Link to full file structure: https://github.com/devonfw/devonfw-testing/blob/dev
 
 ----
 
-
-=== Plug in virtual asset
-
-.REST_FarenheitToCelsiusMethod_Test.java
-[source,java]
-----   
-    public void activateVirtualAsset() {
-        /*
-         * ----------
-         * Mock response. Map request with virtual asset from file
-         * -----------
-         */
-        BFLogger.logInfo("#1 Create Stub content message");
-        BFLogger.logInfo("#2 Add resource to virtual server");
-        String restResourceUrl = "/some/thing";
-        String restResponseBody = "{ \"FahrenheitToCelsiusResponse\":{\"FahrenheitToCelsiusResult\":37.7777777777778}}"; 
-        
-        new StubREST_Builder //For active virtual server ...
-                .StubBuilder(restResourceUrl) //Activate mapping, for this Url AND 
-                .setResponse(restResponseBody) //Send this response  AND
-                .setStatusCode(200) // With status code 200 FINALLY 
-                .build(); //Set and save mapping. 
-        
-    }
-
-----
-
-
-
 Link to full file structure: 
 https://github.com/devonfw/devonfw-testing/blob/develop/mrchecker-framework-modules/mrchecker-webapi-module/src/main/java/com/capgemini/mrchecker/webapi/endpoint/stubs/StubREST_Builder.java[StubREST_Builder.java]
 
