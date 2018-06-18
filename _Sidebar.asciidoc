@@ -24,3 +24,4 @@
 ** link:Docker-commands[Docker]
 ** link:How-to-build-this-DevOps-module[Building basic CI & CD procedure]
 ** link:Building-jobs-&-running-builds[Building jobs & running builds]
+** link:Pipeline-structure[Pipeline structure]
