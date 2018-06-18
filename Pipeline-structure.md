@@ -28,6 +28,7 @@ First thing to do in this stage is overwriting of properties loaded from Jenkins
 * BUILD_URL_UPSTREAM
 * GIT_CREDENTIALS
 * JENKINS_CREDENTIALS
+
 Last function in stage – “setWorkspace” Creates an environment variable with path to local workspace. This is required because when using pipeline plugin. Jenkins does not create the WORKSPACE env variables.
 
 ### Stage “Git pull”
