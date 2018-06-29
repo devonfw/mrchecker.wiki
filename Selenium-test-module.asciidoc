@@ -22,7 +22,7 @@ image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14
 ** How to create selector variable - 'private static final By ButtonOkSelector = By.Css(...)'
 ** How to prepare everlasting selector - https://github.com/devonfw/devonfw-testing/wiki/documentation/cssSelector.docx[documentation]
 ** Method/action naming convention - https://github.com/devonfw/devonfw-testing/wiki/Method-naming-convention[documentation]
-** Why we should use findDynamicElement() and findElementQuietly() instead of classic Selenium findElement
+** Why we should use findElementDynamic() and findElementQuietly() instead of classic Selenium findElement
 ** List of well-rounded groups of user friendly actions (ElementButton, ElementCheckbox, ElementInput, etc.)
 ** Verification points of well-defined Page classes and Test classes - https://github.com/devonfw/devonfw-testing/blob/master/allure-app-under-test/CONTRIBUTING.md[documentation]
 * https://github.com/devonfw/devonfw-testing/wiki/Run-on-different-browsers[Run on different browsers: Chrome, Firefox, IE, Safari, Edge]
