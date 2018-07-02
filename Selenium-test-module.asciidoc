@@ -5,9 +5,9 @@ toc::[]
 
 = Selenium Test Module
 
-== What is Allure E2E Selenium Test Module
+== What is Mr Checker E2E Selenium Test Module
 
-image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14.PNG["What is Allure E2E Selenium Test Module", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14.PNG"]
+image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14.PNG["What is Mr Checker E2E Selenium Test Module", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14.PNG"]
 
 == Selenium Structure
 * https://github.com/devonfw/devonfw-testing/wiki/what-is-selenium[What is Selenium]
