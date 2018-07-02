@@ -1,4 +1,4 @@
-=== link:Home[What is E2E Allure Test Framework?]
+=== link:Home[What is E2E Mr Checker Test Framework?]
 
 === link:How-to-install[How to install?]
 * link:How-to-install#ready-to-use-test-environment[Easy out of the box install]
