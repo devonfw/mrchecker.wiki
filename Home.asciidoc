@@ -29,7 +29,7 @@ All slides: https://github.com/devonfw/devonfw-testing/wiki/documentation/E2E_Te
 
 == Wiki Structure:
 
-* https://github.com/devonfw/devonfw-testing/wiki/How-to-install[How to install _Allure Test Framework_]
+* https://github.com/devonfw/devonfw-testing/wiki/How-to-install[How to install Mr Checker Test Framework_]
 * Mr Checker Test Framework modules:
 ** https://github.com/devonfw/devonfw-testing/wiki/Core-test-module[Core test module]
 ** https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module[Selenium test module]
