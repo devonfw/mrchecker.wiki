@@ -4,7 +4,7 @@
 * link:How-to-install#ready-to-use-test-environment[Easy out of the box install]
 * link:How-to-install#manual-step-by-step-install[Manual step by step install]
 
-=== Allure Test Framework modules:   
+=== Mr Checker Test Framework modules:   
 * link:Core-test-module[Core test module]
 ** link:Core-test-module#features[Core test module functions]
 ** link:framework-test-class[Building basic test]
