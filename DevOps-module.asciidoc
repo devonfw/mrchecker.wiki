@@ -15,7 +15,7 @@ DevOps consists of a mix of three key components in a technical project:
 
 * Tools
 
-In *E2E Allure Test Framework* we would like to address majority of these components.
+In *E2E Mr Checker Test Framework* we would like to address majority of these components.
 
 == QA Team Goal
 
@@ -26,7 +26,7 @@ As a result, we must *test our developed test case* just as it was done during s
 
 == Well rounded test case production process
 
-* How we define top notch test cases develop process in *E2E Allure Test Framework*
+* How we define top notch test cases develop process in *E2E Mr Checker Test Framework*
 
 image::images/devops/TC_develop_process.png[TC Development Process, width="450", link="image/devops/TC_develop_process.png"]
 
