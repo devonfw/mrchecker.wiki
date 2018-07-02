@@ -47,7 +47,7 @@ Pros and cons of both solutions:
 
 image::images/seleniumgrid/Slide6.PNG["Pros and Cons", width="450", link="images/seleniumgrid/Slide6.PNG"]
 
-== How to use it with *E2E Allure Test Frameworks*
+== How to use it with *E2E Mr Checker Test Frameworks*
 
 Run this command either in Eclipse or in Jenkins:
 
