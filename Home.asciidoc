@@ -9,7 +9,7 @@ toc::[]
 
 In case of any questions, please send mail to: DL PL E2E Test Framework <e2etestframework.pl@capgemini.com>
 
-== What is E2E Allure Test Framework
+== What is E2E Mr Checker Test Framework
 
 End to end automation test framework written in Java.
 
@@ -30,7 +30,7 @@ All slides: https://github.com/devonfw/devonfw-testing/wiki/documentation/E2E_Te
 == Wiki Structure:
 
 * https://github.com/devonfw/devonfw-testing/wiki/How-to-install[How to install _Allure Test Framework_]
-* Allure Test Framework modules:
+* Mr Checker Test Framework modules:
 ** https://github.com/devonfw/devonfw-testing/wiki/Core-test-module[Core test module]
 ** https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module[Selenium test module]
 ** https://github.com/devonfw/devonfw-testing/wiki/WebAPI-test-module[WebAPI test module]
