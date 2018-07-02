@@ -17,7 +17,7 @@ More information on the methods and annotations used in this image can be found 
 
 The actual tests that will be executed are loacted in so called _Test Classes_. Starting a new project, a new package should be created.
 
-*Source folder*: allure-app-under-test/src/test/java
+*Source folder*: mrchecker-app-under-test/src/test/java
 
 *Name*: com.example.selenium.tests.tests.YOUR_PROJECT
 
