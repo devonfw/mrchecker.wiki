@@ -30,7 +30,7 @@ image::images/install/427137171-Java.png["Environment Variables", width="450", l
 ----
 > java -version
 ----
-. Download package https://github.com/devonfw/devonfw-testing/releases/download/2.5.0/MrChecker_Test_Framework.7z[Ready to use MrChecker_Test_Environment]
+. Download package https://github.com/devonfw/devonfw-testing/releases/download/2.5.1/MrChecker_Test_Framework.7z[Ready to use MrChecker_Test_Environment]
 . To folder C:\ unzip with http://www.7-zip.org/download.html[7z] downloaded MrChecker Test Framework
 +
 *Note:* Please double check, place where you have unzipped MrChecker_Test_Framework
