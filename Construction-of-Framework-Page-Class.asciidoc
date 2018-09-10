@@ -87,7 +87,7 @@ As soon as you created the selector above, you can make use of it to initialize 
 WebElement someWebElement = getDriver().findDynamicElement(someWebElementSelector);
 ----
 
-*Note*: The examples displayed in the _cssSelector.docx_ file use the Selenium method _driver.findElement()_ to find elements. However, using this framework we recommend using _findDynamicElement()_ or _findElementQuietly()_. _findDynamicElement()_ allows waiting for dynamic elements, for example buttons that pop up.
+*Note*: The examples displayed in the _cssSelector.docx_ file use the Selenium method _driver.findElement()_ to find elements. However, using this framework we recommend using _findDynamicElement()_ or _findQuietlyElement()_. _findDynamicElement()_ allows waiting for dynamic elements, for example buttons that pop up.
 
 
 == Creating a page method
