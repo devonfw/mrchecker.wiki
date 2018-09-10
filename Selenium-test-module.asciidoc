@@ -11,8 +11,8 @@ image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14
 
 == Selenium Structure
 * https://github.com/devonfw/devonfw-testing/wiki/what-is-selenium[What is Selenium]
-* https://github.com/devonfw/devonfw-testing/wiki/What-it's-WebDriver[What is WebDriver]
-* https://github.com/devonfw/devonfw-testing/wiki/What-it's-Page-Object-Model[What is Page Object Model/Pattern]
+* https://github.com/devonfw/devonfw-testing/wiki/What-is-WebDriver[What is WebDriver]
+* https://github.com/devonfw/devonfw-testing/wiki/What-is-Page-Object-Model[What is Page Object Model/Pattern]
 * https://github.com/devonfw/devonfw-testing/wiki/List-of-WebElements[List of web elements (Button, Dropdown, Checkbox, Alert Popup, etc.)]
 
 == Framework Features
