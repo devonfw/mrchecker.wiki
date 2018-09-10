@@ -24,7 +24,7 @@ image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14
 ** Method/action naming convention - https://github.com/devonfw/devonfw-testing/wiki/Method-naming-convention[documentation]
 ** Why we should use findElementDynamic() and findElementQuietly() instead of classic Selenium findElement
 ** List of well-rounded groups of user friendly actions (ElementButton, ElementCheckbox, ElementInput, etc.)
-** Verification points of well-defined Page classes and Test classes - https://github.com/devonfw/devonfw-testing/blob/master/allure-app-under-test/CONTRIBUTING.md[documentation]
+** Verification points of well-defined Page classes and Test classes - https://github.com/devonfw/devonfw-testing/blob/master/mrchecker-app-under-test/CONTRIBUTING.md[documentation]
 * https://github.com/devonfw/devonfw-testing/wiki/Run-on-different-browsers[Run on different browsers: Chrome, Firefox, IE, Safari, Edge]
 * https://github.com/devonfw/devonfw-testing/wiki/Run-with-full-range-of-resolution[Run with full range of resolution (mobile and desktop): Testing Response Design Webpage]
 
