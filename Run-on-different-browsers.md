@@ -13,6 +13,7 @@ As an argument (in 'Arguments' tab) it is necessary to enter *-Dbrowser=* with b
 * ie
 * phantomjs
 * chrome
+* chromeheadless
 
 For example:
 *-Dbrowser=ie*
