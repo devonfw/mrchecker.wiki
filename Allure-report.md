@@ -55,11 +55,20 @@ Console output:
 
 Allure is a tool designed for test reports. 
 
+
 ### Generate report - command line
 
-> mvn test site -Dtest=TS_Tag1
+You can generate a report using one of the following command:
 
-Report is created here *allure-app-under-test\target\site\allure-report\index.html*
+> mvn test allure:serve -Dtest=TS_Tag1
+
+Report will be generated into temp folder. Web server with results will start. You can additionally configure the server timeout. The default value is "3600" (one hour).
+
+System property allure.serve.timeout.
+
+> mvn test allure:report -Dtest=TS_Tag1
+
+Report will be generated tо directory: target/site/allure-maven/index.html
 
 **NOTE:** Please open *index.html* file under Firefox. Chrome has some limitation to present dynamic content
 
