@@ -26,6 +26,7 @@ image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide14
 ** List of well-rounded groups of user friendly actions (ElementButton, ElementCheckbox, ElementInput, etc.)
 ** Verification points of well-defined Page classes and Test classes - https://github.com/devonfw/devonfw-testing/blob/master/mrchecker-app-under-test/CONTRIBUTING.md[documentation]
 * https://github.com/devonfw/devonfw-testing/wiki/Run-on-different-browsers[Run on different browsers: Chrome, Firefox, IE, Safari, Edge]
+* https://github.com/devonfw/devonfw-testing/wiki/Run-with-different-browser-options[Run wint different browser options]
 * https://github.com/devonfw/devonfw-testing/wiki/Run-with-full-range-of-resolution[Run with full range of resolution (mobile and desktop): Testing Response Design Webpage]
 
 == How to start?
