@@ -1,0 +1,15 @@
+To run browser with specific options during runtime, please use 
+
+_-DbrowserOptions="< options >"_
+
+examples: 
+
+* One parameter  _-DbrowserOptions="headless"_
+
+* Many parameters _-DbrowserOptions="headless;param1=value1;testEquals=FirstEquals=SecondEquals;--testMe"_
+
+List options/capabilites supported by :
+
+* https://github.com/SeleniumHQ/selenium/wiki/DesiredCapabilities[Selenium Grid]
+
+* http://chromedriver.chromium.org/capabilities[Chrome Driver]
