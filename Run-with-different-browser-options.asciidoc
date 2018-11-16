@@ -2,6 +2,10 @@ To run browser with specific options during runtime, please use
 
 _-DbrowserOptions="< options >"_
 
+_> mvn test -DbrowserOptions="param1"_
+
+_> mvn test -DbrowserOptions="param1=value1"_
+
 examples: 
 
 * One parameter  _-DbrowserOptions="headless"_
