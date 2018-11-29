@@ -9,6 +9,7 @@ _> mvn test -DbrowserOptions="param1=value1"_
 examples: 
 
 * One parameter  _-DbrowserOptions="headless"_
+* One parameter  _-DbrowserOptions="--incognito"_;
 
 * Many parameters _-DbrowserOptions="headless;param1=value1;testEquals=FirstEquals=SecondEquals;--testMe"_
 
