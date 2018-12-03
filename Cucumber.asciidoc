@@ -79,8 +79,8 @@ Cucumber and Selenium are both open source tools with a large community,
 online resources and mailing lists.
 
 
-How to run cucumber tests
--------------------------
+How to run cucumber tests in Mr.Checker
+---------------------------------------
 
 Command line/ Jenkins
 ~~~~~~~~~~~~~~~~~~~~~
