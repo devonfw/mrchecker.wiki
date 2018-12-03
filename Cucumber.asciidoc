@@ -28,25 +28,6 @@ Cucumber supports testers when designing test cases. To automate these
 test cases several languages can be used. Cucumber also works well with
 Browser Automation tools such as Selenium Webdriver.
 
-
-*How to run cucumner tests*
-
-**Command line/ Jenkins**
-
-* Run cucumber tests and generate Allure report. Please use this for Jenkins execution. Report is saved under ./target/site. 
-> mvn clean -P parallelPlugin test site
-
-* Run cucumber tests, generate Allure report and start standalone report server
-> mvn clean -P parallelPlugin test site allure:serve
-
-
-* Run and generate report 
-> mvn clean -P parallelPlugin test site allure:serve
-
-
-**Eclipse IDE**
-
-
 *Selenium*
 
 Selenium automates browsers and is used for automating web applications
@@ -96,6 +77,31 @@ investment from their test automation.
 
 Cucumber and Selenium are both open source tools with a large community,
 online resources and mailing lists.
+
+
+How to run cucumber tests
+-------------------------
+
+Command line/ Jenkins
+~~~~~~~~~~~~~~~~~~~~~
+
+* Run cucumber tests and generate Allure report. Please use this for Jenkins execution. Report is saved under ./target/site. 
+
+> mvn clean -P parallelPlugin test site
+
+* Run cucumber tests, generate Allure report and start standalone report server
+
+> mvn clean -P parallelPlugin test site allure:serve
+
+
+* Run and generate report 
+
+> mvn clean -P parallelPlugin test site allure:serve
+
+
+Eclipse IDE
+~~~~~~~~~~~
+
 
 Tooling
 -------
