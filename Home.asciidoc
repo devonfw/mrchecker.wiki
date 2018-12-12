@@ -20,7 +20,7 @@ image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4.
 
 image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG["E2E Test Framework  modules", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG"]
 
-== Where Mr Checker finds it place 
+== Where Mr Checker finds its place 
 
 image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png["Test pyramis", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png"]
 
