@@ -34,6 +34,8 @@ Therefore for:
 
 * REST/SOAP we have RestAssure, 
 
+* Service Virtualization we have Wiremock,
+
 * Database we have JDBC drivers for SQL,
 
 * security we have RestAssure + RestAssure Security lib,
