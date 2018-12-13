@@ -89,12 +89,11 @@ Command line/ Jenkins
 
 > mvn clean -P cucumber test site
 
-* Run cucumber tests, generate Allure report and start standalone report server
-
-> mvn clean -P cucumber test site allure:serve
-
-
 * Run and generate report 
+
+> mvn clean -P cucumber test site allure:report
+
+* Run cucumber tests, generate Allure report and start standalone report server
 
 > mvn clean -P cucumber test site allure:serve
 
