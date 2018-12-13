@@ -87,16 +87,16 @@ Command line/ Jenkins
 
 * Run cucumber tests and generate Allure report. Please use this for Jenkins execution. Report is saved under ./target/site. 
 
-> mvn clean -P parallelPlugin test site
+> mvn clean -P cucumber test site
 
 * Run cucumber tests, generate Allure report and start standalone report server
 
-> mvn clean -P parallelPlugin test site allure:serve
+> mvn clean -P cucumber test site allure:serve
 
 
 * Run and generate report 
 
-> mvn clean -P parallelPlugin test site allure:serve
+> mvn clean -P cucumber test site allure:serve
 
 
 Eclipse IDE
