@@ -101,6 +101,9 @@ Command line/ Jenkins
 Eclipse IDE
 ~~~~~~~~~~~
 
+image:images/cucumber/Cucumber_Eclipse_run.png["Run Cucumber with Eclpise",width="450", link="images/cucumber/Cucumber_Eclipse_run.png"]
+
+
 
 Tooling
 -------
