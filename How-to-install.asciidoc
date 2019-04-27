@@ -12,24 +12,6 @@ toc::[]
 
 === Easy out of the box install
 
-. Java 1.8 JDK 64bit
-+
-** Download and install http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[Java download link]
-+
-image::images/install/3137412086-JAva_install.png["Java download", width="450", link="images/install/3137412086-JAva_install.png"]
-+
-** Windlows Local Environment https://www.java.com/en/download/help/path.xml[how to set]:
-*** *Variable name*: JAVA_HOME | *Variable value*: c:\Where_You've_Installed_Java
-*** *Variable name*: PATH | *Variable value*: %JAVA_HOME%/bin;%JAVA_HOME%\lib
-+
-image::images/install/427137171-Java.png["Environment Variables", width="450", link="images/install/427137171-Java.png"]
-+
-** Verify in command line:
-+
-[source, bash]
-----
-> java -version
-----
 . Download package https://capgemini.sharepoint.com/sites/E2ETesting-SummitDevonfwProductionLine/Shared%20Documents/General/MrChecker_Test_Framework_2_6_0.7z[Ready to use MrChecker_Test_Environment]
 . To folder C:\ unzip with http://www.7-zip.org/download.html[7z] downloaded MrChecker Test Framework
 +
