@@ -37,5 +37,5 @@ It’s also possible to work with and deploy to local maven repository instead o
 * mvn -P release clean verify install deploy -DskipTests=true – deploys to Nexus
 * mvn -s /d/eclipse/Allure_Test_Framework/m2/settings.xml clean install deploy -DskipTests=true – deploys to local maven repository
 
-Troubleshooting:
+### Troubleshooting
 * If unable to download SNAPSHOT from the server, Nexus repository an settings.xml should be added to local maven.
