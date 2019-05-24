@@ -29,11 +29,11 @@ As the logger is a dependency used in all submodules it is declared in the paren
    * increase a version of a submodule e.g. 2.4.1.1 -> 2.4.1.2-SNAPSHOT
    * build and push the code to Nexus
 
-Maven build and deploy commands can be found in “maven_build_cmd.txt” files located in submodule directories.
+Maven build and deploy commands can be found in “_maven_build_cmd.txt_” files located in submodule directories.
 
 ## Deployment to Nexus vs. deployment to local maven repository
 It’s also possible to work with and deploy to local maven repository instead od using Nexus. 
-“maven_build_cmd.txt” file contains commands for code deployment:
+“_maven_build_cmd.txt_” file contains commands for code deployment:
 * mvn -P release clean verify install deploy -DskipTests=true – deploys to Nexus
 * mvn -s /d/eclipse/Allure_Test_Framework/m2/settings.xml clean install deploy -DskipTests=true – deploys to local maven repository
 
