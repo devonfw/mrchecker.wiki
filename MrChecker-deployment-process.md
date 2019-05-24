@@ -1,6 +1,6 @@
 Nexus service is used as a repository for MrChecker module deployment. Two types of deployment can be determined:
 * the deployment of a **release** version
-* the deployment of a **working** version
+* the deployment of a **working** version (SNAPSHOT)
 
 ## Snapshots
 In order to make a code change visible by other submodules the code needs to be build and deployed into Nexus with a correct version. Normally, working versions are deployed. A correct version is assured by incrementing the current version and appending it with “-SNAPSHOT” in a POM file, e.g.: 2.4.0 -> 2.4.1-SNAPSHOT. If another deployment is needed it’s possible to either overwrite a snapshot version or increment the current version number. 
