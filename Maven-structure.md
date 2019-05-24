@@ -1,5 +1,6 @@
-# MrChecker implements the maven **parent-child pattern**:
+MrChecker implements the maven **parent-child pattern**:
 
+![](https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/maven_structure/fig1.png)
 ZDJECIE Fig.1
 
 In the project apart from the dependencies on the parent (blue line) there’s an extra dependency (red line). All submodules in their POM files refer to the mrchecker-core-module submodule as it provides the functionality used across the project. Summarizing up:
@@ -17,16 +18,16 @@ The most important part of POM files is dependencies. If a child module needs so
 Example:
 * Junit dependency in the **parent’s** POM file
 
-FIG2
+![](https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/maven_structure/fig2.png)
 * Junit dependency in a **child’s** POM file
 
-FIG3
+![](https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/maven_structure/fig3.png)
 
 ## Excluding dependencies
 If a child module needs an exclusive dependency it should declare it in its POM file providing a specific version.
 In some cases, it’s needed to exclude some dependencies from being downloaded by maven. For example, a project uses two dependencies that internally use two different versions of other dependencies. To avoid conflicts an exclusion can be used to tell maven not to download duplicated dependencies, example:
 
-FIG4
+![](https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/maven_structure/fig4.png)
 
 More information on parent-child structure can be found here: https://howtodoinjava.com/maven/maven-parent-child-pom-example/.
 
