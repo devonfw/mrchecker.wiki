@@ -1,7 +1,6 @@
 MrChecker implements the maven **parent-child pattern**:
 
 ![](https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/maven_structure/fig1.png)
-ZDJECIE Fig.1
 
 In the project apart from the dependencies on the parent (blue line) there’s an extra dependency (red line). All submodules in their POM files refer to the mrchecker-core-module submodule as it provides the functionality used across the project. Summarizing up:
 * all submodules refer to mrchecker-test-framework
