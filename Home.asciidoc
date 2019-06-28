@@ -14,7 +14,7 @@ In case of any questions, please send mail to: DL PL E2E Test Framework <e2etest
 
 == What is E2E Mr Checker Test Framework
 
-End to end automation test framework written in Java.
+Mr Checker Test Framework in the end to end test automation framework written in Java.
 
 image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4.PNG["E2E Test Framework  for DevOps & Smart Automation", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4.PNG"]
 
@@ -25,9 +25,9 @@ image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.
 image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png["Test pyramis", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png"]
 
 
-MrChecker main goal is to standardize the way we build BlackBox tests. To have one common standard to build Component,  Integration and System tests.
+The main goal of MrChecker is to standardize the way we build BlackBox tests. It gives the possibility to have one common software standard in order to build: Component,  Integration and System tests.
 
-In case of any BlackBox tests Test engineer does not have access to application source code, therefore he attaches with his tests to any application interfaces. Such as IP address, Domain Name, communication protocol, Command Line Interface. 
+In case of any BlackBox tests, a Test Engineer does not have access to the application source code, therefore he is able to attach with his tests to any application interfaces, such as IP address, Domain Name, communication protocol, Command Line Interface. 
 Therefore for:
 
 * Responsive Web Design application we have Selenium Browser, 
