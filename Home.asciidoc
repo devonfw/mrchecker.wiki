@@ -35,17 +35,17 @@ A Test Engineer does not have access to the application source code in order to 
  
 Mr Checker specific:
 
-* Responsive Web Design application: Selenium Browser, 
+* Responsive Web Design application: Selenium Browser 
 
-* REST/SOAP: RestAssure, 
+* REST/SOAP: RestAssure 
 
-* Service Virtualization: Wiremock,
+* Service Virtualization: Wiremock
 
-* Database: JDBC drivers for SQL,
+* Database: JDBC drivers for SQL
 
-* Security: RestAssure + RestAssure Security lib,
+* Security: RestAssure + RestAssure Security lib
 
-* Standalone java application: SWING,
+* Standalone java application: SWING
 
 * Native mobile application for Android: Appium
 
