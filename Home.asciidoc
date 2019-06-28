@@ -33,21 +33,21 @@ A Test Engineer does not have access to the application source code in order to 
 - communication protocol
 - Command Line Interface.
  
-Therefore for:
+Mr Checker specific:
 
-* Responsive Web Design application we have Selenium Browser, 
+* Responsive Web Design application: Selenium Browser, 
 
-* REST/SOAP we have RestAssure, 
+* REST/SOAP: RestAssure, 
 
-* Service Virtualization we have Wiremock,
+* Service Virtualization: Wiremock,
 
-* Database we have JDBC drivers for SQL,
+* Database: JDBC drivers for SQL,
 
-* security we have RestAssure + RestAssure Security lib,
+* Security: RestAssure + RestAssure Security lib,
 
-* standalone java applications we have SWING,
+* Standalone java application: SWING,
 
-* native mobile application for Android we have Appium
+* Native mobile application for Android: Appium
 
 
 
@@ -70,7 +70,7 @@ For example, the steps could be as such: run the operating system first and grad
 
 *Software / System test*
 
-System testing is testing conducted on a complete integrated system to evaluate the system's compliance with its specified requirements. This is a type of black-box testing of the complete software in the target system. The most important factor in the successful system testing is that the environmental conditions for the software have to be as realistic as possible (complete original hardware in the destination environment).
+System testing is a type of testing conducted on a complete integrated system to evaluate the system's compliance with its specified requirements. This is a type of black-box testing of the complete software in the target system. The most important factor in the successful system testing is that the environmental conditions for the software have to be as realistic as possible (complete original hardware in the destination environment).
 
 
 
