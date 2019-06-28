@@ -20,14 +20,19 @@ image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4.
 
 image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG["E2E Test Framework  modules", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG"]
 
-== Where Mr Checker finds its place 
+== Where Mr Checker applies?
 
 image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png["Test pyramis", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png"]
 
 
 The main goal of MrChecker is to standardize the way we build BlackBox tests. It gives the possibility to have one common software standard in order to build: Component,  Integration and System tests.
 
-In case of any BlackBox tests, a Test Engineer does not have access to the application source code, therefore he is able to attach with his tests to any application interfaces, such as IP address, Domain Name, communication protocol, Command Line Interface. 
+A Test Engineer does not have access to the application source code in order to perform BlackBox tests, but he is able to attach his tests to any application interfaces, such as:
+- IP address
+- Domain Name
+- communication protocol
+- Command Line Interface.
+ 
 Therefore for:
 
 * Responsive Web Design application we have Selenium Browser, 
@@ -51,15 +56,15 @@ Therefore for:
 
 *Unit test*
 
-A module is the smallest compilable unit of source code. Often it is too small to allow functional tests (black-box tests). However it is the ideal candidate for white-box tests. These have to be first of all static tests (e.g. Lint and inspections) followed by dynamic tests to check boundaries, branches and paths. This will usually require the employment of stubs and special test tools. 
+A module is the smallest compilable unit of source code. It is often too small to allow functional tests (black-box tests). However, it is the ideal candidate for white-box tests. These have to be performed as the first static tests (e.g. Lint and inspections) followed by dynamic tests to check boundaries, branches and paths. This will usually require the employment of stubs and special test tools. 
 
 *Component test*
 
-This is the black-box test of modules or groups of modules which represent certain functionality. There are no rules about what can be called a component. It is just what the tester defined to be a component, however it should make sense and be a testable unit. Components can be step by step integrated to bigger components and tested as such. 
+This is the black-box test of modules or groups of modules which represent certain functionality. There are no rules about what can be called a component. It is just what the tester defined to be a component, however, it should make sense and be a testable unit. Components can be step by step integrated into bigger components and tested as such. 
 
 *Integration test*
 
-The software is step by step completed and tested by tests covering a collaboration of modules or classes. The integration depends on the kind of system. E.g. the steps could be to run the operating system first and gradually add one component after the other and check if the black-box tests still run (the test cases of course will increase with every added component). The integration is still done in the laboratory. It may be done using simulators or emulators. Input signals may be stimulated. 
+The software is step by step completed and tested by tests covering a collaboration of modules or classes. The integration depends on the kind of system. E.g. the steps could be to run the operating system first and gradually add one component after the other and check if the black-box tests still run (the test cases, of course, will increase with every added component). The integration is still done in the laboratory. It may be done using simulators or emulators. Input signals may be stimulated. 
 
 *Software / System test*
 
