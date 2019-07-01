@@ -5,14 +5,14 @@ toc::[]
 
 = How to install
 
-== Install can be done in two scenarios:
+== Installation can be done in two ways:
 
-* Out of the box install - Fast and easy
-* Advanced installation - How to install all ingredients
+* Out of the box installation - Fast and easy
+* Advanced installation - All ingredients
 
-=== Easy out of the box install
+=== Easy out of the box installation
 
-. Download package https://capgemini.sharepoint.com/sites/E2ETesting-SummitDevonfwProductionLine/Shared%20Documents/General/MrChecker_Test_Framework_2_6_0.7z[Ready to use MrChecker_Test_Environment]
+. Download the package https://capgemini.sharepoint.com/sites/E2ETesting-SummitDevonfwProductionLine/Shared%20Documents/General/MrChecker_Test_Framework_2_6_0.7z[Ready to use MrChecker_Test_Environment]
 . To folder C:\ unzip with http://www.7-zip.org/download.html[7z] downloaded MrChecker Test Framework
 +
 *Note:* Please double check, place where you have unzipped MrChecker_Test_Framework
@@ -23,7 +23,7 @@ image::images/install/Installation_folder_AllureTestFramework.PNG["Installation 
 +
 image::images/install/UpdateProjects_in_AllureTestFramework.PNG["Update project structure", width="450", link="images/install/UpdateProjects_in_AllureTestFramework.PNG"]
 
-=== Manual step by step install
+=== Manual step by step installation
 
 . Java 1.8 JDK 64bit
 +
