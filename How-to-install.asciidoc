@@ -5,7 +5,7 @@ toc::[]
 
 = How to install
 
-=== Installation can be done in two ways:
+Installation can be done in two ways:
 
 * Out of the box installation - Fast and easy
 * Advanced installation - All ingredients
