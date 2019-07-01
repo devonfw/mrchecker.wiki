@@ -22,7 +22,8 @@ All necessary components, such as Eclipse, Java and Maven will be pre-installed 
 
 image::images/install/Installation_folder_AllureTestFramework.PNG["Installation folder", width="450", link="images/install/Installation_folder_AllureTestFramework.PNG"]
 
-. run _start-eclipse.bat_
+. Double click on _start-eclipse-with-java.bat_
+
 . . Update project structure (_ALT + F5_)
 +
 image::images/install/UpdateProjects_in_AllureTestFramework.PNG["Update project structure", width="450", link="images/install/UpdateProjects_in_AllureTestFramework.PNG"]
