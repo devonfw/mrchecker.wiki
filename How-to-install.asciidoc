@@ -5,10 +5,11 @@ toc::[]
 
 = How to install
 
-Installation can be done in two ways:
+Installation can be done in three ways:
 
-* Out of the box installation - Fast and easy
-* Advanced installation - All ingredients
+* Out of the box installation - Fast and easy - drawback: applies not for all Operation Systems
+* Out of the box - with additional steps
+* Advanced installation - Manual step by step installation containing all framework ingredients
 
 === Easy out of the box installation
 
