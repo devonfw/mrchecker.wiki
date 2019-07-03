@@ -32,9 +32,20 @@ image::images/install/Installation_folder_AllureTestFramework.PNG["Installation 
 +
 image::images/install/UpdateProjects_in_AllureTestFramework.PNG["Update project structure", width="450", link="images/install/UpdateProjects_in_AllureTestFramework.PNG"]
 
+If the script is not working for you - try:
+
+=== Out of the box installation - with additional steps
+. Open Eclipse
+. Manually Delete folders that appear in Eclipse
+. Click inside Eclipse with a right mouse click and open Import 
+. Select Maven -> existing Maven project
+. Select Mr Checker -> workspace -> devon project and click OK
+
+At this point, all test catalogues should be imported in Eclipse and ready to use.
+
 === Manual step by step installation
 
-. Java 1.8 JDK 64bit
+. Install Java 1.8 JDK 64bit
 +
 ** Download and install http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[Java download link]
 +
