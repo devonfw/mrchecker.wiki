@@ -1,10 +1,10 @@
 In this section, it is possible to find all information regarding the main modules of Mr Checker:
 
-[Core Test Module](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module)
-[Selenium Test Module](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module)
-[WebAPI Test Module](https://github.com/devonfw/devonfw-testing/wiki/WebAPI-test-module)
-[Security Test Module](https://github.com/devonfw/devonfw-testing/wiki/Security-test-module)
-[Database Test Module](https://github.com/devonfw/devonfw-testing/wiki/DataBase-test-module)
-[Mobile Test Module](https://github.com/devonfw/devonfw-testing/wiki/Mobile-test-module)
-[Standalone Test Module](https://github.com/devonfw/devonfw-testing/wiki/Standalone-test-module)
-[DevOps Module](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module)
+* [Core Test Module](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module)
+* [Selenium Test Module](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module)
+* [WebAPI Test Module](https://github.com/devonfw/devonfw-testing/wiki/WebAPI-test-module)
+* [Security Test Module](https://github.com/devonfw/devonfw-testing/wiki/Security-test-module)
+* [Database Test Module](https://github.com/devonfw/devonfw-testing/wiki/DataBase-test-module)
+* [Mobile Test Module](https://github.com/devonfw/devonfw-testing/wiki/Mobile-test-module)
+* [Standalone Test Module](https://github.com/devonfw/devonfw-testing/wiki/Standalone-test-module)
+* [DevOps Module](https://github.com/devonfw/devonfw-testing/wiki/DevOps-module)
