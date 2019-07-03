@@ -8,7 +8,7 @@ toc::[]
 There is one important pre-requisite for Mr Checker installation - there has to be Java installed on the computer and an environmental variable has to be set in order to obtain optimal working of the framework.
 It is possible to download Java https://www.java.com/en/download/[here].
 
-Installation can be done in three ways:
+Mr Checker installation can be done in three ways:
 
 * Out of the box installation - Fast and easy solution - recommended for all users, who had previously not used any test automation environment. A drawback of these solutions is that it applies not for all Operation Systems
 * Out of the box - with additional steps
