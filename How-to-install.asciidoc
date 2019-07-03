@@ -10,8 +10,8 @@ It is possible to download Java https://www.java.com/en/download/[here].
 
 Mr Checker installation can be done in three ways:
 
-* Out of the box installation - Fast and easy solution - recommended for all users, who had previously not used any test automation environment. A drawback of these solutions is that it applies not for all Operation Systems
-* Out of the box - with additional steps
+* Easy out of the box installation - Fast and easy solution - recommended for all users, who had previously not used any test automation environment. A drawback of these solutions is that it applies not for all Operation Systems
+* Out of the box installation - with additional steps - when the first way is not working for you
 * Advanced installation - Manual step by step installation containing all framework ingredients
 
 === Easy out of the box installation
