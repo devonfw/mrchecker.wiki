@@ -43,7 +43,7 @@ If the script is not working for you - try:
 
 At this point, all test catalogues should be imported in Eclipse and ready to use.
 
-=== Manual step by step installation
+=== Advanced manual step by step installation
 
 . Install Java 1.8 JDK 64bit
 +
