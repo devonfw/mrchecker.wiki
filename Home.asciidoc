@@ -16,8 +16,6 @@ Mr Checker Test Framework in the end to end test automation framework written in
 
 image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4.PNG["E2E Test Framework  for DevOps & Smart Automation", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4.PNG"]
 
-image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG["E2E Test Framework  modules", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG"]
-
 == Where Mr Checker applies?
 
 image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png["Test pyramis", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png"]
@@ -30,6 +28,8 @@ A Test Engineer does not have access to the application source code in order to 
 - Domain Name
 - communication protocol
 - Command Line Interface.
+
+image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG["E2E Test Framework  modules", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG"]
  
 Mr Checker specific:
 
