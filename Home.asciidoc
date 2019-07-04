@@ -18,10 +18,9 @@ image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide4.
 
 == Where Mr Checker applies?
 
-image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png["Test pyramis", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png"]
-
-
 The main goal of MrChecker is to standardize the way we build BlackBox tests. It gives the possibility to have one common software standard in order to build: Component,  Integration and System tests.
+
+image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png["Test pyramis", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Test_pyramid.png"]
 
 A Test Engineer does not have access to the application source code in order to perform BlackBox tests, but he is able to attach his tests to any application interfaces, such as:
 - IP address
@@ -29,9 +28,7 @@ A Test Engineer does not have access to the application source code in order to 
 - communication protocol
 - Command Line Interface.
 
-image::documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG["E2E Test Framework  modules", width="450", link="documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.PNG"]
- 
-Mr Checker specific:
+Mr Checker's specification:
 
 * Responsive Web Design application: Selenium Browser 
 
@@ -46,9 +43,6 @@ Mr Checker specific:
 * Standalone java application: SWING
 
 * Native mobile application for Android: Appium
-
-
-
 
 === Test stages
 
