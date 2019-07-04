@@ -6,8 +6,6 @@ toc::[]
 = Home
 
 image::images/logo_Mr_Checker_v03.png["MrChecker logo", width="450", link="images/logo_Mr_Checker_v03.png"] 
-**MrChecker - E2E test automation solution**  
-
 == Contact
 
 In case of any questions, please send mail to: DL PL E2E Test Framework <e2etestframework.pl@capgemini.com>
