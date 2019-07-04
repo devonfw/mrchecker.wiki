@@ -19,7 +19,7 @@ image::images/install/3137412086-JAva_install.png["Oracle Java download", width=
 +
 image::images/install/427137171-Java.png["Environment Variables", width="450", link="images/install/427137171-Java.png"]
 +
-** Verify in command line:
+. Verify in command line:
 +
 [source, bash]
 ----
