@@ -5,8 +5,26 @@ toc::[]
 
 = How to install
 
-There is one important pre-requisite for Mr Checker installation - there has to be Java installed on the computer and an environmental variable has to be set in order to obtain optimal working of the framework.
-It is possible to download Java https://www.java.com/en/download/[here].
+There is one important pre-requisite for Mr Checker installation - there has to be Java installed on the computer and an environmental variable has to be set in order to obtain optimal functioning of the framework.
+
+. Install Java 1.8 JDK 64bit
++
+** Download and install http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[Java download link]
++
+image::images/install/3137412086-JAva_install.png["Oracle Java download", width="450", link="images/install/3137412086-JAva_install.png"]
++
+** Windows Local Environment https://www.java.com/en/download/help/path.xml[how to set]:
+*** *Variable name*: JAVA_HOME | *Variable value*: c:\Where_You've_Installed_Java
+*** *Variable name*: PATH | *Variable value*: %JAVA_HOME%/bin;%JAVA_HOME%\lib
++
+image::images/install/427137171-Java.png["Environment Variables", width="450", link="images/install/427137171-Java.png"]
++
+** Verify in command line:
++
+[source, bash]
+----
+> java --version
+----
 
 Mr Checker installation can be done in three ways:
 
@@ -44,25 +62,8 @@ If the script is not working for you - try:
 At this point, all test catalogues should be imported in Eclipse and ready to use.
 
 === Advanced manual step by step installation
+Install each component separately, or update the existing ones on your PC.
 
-. Install Java 1.8 JDK 64bit
-+
-** Download and install http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[Java download link]
-+
-image::images/install/3137412086-JAva_install.png["Oracle Java download", width="450", link="images/install/3137412086-JAva_install.png"]
-+
-** Windows Local Environment https://www.java.com/en/download/help/path.xml[how to set]:
-*** *Variable name*: JAVA_HOME | *Variable value*: c:\Where_You've_Installed_Java
-*** *Variable name*: PATH | *Variable value*: %JAVA_HOME%/bin;%JAVA_HOME%\lib
-+
-image::images/install/427137171-Java.png["Environment Variables", width="450", link="images/install/427137171-Java.png"]
-+
-** Verify in command line:
-+
-[source, bash]
-----
-> java --version
-----
 . Maven 3.5
 +
 ** Download Maven http://www-eu.apache.org/dist/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip
