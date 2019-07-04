@@ -67,8 +67,8 @@ Install each component separately, or update the existing ones on your PC.
 . Maven 3.5
 +
 ** Download Maven http://www-eu.apache.org/dist/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip
-** Unzip, to C:\maven
-** Windows Local Environment
+** Unzip Maven in followin location C:\maven
+** Set Windows Local Environment
 *** *Variable name*: M2_HOME | *Variable value*: c:\maven
 *** *Variable name*: PATH | *Variable value*: %M2_HOME%\bin
 +
