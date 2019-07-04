@@ -9,7 +9,7 @@ image:documentation/E2E_Test_Framework_for_DevOps_Smart_Automation_ver2/Slide6.P
 
 In this section, it is possible to find all information regarding the main modules of Mr Checker:
 
-* [Core Test Module](https://github.com/devonfw/devonfw-testing/wiki/Core-test-module)
+* (https://github.com/devonfw/devonfw-testing/wiki/Core-test-module[Core Test Module]
 * [Selenium Test Module](https://github.com/devonfw/devonfw-testing/wiki/Selenium-test-module)
 * [WebAPI Test Module](https://github.com/devonfw/devonfw-testing/wiki/WebAPI-test-module)
 * [Security Test Module](https://github.com/devonfw/devonfw-testing/wiki/Security-test-module)
