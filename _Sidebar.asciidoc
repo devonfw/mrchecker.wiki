@@ -1,5 +1,5 @@
 === link:Home[What is E2E Mr Checker Test Framework?]
-* link:What-is-e2e-mr-checker-test-framework#where-mr-checker-applies[Where Mr Checker applies]
+* link:https://github.com/devonfw/devonfw-testing/wiki#where-mr-checker-applies[Where Mr Checker applies]
 
 === link:How-to-install[How to install?]
 * link:How-to-install#ready-to-use-test-environment[Easy out of the box installation]
