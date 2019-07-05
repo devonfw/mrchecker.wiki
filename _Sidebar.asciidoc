@@ -2,7 +2,7 @@
 
 === link:How-to-install[How to install?]
 * link:How-to-install#ready-to-use-test-environment[Easy out of the box installation]
-* link:How-to-install#ready-to-use-test-environment[Out-of-the-box-installation-with-additional-steps]
+* link:How-to-install#ready-to-use-test-environment[Out of the box installation with additional steps]
 * link:How-to-install#manual-step-by-step-install[Advanced manual step by step installation]
 
 === link:Mr-Checker-Test-Framework-modules[Mr Checker Test Framework modules]  
