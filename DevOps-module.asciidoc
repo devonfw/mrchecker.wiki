@@ -5,28 +5,28 @@ toc::[]
 
 = DevOps Module
 
-== How we see DevOps
+== How do we see DevOps
 
 DevOps consists of a mix of three key components in a technical project:
 
-* People skills and mind set
+* People skills and mindset
 
 * Processes
 
 * Tools
 
-In *E2E Mr Checker Test Framework* we would like to address majority of these components.
+In *E2E Mr Checker Test Framework* we would like to address the majority of these components.
 
 == QA Team Goal
 
-As QA engineers we always take a lot of care about product code quality.
+As QA engineers we always take care of product code quality.
 
-Therefore, we also have to understand, *test case is also a code which has to be validated* against quality gates.
+Therefore, we have to understand, the *test case is also a code which has to be validated* against quality gates.
 As a result, we must *test our developed test case* just as it was done during standard Software Delivery Life Cycle.
 
 == Well rounded test case production process
 
-* How we define top notch test cases develop process in *E2E Mr Checker Test Framework*
+* How do we define top notch test cases development process in *E2E Mr Checker Test Framework*
 
 image::images/devops/TC_develop_process.png[TC Development Process, width="450", link="image/devops/TC_develop_process.png"]
 
@@ -38,13 +38,13 @@ image::images/devops/TC_develop_process.png[TC Development Process, width="450",
 
 image::images/ci-cd.png["CI/CD", width="450", link="images/ci-cd.png"]
 
-== What will you receive in this DevOps module
+== What should you receive from this DevOps module
 
 image::images/devops/DevOps_infrastructure.png["DevOps infrastructure", width="450", link="images/devops/DevOps_infrastructure.png"]
 
 == What will you gain with our DevOps module
 
-The CI procedure has been divided into transparent modules. This solution makes configuration and maintenance very easy because you can manage versions and customize the configuration independently for each module. A separate security module ensures protection of your credentials and assigned access roles regardless of changes in other modules.
+The CI procedure has been divided into transparent modules. This solution makes configuration and maintenance very easy because you can manage versions and customize the configuration independently for each module. A separate security module ensures the protection of your credentials and assigned access roles regardless of changes in other modules.
 
 image::images/devops/Superior_CI_ingredients.png["Superior CI Ingredients", width="450", link="images/devops/Superior_CI_ingredients.png"]
 
@@ -52,13 +52,13 @@ Your CI process will be matched to the current project. You can easily go back t
 
 image::images/devops/Setup_your_own_proven_CI.png["Setup your own proven CI", width="450", link="images/devops/Setup_your_own_proven_CI.png"]
 
-DevOps module supports delivery model in which executors are made available to the user as needed. It has advantages such as:
+DevOps module supports a delivery model in which executors are made available to the user as needed. It has advantages such as:
 
-* Save computing resources
+* Saving computing resources
 
-* Eliminate guessing on your infrastructure capacity needs
+* Eliminating guessing on your infrastructure capacity needs
 
-* Stop spending time on running and maintaining additional executors
+* Not spending time on running and maintaining additional executors
 
 image::images/devops/Traditional_jenkins_infrastructure.png["Traditional Jenkins Infrastructure", width="450", link="images/devops/Traditional_jenkins_infrastructure.png"]
 
