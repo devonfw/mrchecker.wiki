@@ -3,7 +3,7 @@ toc::[]
 :idprefix:
 :idseparator: -
 
-= How to build this DevOps module
+= How to build DevOps module
 
 == Prerequisites
 * 64-bit Linux operating server system (recommended: Ubuntu 16.04 LTS server - https://www.ubuntu.com/download/server/thank-you?version=16.04.3&architecture=amd64[Download]
@@ -49,7 +49,7 @@ $  git clone https://bitbucket.org/lukasz_stefaniszyn/jenkinsdockercompose.git
 
 == Enabling Docker remote API
 
-Enable Docker remote API - By default, due to security reasons Docker runs via a non-networked Unix socket. This solution allows only local communication. The Docker daemon in Ubuntu 16.04 is configured by the systemd, so You need to modify file `/lib/systemd/system/docker.service`. You'll enable the access to the Docker daemon from specific IP address. 
+Enable Docker remote API - By default, due to security reasons, Docker runs via a non-networked Unix socket. This solution allows only local communication. The Docker daemon in Ubuntu 16.04 is configured by the system, so You need to modify file `/lib/systemd/system/docker.service`. You'll enable the access to the Docker daemon from specific IP address. 
 
 Allow port communication:
 ```
