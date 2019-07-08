@@ -26,5 +26,5 @@
 ** link:Selenium-Grid[Selenium Grid]
 ** link:Docker-commands[Docker]
 ** link:How-to-build-this-DevOps-module[How to build DevOps module]
-** link:Building-jobs-&-running-builds[Building jobs & running builds]
+** link:Building-jobs-&-running-builds[How to build jobs & run builds]
 ** link:Pipeline-structure[Pipeline structure]
