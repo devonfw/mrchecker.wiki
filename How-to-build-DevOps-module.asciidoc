@@ -23,7 +23,7 @@ $  sh get-docker.sh
 $  sudo apt-get install git
 ```
 
-== Create special system users
+== Creating special system users
 ```
 $  sudo useradd -M jenkins
 
@@ -32,7 +32,7 @@ $  sudo usermod -L jenkins
 $  sudo usermod -a -G docker jenkins
 ```
 
-== Clone the repository
+== Cloning the repository
 
 Check Your current directory, create a new for DevOps module in /home/<YourUserName>. Open it and enter git clone command  
 ```
@@ -66,13 +66,13 @@ $  ExecStart=/usr/bin/dockerd -H tcp://0.0.0.0:4243 -H unix:///var/run/docker.so
 ```
 Finish editing this file: Nano: `Ctrl + X` and `Y` Vi: `Esc + wq`
 
-Next, please restart deamon and docker service:
+Restart deamon and docker service:
 ```
 $  sudo systemctl daemon-reload
 $  sudo service docker restart
 ```
 
-Please, test configuration:
+Please, test the configuration:
 ```
 $  curl --noproxy GET http://127.0.0.1:4243/version
 ```
@@ -121,7 +121,7 @@ Finish editing this file: Nano: `Ctrl + X` and `Y` Vi: `Esc + wq` and run the sc
 $ sudo ./create_and_run.sh
 ```
 
-Please wait until the end of the building process. It can take a few minutes. What happened there?
+Wait until the end of the building process. It can take a few minutes. What happened there?
 
 . Setting global variables
 . Removing older docker images (if they exist)
@@ -134,7 +134,7 @@ Run web browser with address `http://<server-ip-address>:8080`. If the configura
 
 image::images/devops/Jenkins_main_page.png["Jenkins main page", width="450", link="images/devops/Jenkins_main_page.png"]
 
-== Configure slaves
+== Configuring slaves
 
 Login as jenkins admin and run web browser with address `http://<server-ip-address>:8080/configure`
 
