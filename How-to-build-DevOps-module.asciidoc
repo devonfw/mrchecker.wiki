@@ -11,9 +11,7 @@ toc::[]
 * Docker - open source software platform to create, deploy and manage virtualized application containers on a common operating system (OS), with an ecosystem of allied tools.
 * git - version control system software to clone module code
 
-== Install docker service, git and create users
-
-Docker service installation:
+== Docker service installation
 ```
 $  curl -fsSL get.docker.com -o get-docker.sh
 
