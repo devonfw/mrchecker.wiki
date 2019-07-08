@@ -5,9 +5,9 @@ toc::[]
 
 = DevOps Module
 
-== How do we see DevOps
+== What is DevOps for us?
 
-DevOps consists of a mix of three key components in a technical project:
+DevOps consists of a mixture of three key components in a technical project:
 
 * People skills and mindset
 
@@ -15,14 +15,14 @@ DevOps consists of a mix of three key components in a technical project:
 
 * Tools
 
-In *E2E Mr Checker Test Framework* we would like to address the majority of these components.
+By using *E2E Mr Checker Test Framework* it is possible to cover the majority of these areas.
 
 == QA Team Goal
 
-As QA engineers we always take care of product code quality.
+For QA engineers, it is essential to take care of the product code quality.
 
-Therefore, we have to understand, the *test case is also a code which has to be validated* against quality gates.
-As a result, we must *test our developed test case* just as it was done during standard Software Delivery Life Cycle.
+Therefore, we have to understand, that a *test case is also a code which has to be validated* against quality gates.
+As a result, we must *test our developed test case* alike it is done during standard Software Delivery Life Cycle.
 
 == Well rounded test case production process
 
@@ -44,7 +44,7 @@ image::images/devops/DevOps_infrastructure.png["DevOps infrastructure", width="4
 
 == What will you gain with our DevOps module
 
-The CI procedure has been divided into transparent modules. This solution makes configuration and maintenance very easy because you can manage versions and customize the configuration independently for each module. A separate security module ensures the protection of your credentials and assigned access roles regardless of changes in other modules.
+The CI procedure has been divided into transparent modules. This solution makes configuration and maintenance very easy because everyone is able to manage versions and customize the configuration independently for each module. A separate security module ensures the protection of your credentials and assigned access roles regardless of changes in other modules.
 
 image::images/devops/Superior_CI_ingredients.png["Superior CI Ingredients", width="450", link="images/devops/Superior_CI_ingredients.png"]
 
