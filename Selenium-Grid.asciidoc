@@ -7,11 +7,9 @@ toc::[]
 
 == What is Selenium Grid
 
-image::images/seleniumgrid/Slide2.PNG["Selenium Grid", link="images/seleniumgrid/Slide2.PNG", width="450"]
+Selenium Grid allows running web/mobile browsers test cases to fulfil bedrock factors, such as:
 
-Allows to run web/mobile browsers test cases to full fill bedrock factors, such as:
-
-* Independence infrastructure , similar to end users
+* Independence infrastructure, similar to end-users
 
 * Scalable infrastructure (\~50 simultaneous sessions at once)
 
@@ -19,37 +17,39 @@ Allows to run web/mobile browsers test cases to full fill bedrock factors, such 
 
 * Continuous Integration and Continuous Delivery process
 
-* Support multi type programming languages  (java, javascript, python, ...)
+* Support multi-type programming languages  (java, javascript, python, ...).
 
-In daily base test case execution/develop test automation engineer uses his local environments.
-However created browser test case must be able to run on any other infrastructure. Therefore Selenium Grid allows us this portability.
+image::images/seleniumgrid/Slide2.PNG["Selenium Grid", link="images/seleniumgrid/Slide2.PNG", width="450"]
+
+On a daily basis, a test automation engineer uses his local environments for test case execution/development.
+However, created browser test case has to be able to run on any other infrastructure. Selenium Grid enables this portability for us.
 
 == Selenium Grid Structure
 
 image::images/seleniumgrid/Slide7.PNG["Selenium Grid Structure", width="450", link="images/seleniumgrid/Slide7.PNG"]
 
-Full documentation for Selenium Grid can be found https://github.com/SeleniumHQ/selenium[here] and http://docs.seleniumhq.org/docs/07_selenium_grid.jsp[here].
+Full documentation for Selenium Grid can be found here: https://github.com/SeleniumHQ/selenium[here] and http://docs.seleniumhq.org/docs/07_selenium_grid.jsp[here].
 
-As vanila flavor Selenium Grid is based on two, not to much complicated, ingredients:
+'Vanilla flavour' Selenium Grid is based on two, not too complicated, ingredients:
 
-. *Selenium Hub*  - as a one machine, accepts connections to grid from test cases executors. Moreover it plays managerial role in connection to/from Selenium Nodes
-. *Selenium Node* - from one to many machines, where on each machine is installed browser used during test case execution.
+. *Selenium Hub*  - as one machine, accepting connections to grid from test cases executors. It also plays a managerial role in connection to/from Selenium Nodes
+. *Selenium Node* - from one to many machines, where on each machine a browser used during test case execution is installed.
 
 == How to setup
 
-There are two solutions:
+There are two options of Selenium Grid setup:
 
-* Classic, static solution - http://docs.seleniumhq.org/docs/07_selenium_grid.jsp#installation[link]
+* *Classic*, static solution - http://docs.seleniumhq.org/docs/07_selenium_grid.jsp#installation[link]
 
-* Cloud, scalable solution - https://bitbucket.org/lukasz_stefaniszyn/seleniumgriddockercompose/overview[link]
+* *Cloud*, scalable solution - https://bitbucket.org/lukasz_stefaniszyn/seleniumgriddockercompose/overview[link]
 
-Pros and cons of both solutions:
+Advantages and disadvantages of both solutions:
 
 image::images/seleniumgrid/Slide6.PNG["Pros and Cons", width="450", link="images/seleniumgrid/Slide6.PNG"]
 
-== How to use it with *E2E Mr Checker Test Frameworks*
+== How to use Selenium Grid with *E2E Mr Checker Test Frameworks*
 
-Run this command either in Eclipse or in Jenkins:
+Run following command either in Eclipse or in Jenkins:
 
 [source, bash]
 ----
@@ -62,7 +62,7 @@ As a result of this command:
 
 * _-DseleniumGrid="http://10.40.232.61:4444/wd/hub"_   -  IP address of Selenium Hub
 
-* _-Dos=LINUX_ - what operating system must taken during test case execution
+* _-Dos=LINUX_ - what operating system must be taken during test case execution
 
 * _-Dbrowser=chrome_ - what type of browser will be used during test case execution
 
