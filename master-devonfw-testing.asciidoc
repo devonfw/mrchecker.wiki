@@ -1,12 +1,8 @@
+= devonfw testing
 
+include::Home[leveloffset=1]
 
-== What is E2E Mr Checker Test Framework?
-
-include::Home[leveloffset=2]
-
-== How to install Mr Checker?
-
-include::How-to-install[leveloffset=2]
+include::How-to-install[leveloffset=1]
 
 == Mr Checker Test Framework modules
 
@@ -40,7 +36,7 @@ include::Selenium-Grid[leveloffset=3]
 
 include::Docker-commands[leveloffset=3]
 
-include::How-to-build-this-DevOps-module[leveloffset=3]
+include::How-to-build-DevOps-module[leveloffset=3]
 
 include::Building-jobs-&-running-builds[leveloffset=3]
 
