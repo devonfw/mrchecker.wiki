@@ -10,17 +10,17 @@ include::Mr-Checker-Test-Framework-modules[leveloffset=2]
 
 include::Core-test-module[leveloffset=2]
 
-include::framework-test-class[leveloffset=3]
+include::Framework-Test-Class[leveloffset=3]
 
 include::Selenium-test-module[leveloffset=2]
 
-include::Building-basic-Selenium-test[leveloffset=3]
+include::Building-basic-Selenium-Test[leveloffset=3]
 
-include::WebAPI-test-module[leveloffset=2] 
+include::sites/WebAPI_module/WebAPI-test-module[leveloffset=2]
 
 include::Security-test-module[leveloffset=2]  
 
-include::DataBase-test-module[leveloffset=2]
+include::Database-test-module[leveloffset=2]
 
 include::Mobile-test-module[leveloffset=2]
 
