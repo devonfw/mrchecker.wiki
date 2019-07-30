@@ -38,7 +38,7 @@ include::Docker-commands[leveloffset=3]
 
 include::How-to-build-DevOps-module[leveloffset=3]
 
-include::How-to-build-jobs-&-run-builds[leveloffset=3]
+include::How-to-build-jobs-and-run-builds[leveloffset=3]
 
 ////
 This file is .md and cannot be included
