@@ -47,7 +47,7 @@ Advantages and disadvantages of both solutions:
 
 image::images/seleniumgrid/Slide6.PNG["Pros and Cons", width="450", link="images/seleniumgrid/Slide6.PNG"]
 
-== How to use Selenium Grid with *E2E Mr Checker Test Frameworks*
+== How to use Selenium Grid with E2E Mr Checker Test Frameworks
 
 Run following command either in Eclipse or in Jenkins:
 
