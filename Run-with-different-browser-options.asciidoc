@@ -1,3 +1,8 @@
+:toc: macro
+toc::[]
+
+= Browser options
+
 To run browser with specific options during runtime, please use 
 
 _-DbrowserOptions="< options >"_
