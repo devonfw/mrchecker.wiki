@@ -3,6 +3,8 @@ toc::[]
 :idprefix:
 :idseparator: -
 
+= Selenium UFT Comparison
+
 [cols=",,,,",options="header",]
 |=======================================================================
 |*Subject* |*HP UFT* |*HP LeanFT* |*Selenium* |*Selenium IDE*
