@@ -1,3 +1,7 @@
+:toc:
+toc::[]
+
+= Cases of annotation
 
 == Annotation in *Test* *Case*
 
