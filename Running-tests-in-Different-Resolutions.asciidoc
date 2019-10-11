@@ -3,8 +3,7 @@ toc::[]
 :idprefix:
 :idseparator: - 
 
-
-== One Test case for responsive Web Design and mobile
+= One Test case for responsive Web Design and mobile
 
 image::https://raw.githubusercontent.com/wiki/devonfw/devonfw-testing/images/allure/37.PNG[500,450 responsive]
 
