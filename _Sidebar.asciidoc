@@ -19,6 +19,7 @@
 * link:Security-test-module[Security test module]  
 * link:DataBase-test-module[DataBase test module]
 * link:Mobile-test-module[Mobile test module]
+** https://github.com/devonfw/devonfw-testing/wiki/Run-on-different-mobile-devices[Run on different mobile devices]
 * link:Standalone-test-module[Standalone test module]
 * link:DevOps-module[DevOps module]
 ** link:continuous-integration[Continuous Integration]
