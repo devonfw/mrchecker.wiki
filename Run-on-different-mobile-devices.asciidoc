@@ -4,6 +4,7 @@ image::images/browsers/Overview.png["supported devices", width="450", link="imag
 To execute each test with choosen connected mobile devices, it is required to use specific arguments in Run configuration. 
 
 Default supported arguments in MrChecker: 
+
 * _deviceUrl_ - http url to Appium Server, default value "http://127.0.0.1:4723"
 
 * _automationName_ - which automation engine to use , default value "Appium"
