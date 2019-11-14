@@ -26,13 +26,3 @@ Full list of generic capabilities: [General settings](https://github.com/appium/
 List of additionality capabilities for _Android_: [Android settings](https://github.com/appium/appium/blob/master/docs/en/writing-running-appium/caps.md#android-only)
 
 List of additionality capabilities for _iOS_: [iOS settings](https://github.com/appium/appium/blob/master/docs/en/writing-running-appium/caps.md#ios-only)
-
-*-Dbrowser=* with browser parameter name:
-* firefox
-* ie
-* phantomjs
-* chrome
-* chromeheadless
-
-For example:
-*-Dbrowser=ie*
