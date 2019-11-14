@@ -22,8 +22,6 @@ Start Appium Server
 Start Session in Appium Server, capabilities 
 {
   "platformName": "Android",
-
-
             "deviceName": "Android Emulator",
             "app": "D:\\Repo\\mrchecker-source\\mrchecker-framework-modules\\mrchecker-mobile-module\\src\\test\\resources\\Simple App_v2.0.1_apkpure.com.apk",
             "automationName": "UiAutomator1"
