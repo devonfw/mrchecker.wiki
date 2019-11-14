@@ -4,3 +4,14 @@ toc::[]
 :idseparator: -
 
 = Mobile Test Module
+
+== What is Mr Checker E2E Mobile Test Module
+
+????
+
+== Mobile Structure
+
+??
+
+== How to run tests
+* https://github.com/devonfw/devonfw-testing/wiki/Run-on-different-mobile-devices[Run on different mobile devices]
