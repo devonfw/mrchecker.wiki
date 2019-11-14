@@ -1,4 +1,5 @@
-![](images/browsers/Overview.png)
+image::images/browsers/Overview.png["supported devices", width="450", link="images/browsers/Overview.png"]
+
 
 To execute each test with choosen connected mobile devices, it is required to use specific arguments in Run configuration. 
 
