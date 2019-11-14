@@ -18,4 +18,5 @@ It is build on top of http://appium.io[Appium library]
 ??
 
 == How to run tests
+* https://github.com/devonfw/devonfw-testing/wiki/Pre-requisites[Pre-requisites]
 * https://github.com/devonfw/devonfw-testing/wiki/Run-on-different-mobile-devices[Run on different mobile devices]
