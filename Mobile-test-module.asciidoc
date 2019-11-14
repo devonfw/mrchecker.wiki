@@ -11,6 +11,10 @@ toc::[]
 
 == Mobile Structure
 
+?? any other to add ?
+
+It is build on top of http://appium.io[Appium library] 
+
 ??
 
 == How to run tests
