@@ -1,0 +1,30 @@
+== Setup appium server
+
+https://github.com/appium/appium-desktop/releases[Download and install]
+
+
+== How to connect to local Device by Appium Server
+
+	1. 
+Install Android SDK    https://developer.android.com/studio/index.html#command-tools    -> 
+	2. 
+Download Platform and Build-Tools  (Android versions - >    https://en.wikipedia.org/wiki/Android_version_history   )
+* sdkmanager "platform-tools" "platforms;android-19"
+* sdkmanager "build-tools;19.0.0"
+* copy from /build-tools  file "aapt.exe"  to /platform-tools
+	3. 
+Set Environment:
+ANDROID_SDK_ROOT = D:\sdk-tools-windows-4333796
+PATH =  %PATH%; %ANDROID_SDK_ROOT%
+	4. 
+Start Appium Server 
+	5. 
+Start Session in Appium Server, capabilities 
+{
+  "platformName": "Android",
+
+
+            "deviceName": "Android Emulator",
+            "app": "D:\\Repo\\mrchecker-source\\mrchecker-framework-modules\\mrchecker-mobile-module\\src\\test\\resources\\Simple App_v2.0.1_apkpure.com.apk",
+            "automationName": "UiAutomator1"
+            }
