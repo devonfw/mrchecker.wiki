@@ -73,7 +73,7 @@
 * link:Example-07-Drag-and-Drop[Example-07]
 * link:Example-08-Dropdown-List[Example-08]
 * link:Example-09-Dynamic-Content[Example-09]
-* link:Example-10-Dynamically-loaded-elemets[Example-10]
+* link:Example-10-Dynamically-loaded-elements[Example-10]
 * link:Example-11-Exit-Intent[Example-11]
 * link:Example-12-File-download-test[Example-12]
 * link:Example-13-Form-Authentication-Test[Example-13]
