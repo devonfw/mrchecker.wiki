@@ -1,4 +1,4 @@
-:ext-relative: ""
+:ext-relative: adoc
 
 == Who Is MrChecker?
 * link:home[Who is MrChecker]
