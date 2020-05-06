@@ -87,7 +87,7 @@
 * link:Example-21-Status-Codes[Example-21]
 
 ==== First Steps
-* link:Page-objects[Page Object]
+* link:Page-object[Page Object]
 * link:Environment-variables[Environment variables]
 * link:Selectors[Selectors]
 * link:Elements-Types[Elements Types]
@@ -99,7 +99,7 @@
 
 == FAQ
 === Common problems
-* link:FI-cannot-find[I cannot find boilerplate module]
+* link:I-cannot-find[I cannot find boilerplate module]
 * link:It-is-possible[Is it possible to use Docker with MrChecker]
 * link:Tests-are-not-stable[Tests are not stable]
 
