@@ -87,7 +87,7 @@
 * link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/Basic-Tests/Example-21-Status-Codes[Example-21]
 
 ==== First Steps
-* link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/Page-objects[Paje Object]
+* link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/Page-objects[Page Object]
 * link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/Environment-variables[Environment variables]
 * link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/Selectors[Selectors]
 * link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/Elements-Types[Elements Types]
