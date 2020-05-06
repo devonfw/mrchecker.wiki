@@ -32,9 +32,9 @@
 
 === link:Web-API-Test-Module[Web API Module]
 * link:Web-API-Test-Module-What-is-service-virtualization[What is service virtualization]
-* link:Web-API-Test-Module-How-plug-service-virtualization-in-into-Application-Under-Test[How to plug service virtualization into Application Under Test]
+* link:Web-API-Test-Module-How-plug-in-service-virtualization-into-Application-Under-Test[How to plug service virtualization into Application Under Test]
 * link:Web-API-Test-Module-How-to-make-virtual-asset[How to make virtual asset]
-* link:Web-API-Test-Module-Smoke-Test-virtualization[Smoke test virtualization]
+* link:Web-API-Test-Module-Smoke-Tests-virtualization[Smoke test virtualization]
 
 === link:Security-Test-Module[Security Module]
 
