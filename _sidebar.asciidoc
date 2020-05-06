@@ -55,7 +55,7 @@
 === Windows
 * link:MrChecker-download/Windows/Easy-out-of-the-box[Easy out of the box installation]
 * link:MrChecker-download/Windows/Out-of-the-box-installation[Out of the box installation]
-* link:MrChecker-download/Windows/Advanced-installation[Advanced installation]
+* link:Advanced-installation[Advanced installation]
 
 === link:MrChecker-download/Mac[Mac]
 
