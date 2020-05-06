@@ -5,7 +5,7 @@
 
 == Test Framework Modules
 === link:Core-Test-Module[Core Test Module]
-* link:Who-Is-MrChecker/Test-Framework-Modules/Core-Test-Module-Test-reports-with-logs-and-or-screenshots[Test reports with logs]
+* link:#Who-Is-MrChecker/Test-Framework-Modules/Core-Test-Module-Test-reports-with-logs-and-or-screenshots[Test reports with logs]
 
 * link:Core-Test-Module-test-groups-tags[Test groups with tags]
 * link:Core-Test-Module-Data-driven-approach[Data-driven approach]
