@@ -10,7 +10,7 @@
 * link:Core-Test-Module-Data-driven-approach[Data-driven approach]
 * link:Core-Test-Module-Test-case-parallel-execution[Test case parallel execution]
 * link:Core-Test-Module-BDD-Gherkin-Cucumber-approach[BDD - Gherkin - Cucumber approach]
-* link:Core-Test-Module-Run-on-independent-Operationg-Systems[Run on independent Operating Systems]
+* link:Core-Test-Module-Run-on-independent-Operating-Systems[Run on independent Operating Systems]
 * link:Core-Test-Module-Externalize-test-environment-DEV-QA-SIT-PROD[Externalize test environment]
 * link:Core-Test-Module-Different-Environments[Different environments]
 
