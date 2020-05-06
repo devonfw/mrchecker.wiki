@@ -24,11 +24,11 @@
 === Framework Features
 * link:Selenium-Test-Module-Construction-of-Framework-Page-Class[Construction of Framework Page Class]
 * link:Selenium-Test-Module-CSS-selectors[CSS selectors]
-* link:Selenium-Test-Module-Selenium-UTF-Comparison[UTF comparison]
+* link:Selenium-Test-Module-Selenium-UFT-Comparison[UTF comparison]
 * link:Selenium-Test-Module-Run-on-different-browsers[Run on different browsers]
 * link:Selenium-Test-Module-Run-with-different-browser-options[Run with different browser options]
 * link:Selenium-Test-Module-Run-with-full-range-of-resolution[Run with full range of resolution]
-* link:Selenium-Test-Selenium-Best-Practices[Selenium Best Practices]
+* link:Selenium-Test-Module-Selenium-Best-Practices[Selenium Best Practices]
 
 === link:Web-API-Test-Module[Web API Module]
 * link:Web-API-Test-Module-What-is-service-virtualization[What is service virtualization]
