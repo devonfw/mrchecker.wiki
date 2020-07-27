@@ -29,7 +29,7 @@ Place where they are saved:
 * `BFLogger.logDebug("Your text")` - used for non official information, either during test build process or in Page Object files
 * `BFLogger.logError("Your text")` - used to emphasize critical information
 
-image::image13.png[]
+image::images/image13.png[]
 
 Console output:
 
