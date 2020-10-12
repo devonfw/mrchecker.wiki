@@ -89,10 +89,10 @@
 ==== First Steps
 * link:Page-objects[Paje Object]
 * link:Environment-variables[Environment variables]
-* link:First-Steps/Selectors[Selectors]
+* link:Selectors[Selectors]
 * link:Elements-Types[Element Types]
 * link:The-Internet-Base-Test[The Internet base test]
-* link:First-Steps/BFLogger[BFLogger]
+* link:BFLogger[BFLogger]
 
 === E2E Tutorials
 * link:Tutorial1[Tutorial-1]
