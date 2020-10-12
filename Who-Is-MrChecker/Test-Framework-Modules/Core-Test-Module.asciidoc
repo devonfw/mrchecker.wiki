@@ -9,6 +9,7 @@ ifdef::env-github[]
 endif::[]
 
 toc::[]
+:imagesdir: images
 :idprefix:
 :idseparator: -
 :reproducible:
@@ -19,7 +20,7 @@ toc::[]
 
 == What is Core Test Module
 
-image::images/image1_new.png[]
+image::image1_new.png[]
 
 == Core Test Module Functions
 
