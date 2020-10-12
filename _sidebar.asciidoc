@@ -4,15 +4,15 @@
 * link:Test-Stages[Test Stages]
 
 == Test Framework Modules
-=== link:Who-Is-MrChecker/Test-Framework-Modules/Core-Test-Module[Core Test Module]
-* link:Who-Is-MrChecker/Test-Framework-Modules/Core-Test-Module-Test-reports-with-logs-and-or-screenshots[Test reports with logs]
-* link:Who-Is-MrChecker/Test-Framework-Modules/Core-Test-Module-test-groups-tags[Test groups with tags]
-* link:Who-Is-MrChecker/Test-Framework-Modules/Core-Test-Module-Data-driven-approach[Data-driven approach]
-* link:Who-Is-MrChecker/Test-Framework-Modules/Core-Test-Module-Test-case-parallel-execution[Test case parallel execution]
-* link:Who-Is-MrChecker/Test-Framework-Modules/Core-Test-Module-BDD-Gherkin-Cucumber-approach[BDD - Gherkin - Cucumber approach]
-* link:Who-Is-MrChecker/Test-Framework-Modules/Core-Test-Module-Run-on-independent-Operationg-Systems[Run on independent Operating Systems]
-* link:Who-Is-MrChecker/Test-Framework-Modules/Core-Test-Module-Externalize-test-environment-DEV-QA-SIT-PROD[Externalize test environment]
-* link:Who-Is-MrChecker/Test-Framework-Modules/Core-Test-Module-Different-Environments[Different environments]
+=== link:Core-Test-Module[Core Test Module]
+* link:Core-Test-Module-Test-reports-with-logs-and-or-screenshots[Test reports with logs]
+* link:Core-Test-Module-test-groups-tags[Test groups with tags]
+* link:Core-Test-Module-Data-driven-approach[Data-driven approach]
+* link:Core-Test-Module-Test-case-parallel-execution[Test case parallel execution]
+* link:Core-Test-Module-BDD-Gherkin-Cucumber-approach[BDD - Gherkin - Cucumber approach]
+* link:Core-Test-Module-Run-on-independent-Operationg-Systems[Run on independent Operating Systems]
+* link:Core-Test-Module-Externalize-test-environment-DEV-QA-SIT-PROD[Externalize test environment]
+* link:Core-Test-Module-Different-Environments[Different environments]
 
 === link:Who-Is-MrChecker/Test-Framework-Modules/Selenium-Test-Module[Selenium Module]
 === Selenium Structure
