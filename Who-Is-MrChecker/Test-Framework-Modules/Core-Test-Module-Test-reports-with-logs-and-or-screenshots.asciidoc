@@ -1,5 +1,5 @@
 toc::[]
-:imagesdir: Who-Is-MrChecker\Test-Framework-Modules
+:imagesdir: Who-Is-MrChecker/Test-Framework-Modules
 
 = Allure Logger -> BFLogger
 
