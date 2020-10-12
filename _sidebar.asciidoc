@@ -44,7 +44,7 @@
 * link:Who-Is-MrChecker/Test-Framework-Modules/Mobile-Test-Module/Mobile-Test-Module-How-to-use[How to use]
 
 === link:Who-Is-MrChecker/Test-Framework-Modules/DevOPS-Test-Module[DevOps Test Module]
-* link:Who-Is-MrChecker/Test-Framework-Modules/DevOPS-Test-Module-Continuous-Integration-CI[Continuaus Intergation (CI)]
+* link:Who-Is-MrChecker/Test-Framework-Modules/DevOPS-Test-Module-Continuous-Integration-CI[Continuous Intergation (CI)]
 * link:Who-Is-MrChecker/Test-Framework-Modules/DevOPS-Test-Module-Continuous-Delivery-CD[Continuous Delivery (CD)]
 * link:Who-Is-MrChecker/Test-Framework-Modules/DevOPS-Test-Module-Pipeline-structure[Pipeline structure]
 * link:Who-Is-MrChecker/Test-Framework-Modules/DevOPS-Test-Module-Selenium-Grid[Selenium grid]
@@ -90,7 +90,7 @@
 * link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/Page-objects[Paje Object]
 * link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/Environment-variables[Environment variables]
 * link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/Selectors[Selectors]
-* link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/Elements-Types[Elements Types]
+* link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/Elements-Types[Element Types]
 * link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/The-Internet-Base-Test[The Internet base test]
 * link:Who-Is-MrChecker/Tutorials/Basic-Tutorials/First-Steps/BFLogger[BFLogger]
 
