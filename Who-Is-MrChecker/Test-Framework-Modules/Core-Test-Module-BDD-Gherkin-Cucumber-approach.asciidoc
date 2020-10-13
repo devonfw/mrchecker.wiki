@@ -1,4 +1,4 @@
-:imagesdir: Who-Is-MrChecker/Test-Framework-Modules
+:imagesdir: ./
 == Overview
 
 *Cucumber / Selenium*
