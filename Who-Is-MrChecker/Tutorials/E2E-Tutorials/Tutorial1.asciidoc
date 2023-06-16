@@ -88,7 +88,7 @@ Example of the selector for Date and time input field:
 private static final By dateSearch = By.cssSelector("input[formcontrolname='bookingDate']");
 ----
 
-The input field's name "bookingDate" was found by using the developer console in Google Chrome. https://github.com/devonfw/devonfw-testing/wiki/documentation/cssSelector.docx[How to prepare an everlasting selector?]
+The input field's name "bookingDate" was found by using the developer console in Google Chrome. https://github.com/devonfw/devonfw-testing/wiki/develop/develop/mrchecker-docs/documentation/cssSelector.docx[How to prepare an everlasting selector?]
 
 image::images/image3.png[]
 
